@@ -1,29 +1,22 @@
-"use client";
-import React from "react";
-import FeatureHighlights from "./components/FeatureHighlights";
-import HeroSection from "./components/HeroSection";
-import HomeHeader from "./components/HomeHeader";
-import LevelsOverview from "./components/LevelsOverview";
-import MainSections from "./components/MainSections";
-import StatsSection from "./components/StatsSection";
-import "./home.css";
+import IdiomSearch from "./components/IdiomSearch";
+import SiteHeader from "./components/SiteHeader";
+import { getAllIdioms, usedTags } from "./lib/idioms";
+import { toSearchItem } from "./lib/search";
 
-const HomePage: React.FC = () => {
+export default function HomePage() {
+  const idioms = getAllIdioms().map(toSearchItem);
   return (
-    <div
-      className="min-h-screen bg-linear-to-br from-[#f74697]/5 to-[#4097f2]/5"
-      dir="rtl"
-    >
-      <HomeHeader />
-      <main className="max-w-6xl mx-auto px-4 pt-12">
-        <HeroSection />
-        <MainSections />
-        <LevelsOverview />
-        <FeatureHighlights />
-        <StatsSection />
+    <>
+      <SiteHeader />
+      <main className="mx-auto w-full max-w-3xl px-4 pt-10">
+        <h1 className="text-2xl font-bold leading-relaxed text-gray-900 sm:text-3xl">
+          اصطلاح انگلیسی یا ضرب‌المثل فارسی را بنویس
+        </h1>
+        <p className="mt-2 mb-6 text-gray-600">
+          معادلش را در زبان دیگر، با معنی، مثال و تلفظ ببین.
+        </p>
+        <IdiomSearch idioms={idioms} tags={usedTags()} />
       </main>
-    </div>
+    </>
   );
-};
-
-export default HomePage;
+}

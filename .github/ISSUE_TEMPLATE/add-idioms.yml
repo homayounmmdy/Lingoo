@@ -1,0 +1,29 @@
+name: "➕ Add idioms / افزودن اصطلاح"
+description: Suggest a batch of English idioms on one topic, with their Persian equivalents.
+title: "[Idioms] "
+labels: ["content", "good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One issue = one topic (for example 10 idioms about money).
+        هر issue یک موضوع: مثلاً ۱۰ اصطلاح دربارهٔ پول.
+        Only add a Persian equivalent if it is a real, well-known idiom. Never invent one.
+        معادل فارسی فقط وقتی که ضرب‌المثل واقعی و جاافتاده باشد؛ هرگز ساختگی نه.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic / موضوع
+      options: [money, work, success-failure, difficulty, ease, time, emotions, relationships, communication, honesty, luck, food, animals, body, health, weather, everyday]
+    validations:
+      required: true
+  - type: textarea
+    id: idioms
+    attributes:
+      label: Idioms / اصطلاحات
+      description: "One per line: English idiom — Persian equivalent (or «ندارد»)"
+      placeholder: |
+        cost an arm and a leg — قیمتش سر به فلک می‌زنه
+        on the same page — ندارد
+    validations:
+      required: true
