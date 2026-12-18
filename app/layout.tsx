@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import Footer from "./components/Footer";
 import { Inter } from "next/font/google";
@@ -15,6 +15,10 @@ export const metadata: Metadata = {
   description: AppConfig.description,
   applicationName: AppConfig.name,
   openGraph: { siteName: AppConfig.name, locale: "fa_IR", type: "website" },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#be185d",
 };
 
 export default function RootLayout({

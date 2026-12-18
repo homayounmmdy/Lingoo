@@ -41,7 +41,7 @@ export default function SpeakButton({ text, label = "تلفظ" }: { text: string
       <button
         type="button"
         onClick={() => speak(slow ? 0.6 : 0.9)}
-        className="inline-flex items-center gap-1.5 rounded-full bg-[#4097f2] px-4 py-2 text-sm text-white transition hover:bg-[#2f86e0]"
+        className="inline-flex items-center gap-1.5 rounded-full bg-[#1d6fc4] px-4 py-2 text-sm text-white transition hover:bg-[#185a9f]"
         aria-label={`${label}: ${text}`}
       >
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
@@ -50,8 +50,8 @@ export default function SpeakButton({ text, label = "تلفظ" }: { text: string
         </svg>
         {label}
       </button>
-      <label className="inline-flex cursor-pointer items-center gap-1 text-xs text-gray-500">
-        <input type="checkbox" checked={slow} onChange={(e) => setSlow(e.target.checked)} className="accent-[#4097f2]" />
+      <label className="inline-flex cursor-pointer items-center gap-1 text-xs text-gray-600">
+        <input type="checkbox" checked={slow} onChange={(e) => setSlow(e.target.checked)} className="accent-[#1d6fc4]" />
         آهسته
       </label>
     </span>

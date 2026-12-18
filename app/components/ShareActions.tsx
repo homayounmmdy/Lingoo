@@ -117,10 +117,10 @@ export default function ShareActions(props: Props) {
       <button type="button" onClick={copy} className="rounded-full border border-black/10 bg-white px-4 py-2 text-sm text-gray-700 hover:border-[#f74697]/50">
         کپی
       </button>
-      <button type="button" onClick={shareCard} className="rounded-full bg-[#f74697] px-4 py-2 text-sm text-white hover:bg-[#e23583]">
+      <button type="button" onClick={shareCard} className="rounded-full bg-[#be185d] px-4 py-2 text-sm text-white hover:bg-[#9d174d]">
         کارت اشتراک‌گذاری
       </button>
-      <span className="text-sm text-gray-500" aria-live="polite">
+      <span className="text-sm text-gray-600" aria-live="polite">
         {status}
       </span>
     </div>
