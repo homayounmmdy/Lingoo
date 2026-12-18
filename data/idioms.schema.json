@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ling00 idioms",
+  "description": "English idioms with their Persian equivalents. Validated by scripts/validate-idioms.mjs.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "english", "variants", "phonetic", "persianEquivalents", "literal", "meaning", "example", "exampleTranslation", "register", "tags", "reviewed"],
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "kebab-case slug of the English idiom, used in the URL" },
+      "english": { "type": "string", "minLength": 2 },
+      "variants": { "type": "array", "items": { "type": "string" } },
+      "phonetic": { "type": "string", "pattern": "^/.+/$", "description": "IPA between slashes" },
+      "persianEquivalents": { "type": "array", "maxItems": 4, "items": { "type": "string" }, "description": "Real Persian idioms with the same meaning. Empty when there is none; never invented." },
+      "literal": { "type": "string", "minLength": 2, "description": "Word-for-word Persian translation" },
+      "meaning": { "type": "string", "minLength": 5, "description": "What it means, in Persian" },
+      "example": { "type": "string", "minLength": 5 },
+      "exampleTranslation": { "type": "string", "minLength": 5 },
+      "register": { "enum": ["informal", "neutral", "formal"] },
+      "tags": { "type": "array", "minItems": 1, "maxItems": 3, "items": { "enum": ["money", "work", "success-failure", "difficulty", "ease", "time", "emotions", "relationships", "communication", "honesty", "luck", "food", "animals", "body", "health", "weather", "everyday"] } },
+      "reviewed": { "type": "boolean", "description": "true once a native speaker has checked the entry" }
+    }
+  }
+}

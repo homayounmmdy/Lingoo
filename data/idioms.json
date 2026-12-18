@@ -1,0 +1,6141 @@
+[
+  {
+    "id": "a-big-cheese",
+    "english": "a big cheese",
+    "variants": [],
+    "phonetic": "/ə bɪɡ tʃiːz/",
+    "persianEquivalents": [
+      "کله‌گنده"
+    ],
+    "literal": "یک پنیر بزرگ",
+    "meaning": "آدمی مهم و صاحب‌نفوذ در یک سازمان.",
+    "example": "His uncle is a big cheese at the bank.",
+    "exampleTranslation": "عمویش در بانک از کله‌گنده‌هاست.",
+    "register": "informal",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-big-fish-in-a-small-pond",
+    "english": "a big fish in a small pond",
+    "variants": [],
+    "phonetic": "/ə bɪɡ fɪʃ ɪn ə smɔːl pɑːnd/",
+    "persianEquivalents": [
+      "در شهر کورها، یک‌چشمی پادشاه است"
+    ],
+    "literal": "ماهی بزرگی در برکه‌ای کوچک",
+    "meaning": "کسی که فقط در محیطی کوچک و محدود مهم یا برجسته به حساب می‌آید.",
+    "example": "In our small town he's a big fish in a small pond, but in the capital nobody knows him.",
+    "exampleTranslation": "در شهر کوچک ما آدم مهمی است، ولی در شهر کورها یک‌چشمی پادشاه است؛ در پایتخت کسی او را نمی‌شناسد.",
+    "register": "neutral",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-bitter-pill-to-swallow",
+    "english": "a bitter pill to swallow",
+    "variants": [],
+    "phonetic": "/ə ˈbɪtər pɪl tə ˈswɑːloʊ/",
+    "persianEquivalents": [],
+    "literal": "قرصی تلخ برای قورت دادن",
+    "meaning": "واقعیت یا اتفاق ناخوشایندی که پذیرفتنش سخت است.",
+    "example": "Losing the final was a bitter pill to swallow.",
+    "exampleTranslation": "پذیرفتنِ باخت در فینال برایمان خیلی تلخ و سخت بود.",
+    "register": "neutral",
+    "tags": [
+      "health"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-blessing-in-disguise",
+    "english": "a blessing in disguise",
+    "variants": [],
+    "phonetic": "/ə ˈblɛsɪŋ ɪn dɪsˈɡaɪz/",
+    "persianEquivalents": [
+      "عدو شود سبب خیر اگر خدا خواهد"
+    ],
+    "literal": "نعمتی در لباس مبدل",
+    "meaning": "اتفاقی که در ابتدا بد به نظر می‌رسد ولی در نهایت به نفع آدم تمام می‌شود.",
+    "example": "Losing that job was a blessing in disguise — I started my own business.",
+    "exampleTranslation": "از دست دادن آن کار خیر بود؛ کسب‌وکار خودم را راه انداختم.",
+    "register": "neutral",
+    "tags": [
+      "luck"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-breeze",
+    "english": "a breeze",
+    "variants": [
+      "it's a breeze"
+    ],
+    "phonetic": "/ə briːz/",
+    "persianEquivalents": [
+      "مثل آب خوردن"
+    ],
+    "literal": "یک نسیم",
+    "meaning": "کاری بسیار آسان.",
+    "example": "Don't worry about the test — it's a breeze.",
+    "exampleTranslation": "نگران امتحان نباش؛ مثل آب خوردن است.",
+    "register": "informal",
+    "tags": [
+      "weather"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-catch-22",
+    "english": "a catch-22",
+    "variants": [
+      "a catch-22 situation"
+    ],
+    "phonetic": "/ə ˌkætʃ ˌtwɛnti ˈtuː/",
+    "persianEquivalents": [
+      "دور باطل"
+    ],
+    "literal": "تلهٔ ۲۲",
+    "meaning": "وضعیتی که در آن شرط‌ها همدیگر را نقض می‌کنند و راه خروجی نیست.",
+    "example": "It's a catch-22: you need experience to get a job, but you need a job to get experience.",
+    "exampleTranslation": "این یک دور باطل است: برای پیدا کردن کار سابقه لازم داری، و برای سابقه پیدا کردن کار.",
+    "register": "neutral",
+    "tags": [
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-close-call",
+    "english": "a close call",
+    "variants": [
+      "a close shave"
+    ],
+    "phonetic": "/ə ˈkloʊs ˈkɔːl/",
+    "persianEquivalents": [
+      "از بیخ گوش کسی گذشتن",
+      "به خیر گذشتن"
+    ],
+    "literal": "یک تماسِ نزدیک",
+    "meaning": "موقعیتی که آدم به سختی از خطر یا شکست جان سالم به در می‌برد.",
+    "example": "That truck nearly hit us — that was a close call!",
+    "exampleTranslation": "نزدیک بود آن کامیون به ما بزند؛ از بیخ گوشمان گذشت!",
+    "register": "informal",
+    "tags": [
+      "luck"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-couch-potato",
+    "english": "a couch potato",
+    "variants": [],
+    "phonetic": "/ə kaʊtʃ pəˈteɪtoʊ/",
+    "persianEquivalents": [],
+    "literal": "سیب‌زمینیِ روی مبل",
+    "meaning": "آدم تنبلی که بیشتر وقتش را روی مبل و جلوی تلویزیون می‌گذراند.",
+    "example": "Since he lost his job, he's become a real couch potato.",
+    "exampleTranslation": "از وقتی کارش را از دست داده، حسابی تنبل شده و از جلوی تلویزیون تکان نمی‌خورد.",
+    "register": "informal",
+    "tags": [
+      "food",
+      "everyday"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-dark-horse",
+    "english": "a dark horse",
+    "variants": [],
+    "phonetic": "/ə dɑːrk hɔːrs/",
+    "persianEquivalents": [
+      "اسب سیاه"
+    ],
+    "literal": "یک اسب تیره",
+    "meaning": "رقیب یا فردی ناشناخته که برخلاف انتظار موفق می‌شود.",
+    "example": "The new candidate turned out to be a dark horse in the election.",
+    "exampleTranslation": "نامزد تازه‌وارد اسب سیاه انتخابات از آب درآمد.",
+    "register": "neutral",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-fair-weather-friend",
+    "english": "a fair-weather friend",
+    "variants": [],
+    "phonetic": "/ə ˈfɛr ˌwɛðər frɛnd/",
+    "persianEquivalents": [
+      "رفیق نیمه‌راه"
+    ],
+    "literal": "دوستِ هوای خوب",
+    "meaning": "دوستی که فقط در روزهای خوب کنار آدم است و در سختی‌ها تنهایش می‌گذارد.",
+    "example": "When I got sick, I found out he was just a fair-weather friend.",
+    "exampleTranslation": "وقتی بیمار شدم، فهمیدم فقط رفیق نیمه‌راه است.",
+    "register": "neutral",
+    "tags": [
+      "weather"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-flash-in-the-pan",
+    "english": "a flash in the pan",
+    "variants": [],
+    "phonetic": "/ə ˈflæʃ ɪn ðə ˈpæn/",
+    "persianEquivalents": [
+      "تب تند زود عرق می‌کند"
+    ],
+    "literal": "جرقه‌ای در ماهیتابه",
+    "meaning": "موفقیتی ناگهانی که دوام نمی‌آورد و زود فراموش می‌شود.",
+    "example": "Critics called the band a flash in the pan, but they're still touring twenty years later.",
+    "exampleTranslation": "منتقدها می‌گفتند موفقیت این گروه زودگذر است، ولی بیست سال بعد هنوز تور می‌روند.",
+    "register": "neutral",
+    "tags": [
+      "success-failure"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-friend-in-need-is-a-friend-indeed",
+    "english": "a friend in need is a friend indeed",
+    "variants": [],
+    "phonetic": "/ə ˈfrɛnd ɪn ˈniːd ɪz ə ˈfrɛnd ɪnˈdiːd/",
+    "persianEquivalents": [
+      "دوست آن باشد که گیرد دست دوست / در پریشان‌حالی و درماندگی"
+    ],
+    "literal": "دوستی که در نیاز است، به راستی دوست است",
+    "meaning": "دوست واقعی کسی است که در روزهای سخت به کمکت می‌آید.",
+    "example": "She lent me money when no one else would — a friend in need is a friend indeed.",
+    "exampleTranslation": "وقتی هیچ‌کس قرض نمی‌داد، او به من پول داد؛ دوست آن باشد که گیرد دست دوست.",
+    "register": "neutral",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-guinea-pig",
+    "english": "a guinea pig",
+    "variants": [
+      "be a guinea pig"
+    ],
+    "phonetic": "/ə ˈɡɪni pɪɡ/",
+    "persianEquivalents": [
+      "موش آزمایشگاهی"
+    ],
+    "literal": "یک خوکچه‌ی هندی",
+    "meaning": "کسی که چیزی تازه را اولین بار روی او امتحان می‌کنند.",
+    "example": "I volunteered to be a guinea pig for the new app.",
+    "exampleTranslation": "داوطلب شدم موش آزمایشگاهیِ اپلیکیشن جدید باشم.",
+    "register": "informal",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-heart-to-heart",
+    "english": "a heart-to-heart",
+    "variants": [
+      "have a heart-to-heart"
+    ],
+    "phonetic": "/ə ˌhɑːrt tə ˈhɑːrt/",
+    "persianEquivalents": [
+      "درد دل کردن"
+    ],
+    "literal": "قلب به قلب",
+    "meaning": "گفت‌وگوی صمیمانه و صادقانه درباره‌ی احساسات یا مسائل شخصی.",
+    "example": "We had a heart-to-heart about our future.",
+    "exampleTranslation": "درباره‌ی آینده‌مان با هم درد دل کردیم.",
+    "register": "neutral",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-little-bird-told-me",
+    "english": "a little bird told me",
+    "variants": [],
+    "phonetic": "/ə ˈlɪtəl ˈbɜːrd toʊld miː/",
+    "persianEquivalents": [],
+    "literal": "یک پرنده‌ی کوچک به من گفت",
+    "meaning": "وقتی نمی‌خواهی بگویی خبری را از چه کسی شنیده‌ای.",
+    "example": "A little bird told me it's your birthday today.",
+    "exampleTranslation": "یکی بهم خبر داده که امروز تولدت است.",
+    "register": "informal",
+    "tags": [
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-lump-in-ones-throat",
+    "english": "a lump in one's throat",
+    "variants": [],
+    "phonetic": "/ə ˈlʌmp ɪn wʌnz ˈθroʊt/",
+    "persianEquivalents": [
+      "بغض گلوی کسی را گرفتن"
+    ],
+    "literal": "یک توده در گلوی کسی",
+    "meaning": "احساس گرفتگی در گلو به خاطر غم یا احساساتی شدن.",
+    "example": "I had a lump in my throat as I said goodbye to my parents.",
+    "exampleTranslation": "موقع خداحافظی با پدر و مادرم بغض گلویم را گرفته بود.",
+    "register": "neutral",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-no-brainer",
+    "english": "a no-brainer",
+    "variants": [],
+    "phonetic": "/ə ˌnoʊ ˈbreɪnər/",
+    "persianEquivalents": [
+      "مثل دو دوتا چهارتا"
+    ],
+    "literal": "بی‌مغز",
+    "meaning": "تصمیمی آن‌قدر واضح که نیازی به فکر کردن ندارد.",
+    "example": "A free upgrade at the same price? That's a no-brainer.",
+    "exampleTranslation": "ارتقای رایگان با همان قیمت؟ این که دیگر فکر کردن ندارد.",
+    "register": "informal",
+    "tags": [
+      "ease"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-pain-in-the-neck",
+    "english": "a pain in the neck",
+    "variants": [],
+    "phonetic": "/ə peɪn ɪn ðə nɛk/",
+    "persianEquivalents": [
+      "بلای جان"
+    ],
+    "literal": "دردی در گردن",
+    "meaning": "آدم یا چیزی آزاردهنده و دردسرساز.",
+    "example": "Filling out these tax forms is a real pain in the neck.",
+    "exampleTranslation": "پر کردن این فرم‌های مالیاتی واقعاً بلای جان است.",
+    "register": "informal",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-shoulder-to-cry-on",
+    "english": "a shoulder to cry on",
+    "variants": [],
+    "phonetic": "/ə ˈʃoʊldər tə ˈkraɪ ɑn/",
+    "persianEquivalents": [
+      "سنگ صبور"
+    ],
+    "literal": "شانه‌ای برای گریه کردن روی آن",
+    "meaning": "کسی که در غم و ناراحتی به حرفت گوش می‌دهد و دلداری‌ات می‌دهد.",
+    "example": "When my marriage ended, my sister was always a shoulder to cry on.",
+    "exampleTranslation": "وقتی ازدواجم به هم خورد، خواهرم همیشه سنگ صبورم بود.",
+    "register": "neutral",
+    "tags": [
+      "relationships",
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-sight-for-sore-eyes",
+    "english": "a sight for sore eyes",
+    "variants": [],
+    "phonetic": "/ə saɪt fɔːr sɔːr aɪz/",
+    "persianEquivalents": [
+      "چشمم به جمالت روشن"
+    ],
+    "literal": "منظره‌ای برای چشم‌های دردمند",
+    "meaning": "کسی یا چیزی که دیدنش بسیار خوشحال‌کننده است.",
+    "example": "You're a sight for sore eyes! I haven't seen you in years.",
+    "exampleTranslation": "چشمم به جمالت روشن! سال‌هاست ندیده‌امت.",
+    "register": "informal",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-slap-on-the-wrist",
+    "english": "a slap on the wrist",
+    "variants": [],
+    "phonetic": "/ə slæp ɑːn ðə rɪst/",
+    "persianEquivalents": [],
+    "literal": "یک ضربه روی مچ دست",
+    "meaning": "تنبیهی بسیار سبک برای کاری که سزاوار مجازات سنگین‌تری است.",
+    "example": "He stole thousands but got only a slap on the wrist.",
+    "exampleTranslation": "هزاران دلار دزدید، ولی فقط یک تنبیه خیلی سبک شد.",
+    "register": "neutral",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-snake-in-the-grass",
+    "english": "a snake in the grass",
+    "variants": [],
+    "phonetic": "/ə sneɪk ɪn ðə ɡræs/",
+    "persianEquivalents": [
+      "مار خوش خط و خال"
+    ],
+    "literal": "ماری در میان علف‌ها",
+    "meaning": "آدم دورو و خائنی که ظاهرش دوستانه است.",
+    "example": "I trusted him, but he turned out to be a snake in the grass.",
+    "exampleTranslation": "به او اعتماد داشتم، ولی مار خوش خط و خالی از آب درآمد.",
+    "register": "informal",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-stitch-in-time-saves-nine",
+    "english": "a stitch in time saves nine",
+    "variants": [],
+    "phonetic": "/ə ˈstɪtʃ ɪn ˈtaɪm ˈseɪvz ˈnaɪn/",
+    "persianEquivalents": [
+      "علاج واقعه را پیش از وقوع باید کرد"
+    ],
+    "literal": "یک بخیهٔ به‌موقع، نُه بخیه را صرفه‌جویی می‌کند",
+    "meaning": "اگر مشکلی را زود حل کنی، از بزرگ‌تر شدنش جلوگیری می‌کنی.",
+    "example": "Fix that leak now — a stitch in time saves nine.",
+    "exampleTranslation": "همین حالا آن نشتی را درست کن؛ علاج واقعه را پیش از وقوع باید کرد.",
+    "register": "neutral",
+    "tags": [
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-taste-of-ones-own-medicine",
+    "english": "a taste of one's own medicine",
+    "variants": [
+      "give someone a taste of their own medicine"
+    ],
+    "phonetic": "/ə teɪst əv wʌnz oʊn ˈmɛdɪsən/",
+    "persianEquivalents": [
+      "از هر دست بدهی، از همان دست پس می‌گیری",
+      "چاه مکن بهر کسی، اول خودت دوم کسی"
+    ],
+    "literal": "مزه‌ی داروی خودِ کسی",
+    "meaning": "همان رفتار بدی که کسی با دیگران داشته، با خودش شود.",
+    "example": "He's always late, so we gave him a taste of his own medicine and made him wait.",
+    "exampleTranslation": "او همیشه دیر می‌کند، برای همین ما هم منتظرش گذاشتیم تا بفهمد چه حسی دارد.",
+    "register": "informal",
+    "tags": [
+      "health"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-tough-cookie",
+    "english": "a tough cookie",
+    "variants": [],
+    "phonetic": "/ə tʌf ˈkʊki/",
+    "persianEquivalents": [
+      "پوست‌کلفت"
+    ],
+    "literal": "یک بیسکویت سفت",
+    "meaning": "آدمی سرسخت و مقاوم که در برابر سختی‌ها کم نمی‌آورد.",
+    "example": "Don't worry about her — she's a tough cookie.",
+    "exampleTranslation": "نگرانش نباش؛ پوست‌کلفت است.",
+    "register": "informal",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-tough-nut-to-crack",
+    "english": "a tough nut to crack",
+    "variants": [
+      "a hard nut to crack"
+    ],
+    "phonetic": "/ə ˈtʌf ˈnʌt tə ˈkræk/",
+    "persianEquivalents": [
+      "گره کور"
+    ],
+    "literal": "گردویی سفت برای شکستن",
+    "meaning": "مسئله یا آدمی که حل کردن یا کنار آمدن با او خیلی سخت است.",
+    "example": "This bug is a tough nut to crack.",
+    "exampleTranslation": "این باگ یک گره کور است.",
+    "register": "informal",
+    "tags": [
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-walk-in-the-park",
+    "english": "a walk in the park",
+    "variants": [],
+    "phonetic": "/ə ˈwɔːk ɪn ðə ˈpɑːrk/",
+    "persianEquivalents": [
+      "مثل آب خوردن"
+    ],
+    "literal": "قدم زدن در پارک",
+    "meaning": "کاری بسیار آسان و بی‌دردسر.",
+    "example": "After all that training, the 5K race was a walk in the park.",
+    "exampleTranslation": "بعد از آن همه تمرین، مسابقهٔ پنج کیلومتری برایم مثل آب خوردن بود.",
+    "register": "informal",
+    "tags": [
+      "ease"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-weight-off-ones-shoulders",
+    "english": "a weight off one's shoulders",
+    "variants": [
+      "a load off one's mind"
+    ],
+    "phonetic": "/ə ˈweɪt ɔːf wʌnz ˈʃoʊldərz/",
+    "persianEquivalents": [
+      "باری از دوش کسی برداشته شدن",
+      "خیال کسی راحت شدن"
+    ],
+    "literal": "وزنه‌ای از روی شانه‌های کسی",
+    "meaning": "رهایی از نگرانی یا مسئولیتی سنگین و احساس آرامش.",
+    "example": "Finishing my thesis was a huge weight off my shoulders.",
+    "exampleTranslation": "تمام کردن پایان‌نامه‌ام باری سنگین را از دوشم برداشت.",
+    "register": "neutral",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "a-wolf-in-sheeps-clothing",
+    "english": "a wolf in sheep's clothing",
+    "variants": [],
+    "phonetic": "/ə ˈwʊlf ɪn ˈʃiːps ˈkloʊðɪŋ/",
+    "persianEquivalents": [
+      "گرگ در لباس میش",
+      "مار خوش‌خط و خال"
+    ],
+    "literal": "گرگی در لباس گوسفند",
+    "meaning": "کسی که ظاهری بی‌آزار و مهربان دارد ولی در باطن خطرناک یا بدخواه است.",
+    "example": "Be careful with him — he's a wolf in sheep's clothing.",
+    "exampleTranslation": "مراقبش باش؛ گرگ در لباس میش است.",
+    "register": "neutral",
+    "tags": [
+      "honesty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "above-board",
+    "english": "above board",
+    "variants": [
+      "aboveboard"
+    ],
+    "phonetic": "/əˈbʌv ˈbɔːrd/",
+    "persianEquivalents": [
+      "بی‌شیله‌پیله",
+      "روراست"
+    ],
+    "literal": "بالای میز",
+    "meaning": "کاملاً قانونی، صادقانه و بدون پنهان‌کاری.",
+    "example": "Don't worry, the deal is completely above board.",
+    "exampleTranslation": "نگران نباش، این معامله کاملاً روراست و قانونی است.",
+    "register": "neutral",
+    "tags": [
+      "honesty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "actions-speak-louder-than-words",
+    "english": "actions speak louder than words",
+    "variants": [],
+    "phonetic": "/ˈækʃənz spiːk ˈlaʊdər ðən ˈwɜːrdz/",
+    "persianEquivalents": [
+      "دو صد گفته چون نیم کردار نیست",
+      "به عمل کار برآید، به سخندانی نیست"
+    ],
+    "literal": "کارها بلندتر از حرف‌ها سخن می‌گویند",
+    "meaning": "آنچه انجام می‌دهی از آنچه می‌گویی مهم‌تر و گویاتر است.",
+    "example": "He keeps promising to help, but actions speak louder than words.",
+    "exampleTranslation": "مدام قول کمک می‌دهد، ولی دو صد گفته چون نیم کردار نیست.",
+    "register": "neutral",
+    "tags": [
+      "communication",
+      "honesty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "against-all-odds",
+    "english": "against all odds",
+    "variants": [
+      "against the odds"
+    ],
+    "phonetic": "/əˈɡɛnst ɔːl ˈɑdz/",
+    "persianEquivalents": [],
+    "literal": "برخلاف همه‌ی احتمال‌ها",
+    "meaning": "با وجود همه‌ی سختی‌ها و احتمال کم موفقیت.",
+    "example": "Against all odds, the small team won the championship.",
+    "exampleTranslation": "برخلاف همه‌ی پیش‌بینی‌ها، آن تیم کوچک قهرمان شد.",
+    "register": "neutral",
+    "tags": [
+      "luck"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "against-the-clock",
+    "english": "against the clock",
+    "variants": [
+      "a race against the clock"
+    ],
+    "phonetic": "/əˈɡɛnst ðə ˈklɑːk/",
+    "persianEquivalents": [],
+    "literal": "در برابر ساعت",
+    "meaning": "با عجله و در رقابت با زمان، برای تمام کردن کاری پیش از مهلت.",
+    "example": "The team is working against the clock to fix the bug before launch.",
+    "exampleTranslation": "تیم با عجله و در رقابت با زمان کار می‌کند تا باگ را پیش از انتشار درست کند.",
+    "register": "neutral",
+    "tags": [
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "all-thumbs",
+    "english": "all thumbs",
+    "variants": [
+      "be all thumbs"
+    ],
+    "phonetic": "/ɔːl θʌmz/",
+    "persianEquivalents": [
+      "دست‌وپاچلفتی"
+    ],
+    "literal": "همه‌اش شست",
+    "meaning": "در کارهای دستی بسیار ناشی و بی‌دست‌وپا بودن.",
+    "example": "I'm all thumbs when it comes to fixing things.",
+    "exampleTranslation": "در تعمیر وسایل خیلی دست‌وپاچلفتی‌ام.",
+    "register": "informal",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "an-eye-for-an-eye",
+    "english": "an eye for an eye",
+    "variants": [
+      "an eye for an eye, a tooth for a tooth"
+    ],
+    "phonetic": "/ən aɪ fɔːr ən aɪ/",
+    "persianEquivalents": [
+      "جواب های، هوی است"
+    ],
+    "literal": "چشمی در برابر چشمی",
+    "meaning": "تلافی کردن کار بد با کاری مشابه.",
+    "example": "He believes in an eye for an eye, but revenge rarely solves anything.",
+    "exampleTranslation": "او معتقد است جواب های، هوی است، ولی انتقام کم‌تر چیزی را حل می‌کند.",
+    "register": "neutral",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "an-uphill-battle",
+    "english": "an uphill battle",
+    "variants": [
+      "an uphill struggle"
+    ],
+    "phonetic": "/ən ˈʌpˌhɪl ˈbætəl/",
+    "persianEquivalents": [
+      "کار حضرت فیل"
+    ],
+    "literal": "نبردی رو به سربالایی",
+    "meaning": "تلاشی بسیار سخت با احتمال موفقیت کم.",
+    "example": "Getting a visa as a freelancer can be an uphill battle.",
+    "exampleTranslation": "گرفتن ویزا به‌عنوان فریلنسر می‌تواند کار حضرت فیل باشد.",
+    "register": "neutral",
+    "tags": [
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "around-the-clock",
+    "english": "around the clock",
+    "variants": [
+      "round the clock"
+    ],
+    "phonetic": "/əˈraʊnd ðə ˈklɑːk/",
+    "persianEquivalents": [
+      "شب و روز"
+    ],
+    "literal": "دور ساعت",
+    "meaning": "بیست‌وچهار ساعته و بدون توقف.",
+    "example": "Nurses work around the clock in this ward.",
+    "exampleTranslation": "پرستارها در این بخش شبانه‌روز کار می‌کنند.",
+    "register": "neutral",
+    "tags": [
+      "time",
+      "work"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "as-cool-as-a-cucumber",
+    "english": "as cool as a cucumber",
+    "variants": [],
+    "phonetic": "/æz kuːl æz ə ˈkjuːkʌmbər/",
+    "persianEquivalents": [
+      "خم به ابرو نیاوردن"
+    ],
+    "literal": "به خنکیِ یک خیار",
+    "meaning": "در شرایط سخت بسیار آرام و خونسرد بودن.",
+    "example": "Even during the interview, she was as cool as a cucumber.",
+    "exampleTranslation": "حتی در مصاحبه هم خم به ابرو نیاورد و کاملاً خونسرد بود.",
+    "register": "informal",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "as-fit-as-a-fiddle",
+    "english": "as fit as a fiddle",
+    "variants": [],
+    "phonetic": "/æz fɪt æz ə ˈfɪdəl/",
+    "persianEquivalents": [
+      "مثل شاخ شمشاد"
+    ],
+    "literal": "به سرحالیِ یک ویولن",
+    "meaning": "کاملاً سالم و سرحال.",
+    "example": "My grandfather is 85 and still as fit as a fiddle.",
+    "exampleTranslation": "پدربزرگم ۸۵ سال دارد و هنوز مثل شاخ شمشاد است.",
+    "register": "informal",
+    "tags": [
+      "health"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "at-a-loss-for-words",
+    "english": "at a loss for words",
+    "variants": [
+      "lost for words"
+    ],
+    "phonetic": "/æt ə ˈlɔːs fər ˈwɜːrdz/",
+    "persianEquivalents": [
+      "زبان کسی بند آمدن",
+      "هاج و واج ماندن"
+    ],
+    "literal": "در فقدانِ کلمات",
+    "meaning": "از تعجب یا هیجان نتوانستن چیزی بگویی.",
+    "example": "When they gave me the award, I was at a loss for words.",
+    "exampleTranslation": "وقتی جایزه را به من دادند، زبانم بند آمده بود.",
+    "register": "neutral",
+    "tags": [
+      "communication",
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "at-deaths-door",
+    "english": "at death's door",
+    "variants": [],
+    "phonetic": "/æt dɛθs dɔːr/",
+    "persianEquivalents": [
+      "پایش لب گور است"
+    ],
+    "literal": "دمِ درِ مرگ",
+    "meaning": "به شدت بیمار و نزدیک به مرگ بودن.",
+    "example": "He was at death's door last year, but now he's fully recovered.",
+    "exampleTranslation": "پارسال پایش لب گور بود، ولی حالا کاملاً خوب شده.",
+    "register": "neutral",
+    "tags": [
+      "health"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "at-ones-wits-end",
+    "english": "at one's wits' end",
+    "variants": [],
+    "phonetic": "/æt wʌnz ˈwɪts ɛnd/",
+    "persianEquivalents": [
+      "عقل کسی به جایی قد ندادن",
+      "دست کسی به جایی بند نبودن"
+    ],
+    "literal": "در انتهای عقل خود",
+    "meaning": "آن‌قدر درمانده و مستأصل بودن که دیگر ندانی چه کنی.",
+    "example": "The baby won't stop crying and I'm at my wits' end.",
+    "exampleTranslation": "بچه یک‌ریز گریه می‌کند و دیگر عقلم به جایی قد نمی‌دهد.",
+    "register": "neutral",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "at-the-eleventh-hour",
+    "english": "at the eleventh hour",
+    "variants": [],
+    "phonetic": "/æt ði ɪˈlɛvənθ ˈaʊər/",
+    "persianEquivalents": [
+      "دقیقهٔ نود"
+    ],
+    "literal": "در ساعت یازدهم",
+    "meaning": "در آخرین لحظهٔ ممکن.",
+    "example": "The contract was signed at the eleventh hour.",
+    "exampleTranslation": "قرارداد در دقیقهٔ نود امضا شد.",
+    "register": "neutral",
+    "tags": [
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "back-on-ones-feet",
+    "english": "back on one's feet",
+    "variants": [
+      "get back on one's feet"
+    ],
+    "phonetic": "/bæk ɑːn wʌnz fiːt/",
+    "persianEquivalents": [
+      "سرپا شدن"
+    ],
+    "literal": "دوباره روی پاهای خود",
+    "meaning": "بعد از بیماری یا مشکل، دوباره بهبود یافتن و به حالت عادی برگشتن.",
+    "example": "After the surgery, it took him a month to get back on his feet.",
+    "exampleTranslation": "بعد از جراحی، یک ماه طول کشید تا دوباره سرپا شود.",
+    "register": "neutral",
+    "tags": [
+      "health"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "back-to-square-one",
+    "english": "back to square one",
+    "variants": [],
+    "phonetic": "/ˈbæk tə ˈskwɛr ˈwʌn/",
+    "persianEquivalents": [
+      "روز از نو، روزی از نو",
+      "برگشتن به خانهٔ اول"
+    ],
+    "literal": "برگشت به خانهٔ شمارهٔ یک",
+    "meaning": "بعد از شکست، دوباره به نقطهٔ شروع برگشتن.",
+    "example": "The investor pulled out, so we're back to square one.",
+    "exampleTranslation": "سرمایه‌گذار کنار کشید؛ پس روز از نو، روزی از نو.",
+    "register": "informal",
+    "tags": [
+      "success-failure"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "back-to-the-drawing-board",
+    "english": "back to the drawing board",
+    "variants": [],
+    "phonetic": "/ˈbæk tə ðə ˈdrɔːɪŋ ˌbɔːrd/",
+    "persianEquivalents": [
+      "از صفر شروع کردن"
+    ],
+    "literal": "برگشت به میز طراحی",
+    "meaning": "وقتی طرحی شکست خورده، باید از اول دوباره طراحی و برنامه‌ریزی کرد.",
+    "example": "The client hated the design, so it's back to the drawing board.",
+    "exampleTranslation": "مشتری اصلاً از طرح خوشش نیامد، پس باید از صفر شروع کنیم.",
+    "register": "informal",
+    "tags": [
+      "work",
+      "success-failure"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "bad-blood",
+    "english": "bad blood",
+    "variants": [],
+    "phonetic": "/bæd blʌd/",
+    "persianEquivalents": [
+      "پدرکشتگی"
+    ],
+    "literal": "خون بد",
+    "meaning": "دشمنی و کدورت قدیمی میان دو نفر یا دو گروه.",
+    "example": "There has always been a lot of bad blood between the two families.",
+    "exampleTranslation": "بین این دو خانواده همیشه کدورت زیادی بوده است.",
+    "register": "neutral",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "bang-for-the-buck",
+    "english": "bang for the buck",
+    "variants": [
+      "more bang for your buck"
+    ],
+    "phonetic": "/bæŋ fɔːr ðə bʌk/",
+    "persianEquivalents": [],
+    "literal": "صدای انفجار در برابر دلار",
+    "meaning": "ارزش گرفتن در برابر پولی که می‌دهی؛ صرفه داشتن.",
+    "example": "How much bang for the buck did you really think you would get from a twelve-year-old car?",
+    "exampleTranslation": "واقعاً فکر می‌کردی یک ماشین دوازده‌ساله به پولش بیرزد؟",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "be-all-ears",
+    "english": "be all ears",
+    "variants": [
+      "I'm all ears"
+    ],
+    "phonetic": "/bi ɔːl ɪrz/",
+    "persianEquivalents": [
+      "سراپا گوش بودن"
+    ],
+    "literal": "تماماً گوش بودن",
+    "meaning": "با دقت و اشتیاق کامل گوش دادن.",
+    "example": "Tell me what happened — I'm all ears.",
+    "exampleTranslation": "بگو چه شد؛ سراپا گوشم.",
+    "register": "informal",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "be-in-the-black",
+    "english": "be in the black",
+    "variants": [],
+    "phonetic": "/bi ɪn ðə blæk/",
+    "persianEquivalents": [],
+    "literal": "در سیاه بودن",
+    "meaning": "سودده بودن یا بدهکار نبودن حساب.",
+    "example": "I wish my accounts were in the black.",
+    "exampleTranslation": "کاش حساب‌هایم بدهکار نبود و سود داشتم.",
+    "register": "neutral",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "beat-a-dead-horse",
+    "english": "beat a dead horse",
+    "variants": [
+      "flog a dead horse"
+    ],
+    "phonetic": "/biːt ə dɛd hɔːrs/",
+    "persianEquivalents": [
+      "آب در هاون کوبیدن"
+    ],
+    "literal": "اسب مرده را زدن",
+    "meaning": "وقت گذاشتن روی موضوعی که دیگر تمام شده یا هیچ فایده‌ای ندارد.",
+    "example": "We've already decided, so stop beating a dead horse.",
+    "exampleTranslation": "ما تصمیممان را گرفته‌ایم؛ دیگر آب در هاون نکوب.",
+    "register": "informal",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "beat-around-the-bush",
+    "english": "beat around the bush",
+    "variants": [
+      "beat about the bush"
+    ],
+    "phonetic": "/biːt əˈraʊnd ðə ˈbʊʃ/",
+    "persianEquivalents": [
+      "حاشیه رفتن",
+      "مقدمه‌چینی کردن"
+    ],
+    "literal": "دور بوته زدن",
+    "meaning": "به جای گفتن اصل حرف، طفره رفتن و از موضوع اصلی دوری کردن.",
+    "example": "Stop beating around the bush and tell me what happened.",
+    "exampleTranslation": "این‌قدر حاشیه نرو و بگو چه اتفاقی افتاده.",
+    "register": "informal",
+    "tags": [
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "beginners-luck",
+    "english": "beginner's luck",
+    "variants": [],
+    "phonetic": "/bɪˈɡɪnərz ˈlʌk/",
+    "persianEquivalents": [],
+    "literal": "شانس مبتدی",
+    "meaning": "موفقیت غیرمنتظره‌ی کسی که بار اول است کاری را انجام می‌دهد.",
+    "example": "I won my first chess game, but it was just beginner's luck.",
+    "exampleTranslation": "اولین بازی شطرنجم را بردم، ولی فقط شانس اولی‌ها بود.",
+    "register": "neutral",
+    "tags": [
+      "luck"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "behind-someones-back",
+    "english": "behind someone's back",
+    "variants": [],
+    "phonetic": "/bɪˈhaɪnd ˈsʌmwʌnz bæk/",
+    "persianEquivalents": [
+      "پشت سر کسی حرف زدن"
+    ],
+    "literal": "پشتِ کمرِ کسی",
+    "meaning": "بدون اطلاع کسی و پنهانی، معمولاً به ضرر او.",
+    "example": "I can't believe they were talking about me behind my back.",
+    "exampleTranslation": "باورم نمی‌شود پشت سرم حرف می‌زدند.",
+    "register": "neutral",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "behind-the-times",
+    "english": "behind the times",
+    "variants": [],
+    "phonetic": "/bɪˈhaɪnd ðə ˈtaɪmz/",
+    "persianEquivalents": [
+      "از قافله عقب ماندن"
+    ],
+    "literal": "پشت زمان‌ها",
+    "meaning": "قدیمی و عقب‌مانده از روش‌ها یا فناوری‌های روز.",
+    "example": "Our school's computers are really behind the times.",
+    "exampleTranslation": "کامپیوترهای مدرسهٔ ما واقعاً از قافله عقب مانده‌اند.",
+    "register": "neutral",
+    "tags": [
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "bend-over-backwards",
+    "english": "bend over backwards",
+    "variants": [
+      "lean over backwards"
+    ],
+    "phonetic": "/bɛnd ˈoʊvər ˈbækwərdz/",
+    "persianEquivalents": [
+      "سنگ تمام گذاشتن",
+      "از جان مایه گذاشتن"
+    ],
+    "literal": "به عقب خم شدن",
+    "meaning": "برای کمک به کسی یا راضی کردن او، خیلی بیشتر از معمول تلاش کردن.",
+    "example": "The hotel staff bent over backwards to make us comfortable.",
+    "exampleTranslation": "کارکنان هتل برای راحتی ما سنگ تمام گذاشتند.",
+    "register": "informal",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "better-late-than-never",
+    "english": "better late than never",
+    "variants": [],
+    "phonetic": "/ˈbɛtər ˈleɪt ðən ˈnɛvər/",
+    "persianEquivalents": [
+      "ماهی را هر وقت از آب بگیری تازه است"
+    ],
+    "literal": "دیر بهتر از هرگز",
+    "meaning": "انجام دادن کاری با تأخیر، بهتر از انجام ندادنش است.",
+    "example": "He finally replied to my email after a month — better late than never.",
+    "exampleTranslation": "بعد از یک ماه بالاخره جواب ایمیلم را داد؛ ماهی را هر وقت از آب بگیری تازه است.",
+    "register": "neutral",
+    "tags": [
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "between-a-rock-and-a-hard-place",
+    "english": "between a rock and a hard place",
+    "variants": [],
+    "phonetic": "/bɪˈtwiːn ə ˈrɑːk ənd ə ˈhɑːrd ˈpleɪs/",
+    "persianEquivalents": [
+      "نه راه پس داشتن، نه راه پیش",
+      "از این‌جا رانده و از آن‌جا مانده"
+    ],
+    "literal": "بین یک صخره و یک جای سخت",
+    "meaning": "در موقعیتی بودن که مجبوری از بین دو گزینهٔ بد یکی را انتخاب کنی.",
+    "example": "I'm between a rock and a hard place: take the bad offer or stay unemployed.",
+    "exampleTranslation": "نه راه پس دارم نه راه پیش: یا پیشنهاد بد را قبول کنم یا بیکار بمانم.",
+    "register": "informal",
+    "tags": [
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "birds-of-a-feather-flock-together",
+    "english": "birds of a feather flock together",
+    "variants": [
+      "birds of a feather"
+    ],
+    "phonetic": "/ˈbɜːrdz əv ə ˈfɛðər flɑk təˈɡɛðər/",
+    "persianEquivalents": [
+      "کبوتر با کبوتر، باز با باز / کند هم‌جنس با هم‌جنس پرواز",
+      "خدا در و تخته را خوب با هم جور کرده"
+    ],
+    "literal": "پرندگانِ هم‌پَر با هم دسته می‌شوند",
+    "meaning": "آدم‌هایی که شبیه هم هستند معمولاً با هم دوست و هم‌نشین می‌شوند.",
+    "example": "All his friends are into gaming too — birds of a feather flock together.",
+    "exampleTranslation": "همه‌ی دوستانش هم اهل بازی‌اند؛ کبوتر با کبوتر، باز با باز.",
+    "register": "neutral",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "bite-off-more-than-one-can-chew",
+    "english": "bite off more than one can chew",
+    "variants": [],
+    "phonetic": "/ˈbaɪt ɔːf ˈmɔːr ðən wʌn kən ˈtʃuː/",
+    "persianEquivalents": [
+      "لقمه را بزرگ‌تر از دهان برداشتن",
+      "سنگ بزرگ علامت نزدن است"
+    ],
+    "literal": "بیشتر از آنچه می‌توان جوید گاز زدن",
+    "meaning": "کاری بزرگ‌تر از توان خود به عهده گرفتن.",
+    "example": "Taking three freelance projects at once, I really bit off more than I could chew.",
+    "exampleTranslation": "با گرفتن سه پروژهٔ فریلنس با هم، واقعاً لقمه را بزرگ‌تر از دهانم برداشتم.",
+    "register": "informal",
+    "tags": [
+      "work",
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "bite-ones-tongue",
+    "english": "bite one's tongue",
+    "variants": [
+      "hold one's tongue"
+    ],
+    "phonetic": "/baɪt wʌnz ˈtʌŋ/",
+    "persianEquivalents": [
+      "زبان به دهان گرفتن",
+      "جلوی زبان خود را گرفتن"
+    ],
+    "literal": "زبان خود را گاز گرفتن",
+    "meaning": "با وجود میل به گفتن چیزی، به زحمت ساکت ماندن.",
+    "example": "I wanted to argue, but I bit my tongue.",
+    "exampleTranslation": "می‌خواستم جوابش را بدهم، ولی جلوی زبانم را گرفتم.",
+    "register": "neutral",
+    "tags": [
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "bite-the-bullet",
+    "english": "bite the bullet",
+    "variants": [],
+    "phonetic": "/ˈbaɪt ðə ˈbʊlɪt/",
+    "persianEquivalents": [
+      "دندان روی جگر گذاشتن",
+      "دل را به دریا زدن"
+    ],
+    "literal": "گلوله را گاز گرفتن",
+    "meaning": "با وجود ناخوشایند بودن، کار سختی را شجاعانه انجام دادن یا پذیرفتن.",
+    "example": "I finally bit the bullet and went to the dentist.",
+    "exampleTranslation": "بالاخره دل را به دریا زدم و رفتم دندان‌پزشکی.",
+    "register": "neutral",
+    "tags": [
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "black-and-white",
+    "english": "black and white",
+    "variants": [
+      "in black and white"
+    ],
+    "phonetic": "/blæk ənd waɪt/",
+    "persianEquivalents": [],
+    "literal": "سیاه و سفید",
+    "meaning": "دیدن مسائل به‌صورت کاملاً درست یا غلط، بدون حالت میانه.",
+    "example": "He tries to see everything in black and white although he knows this is impossible.",
+    "exampleTranslation": "او سعی می‌کند همه چیز را سیاه و سفید ببیند، با اینکه می‌داند ممکن نیست.",
+    "register": "neutral",
+    "tags": [
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "black-sheep",
+    "english": "black sheep",
+    "variants": [
+      "the black sheep of the family"
+    ],
+    "phonetic": "/blæk ʃiːp/",
+    "persianEquivalents": [
+      "وصلهٔ ناجور"
+    ],
+    "literal": "گوسفند سیاه",
+    "meaning": "کسی که با بقیهٔ خانواده یا گروه فرق دارد و مایهٔ شرمساری آنهاست.",
+    "example": "John is the black sheep in his family and is the only member who has not made a success of his life.",
+    "exampleTranslation": "جان وصلهٔ ناجور خانواده است و تنها کسی است که در زندگی موفق نشده.",
+    "register": "neutral",
+    "tags": [
+      "relationships",
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "blood-is-thicker-than-water",
+    "english": "blood is thicker than water",
+    "variants": [],
+    "phonetic": "/ˈblʌd ɪz ˈθɪkər ðən ˈwɔːtər/",
+    "persianEquivalents": [
+      "گوشت هم را بخورند، استخوان هم را دور نمی‌اندازند"
+    ],
+    "literal": "خون از آب غلیظ‌تر است",
+    "meaning": "پیوند خانوادگی از هر رابطه‌ی دیگری محکم‌تر و مهم‌تر است.",
+    "example": "They argue a lot, but blood is thicker than water — they'd do anything for each other.",
+    "exampleTranslation": "زیاد با هم دعوا می‌کنند، ولی گوشت هم را بخورند استخوان هم را دور نمی‌اندازند.",
+    "register": "neutral",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "born-with-a-silver-spoon-in-ones-mouth",
+    "english": "born with a silver spoon in one's mouth",
+    "variants": [
+      "born with a silver spoon"
+    ],
+    "phonetic": "/bɔːrn wɪð ə ˈsɪlvər ˈspuːn ɪn wʌnz ˈmaʊθ/",
+    "persianEquivalents": [
+      "لای پر قو بزرگ شدن"
+    ],
+    "literal": "با قاشق نقره در دهان به دنیا آمدن",
+    "meaning": "در خانواده‌ای ثروتمند به دنیا آمدن و از کودکی در رفاه بودن.",
+    "example": "He's never had to work hard — he was born with a silver spoon in his mouth.",
+    "exampleTranslation": "هیچ‌وقت مجبور نبوده سخت کار کند؛ لای پر قو بزرگ شده.",
+    "register": "neutral",
+    "tags": [
+      "luck"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "break-a-leg",
+    "english": "break a leg",
+    "variants": [],
+    "phonetic": "/breɪk ə lɛɡ/",
+    "persianEquivalents": [],
+    "literal": "پایت را بشکن",
+    "meaning": "آرزوی موفقیت، مخصوصاً پیش از اجرا روی صحنه.",
+    "example": "Before his performance, his friend said 'break a leg'!",
+    "exampleTranslation": "قبل از اجرایش، دوستش گفت: «موفق باشی!»",
+    "register": "informal",
+    "tags": [
+      "luck"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "break-even",
+    "english": "break even",
+    "variants": [],
+    "phonetic": "/ˈbreɪk ˈiːvən/",
+    "persianEquivalents": [
+      "سر به سر شدن"
+    ],
+    "literal": "مساوی شکستن",
+    "meaning": "نه سود کردن و نه ضرر؛ درآمد دقیقاً برابر هزینه شدن.",
+    "example": "The café only broke even in its first year.",
+    "exampleTranslation": "کافه در سال اولش فقط سر به سر شد.",
+    "register": "neutral",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "break-the-bank",
+    "english": "break the bank",
+    "variants": [
+      "not break the bank"
+    ],
+    "phonetic": "/ˈbreɪk ðə ˈbæŋk/",
+    "persianEquivalents": [
+      "کمرشکن بودن"
+    ],
+    "literal": "بانک را شکستن",
+    "meaning": "خیلی گران تمام شدن و بیش از توان مالی کسی بودن؛ اغلب به شکل منفی یعنی «خرج زیادی ندارد».",
+    "example": "A weekend trip to the coast won't break the bank.",
+    "exampleTranslation": "یک سفر آخر هفته به ساحل خرج زیادی برنمی‌دارد.",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "break-the-ice",
+    "english": "break the ice",
+    "variants": [],
+    "phonetic": "/breɪk ði aɪs/",
+    "persianEquivalents": [],
+    "literal": "یخ را شکستن",
+    "meaning": "شروع کردن صحبت برای از بین بردن معذب بودن در جمع یا با آدم‌های تازه.",
+    "example": "At the party, Sarah told a funny story to break the ice with the new neighbors.",
+    "exampleTranslation": "در مهمانی، سارا یک داستان خنده‌دار تعریف کرد تا یخ جمع با همسایه‌های جدید آب شود.",
+    "register": "neutral",
+    "tags": [
+      "communication",
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "bring-home-the-bacon",
+    "english": "bring home the bacon",
+    "variants": [],
+    "phonetic": "/ˈbrɪŋ ˈhoʊm ðə ˈbeɪkən/",
+    "persianEquivalents": [
+      "نان‌آور خانه بودن"
+    ],
+    "literal": "بیکن را به خانه آوردن",
+    "meaning": "پول درآوردن و خرج خانواده را دادن.",
+    "example": "Both of us work, so we both bring home the bacon.",
+    "exampleTranslation": "هر دوی ما کار می‌کنیم، پس هر دو نان‌آور خانه‌ایم.",
+    "register": "informal",
+    "tags": [
+      "money",
+      "work"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "burn-a-hole-in-ones-pocket",
+    "english": "burn a hole in one's pocket",
+    "variants": [
+      "money burns a hole in someone's pocket"
+    ],
+    "phonetic": "/ˈbɜːrn ə ˈhoʊl ɪn wʌnz ˈpɑːkɪt/",
+    "persianEquivalents": [
+      "پول توی جیب کسی بند نشدن"
+    ],
+    "literal": "سوراخی در جیب کسی سوزاندن",
+    "meaning": "وقتی کسی پول دارد، نمی‌تواند جلوی خودش را بگیرد و زود خرجش می‌کند.",
+    "example": "My birthday money always burns a hole in my pocket.",
+    "exampleTranslation": "پول تولدم هیچ‌وقت توی جیبم بند نمی‌شود.",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "burn-the-candle-at-both-ends",
+    "english": "burn the candle at both ends",
+    "variants": [],
+    "phonetic": "/bɝːn ðə ˈkændəl æt boʊθ ɛndz/",
+    "persianEquivalents": [],
+    "literal": "شمع را از دو سر سوزاندن",
+    "meaning": "با کار زیاد و کم‌خوابی، بیش از حد به خود فشار آوردن.",
+    "example": "She's been burning the candle at both ends and now she's exhausted.",
+    "exampleTranslation": "مدتی است بیش از حد کار می‌کند و کم می‌خوابد و حالا از پا افتاده.",
+    "register": "neutral",
+    "tags": [
+      "health"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "burn-the-midnight-oil",
+    "english": "burn the midnight oil",
+    "variants": [],
+    "phonetic": "/ˈbɜːrn ðə ˈmɪdnaɪt ˈɔɪl/",
+    "persianEquivalents": [
+      "دود چراغ خوردن"
+    ],
+    "literal": "روغن نیمه‌شب را سوزاندن",
+    "meaning": "تا دیروقت شب بیدار ماندن و کار کردن یا درس خواندن.",
+    "example": "I'm burning the midnight oil to finish my thesis.",
+    "exampleTranslation": "شب‌ها تا دیروقت بیدار می‌مانم تا پایان‌نامه‌ام را تمام کنم.",
+    "register": "neutral",
+    "tags": [
+      "work",
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "bury-the-hatchet",
+    "english": "bury the hatchet",
+    "variants": [],
+    "phonetic": "/ˈbɛri ðə ˈhætʃɪt/",
+    "persianEquivalents": [
+      "گذشته‌ها گذشته",
+      "کدورت‌ها را کنار گذاشتن"
+    ],
+    "literal": "تبر را دفن کردن",
+    "meaning": "دعوا و دشمنی را کنار گذاشتن و آشتی کردن.",
+    "example": "After years of arguing, the two brothers finally buried the hatchet.",
+    "exampleTranslation": "بعد از سال‌ها دعوا، آن دو برادر بالاخره کدورت‌ها را کنار گذاشتند.",
+    "register": "informal",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "busy-as-a-bee",
+    "english": "busy as a bee",
+    "variants": [
+      "as busy as a bee"
+    ],
+    "phonetic": "/ˈbɪzi æz ə biː/",
+    "persianEquivalents": [
+      "وقت سر خاراندن نداشتن"
+    ],
+    "literal": "به پرکاریِ یک زنبور",
+    "meaning": "بسیار سرگرم کار و پرمشغله بودن.",
+    "example": "My mother is as busy as a bee before the holidays.",
+    "exampleTranslation": "مادرم قبل از تعطیلات وقت سر خاراندن ندارد.",
+    "register": "informal",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "butter-someone-up",
+    "english": "butter someone up",
+    "variants": [],
+    "phonetic": "/ˈbʌtər ˈsʌmwʌn ʌp/",
+    "persianEquivalents": [
+      "هندوانه زیر بغل کسی گذاشتن",
+      "خودشیرینی کردن"
+    ],
+    "literal": "کسی را کره‌مالی کردن",
+    "meaning": "با تعریف و تمجیدِ اغراق‌آمیز، کسی را برای رسیدن به خواسته‌ی خود راضی کردن.",
+    "example": "He's buttering up the teacher before asking for an extension.",
+    "exampleTranslation": "قبل از اینکه مهلت بیشتری بخواهد، دارد هندوانه زیر بغل معلم می‌گذارد.",
+    "register": "informal",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "buy-time",
+    "english": "buy time",
+    "variants": [],
+    "phonetic": "/ˈbaɪ ˈtaɪm/",
+    "persianEquivalents": [
+      "وقت‌کشی کردن",
+      "دفع‌الوقت کردن"
+    ],
+    "literal": "زمان خریدن",
+    "meaning": "کاری را به تأخیر انداختن تا فرصت بیشتری برای فکر یا آماده شدن داشته باشی.",
+    "example": "He asked a lot of questions just to buy time.",
+    "exampleTranslation": "او فقط برای وقت‌کشی کلی سؤال پرسید.",
+    "register": "neutral",
+    "tags": [
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "by-the-skin-of-ones-teeth",
+    "english": "by the skin of one's teeth",
+    "variants": [],
+    "phonetic": "/baɪ ðə ˈskɪn əv wʌnz ˈtiːθ/",
+    "persianEquivalents": [
+      "از بیخ گوش کسی گذشتن"
+    ],
+    "literal": "با پوست دندان‌ها",
+    "meaning": "به‌زحمت و در آخرین لحظه موفق شدن یا از خطری جستن.",
+    "example": "I passed the exam by the skin of my teeth.",
+    "exampleTranslation": "امتحان را به‌زور و لب‌مرزی قبول شدم.",
+    "register": "informal",
+    "tags": [
+      "success-failure",
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "call-it-a-day",
+    "english": "call it a day",
+    "variants": [
+      "call it a night"
+    ],
+    "phonetic": "/ˈkɔːl ɪt ə ˈdeɪ/",
+    "persianEquivalents": [],
+    "literal": "آن را یک روز نامیدن",
+    "meaning": "کار را برای آن روز تمام کردن و دست کشیدن.",
+    "example": "We've been coding for ten hours — let's call it a day.",
+    "exampleTranslation": "ده ساعت است داریم کد می‌زنیم؛ بیا برای امروز تمامش کنیم.",
+    "register": "informal",
+    "tags": [
+      "work",
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "call-the-shots",
+    "english": "call the shots",
+    "variants": [],
+    "phonetic": "/ˈkɔːl ðə ˈʃɑːts/",
+    "persianEquivalents": [
+      "همه‌کاره بودن"
+    ],
+    "literal": "شلیک‌ها را اعلام کردن",
+    "meaning": "تصمیم‌گیرندهٔ اصلی بودن و کنترل اوضاع را در دست داشتن.",
+    "example": "In this team, the product manager calls the shots.",
+    "exampleTranslation": "در این تیم، مدیر محصول همه‌کاره است.",
+    "register": "informal",
+    "tags": [
+      "work"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "cash-cow",
+    "english": "cash cow",
+    "variants": [],
+    "phonetic": "/ˈkæʃ ˌkaʊ/",
+    "persianEquivalents": [
+      "مرغ تخم‌طلا"
+    ],
+    "literal": "گاو پول نقد",
+    "meaning": "کسب‌وکار یا محصولی که مدام و بی‌دردسر سود زیادی می‌دهد.",
+    "example": "The old game series is still a cash cow for the studio.",
+    "exampleTranslation": "آن مجموعهٔ قدیمی بازی هنوز برای استودیو مرغ تخم‌طلاست.",
+    "register": "neutral",
+    "tags": [
+      "money",
+      "work"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "cat-got-your-tongue",
+    "english": "cat got your tongue?",
+    "variants": [
+      "has the cat got your tongue?"
+    ],
+    "phonetic": "/kæt ɡɑːt jɔːr tʌŋ/",
+    "persianEquivalents": [
+      "زبانت را موش خورده؟"
+    ],
+    "literal": "گربه زبانت را گرفته؟",
+    "meaning": "وقتی کسی ساکت مانده و جواب نمی‌دهد، با این جمله از او می‌پرسیم چرا حرف نمی‌زند.",
+    "example": "What's wrong? Cat got your tongue?",
+    "exampleTranslation": "چی شده؟ زبانت را موش خورده؟",
+    "register": "informal",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "catch-ones-breath",
+    "english": "catch one's breath",
+    "variants": [],
+    "phonetic": "/kætʃ wʌnz brɛθ/",
+    "persianEquivalents": [
+      "نفسی تازه کردن"
+    ],
+    "literal": "نفس خود را گرفتن",
+    "meaning": "بعد از فعالیت یا شلوغی، کمی استراحت کردن تا دوباره سرحال شویم.",
+    "example": "Let me sit down and catch my breath.",
+    "exampleTranslation": "بگذار بنشینم و نفسی تازه کنم.",
+    "register": "neutral",
+    "tags": [
+      "health",
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "chicken-out",
+    "english": "chicken out",
+    "variants": [],
+    "phonetic": "/ˈtʃɪkən aʊt/",
+    "persianEquivalents": [
+      "جا زدن"
+    ],
+    "literal": "جوجه شدن و بیرون رفتن",
+    "meaning": "از ترس، از انجام کاری که قرار بوده انجام شود منصرف شدن.",
+    "example": "He was going to ask her out, but he chickened out at the last minute.",
+    "exampleTranslation": "می‌خواست از او دعوت کند با هم بیرون بروند، اما دقیقه‌ی آخر جا زد.",
+    "register": "informal",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "childs-play",
+    "english": "child's play",
+    "variants": [],
+    "phonetic": "/ˈtʃaɪldz ˌpleɪ/",
+    "persianEquivalents": [],
+    "literal": "بازی بچه",
+    "meaning": "کاری آن‌قدر آسان که حتی یک بچه هم از پسش برمی‌آید.",
+    "example": "For an experienced developer, this kind of form is child's play.",
+    "exampleTranslation": "برای یک برنامه‌نویس باتجربه، ساختن چنین فرمی کار خیلی ساده‌ای است.",
+    "register": "informal",
+    "tags": [
+      "ease"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "come-clean",
+    "english": "come clean",
+    "variants": [],
+    "phonetic": "/kʌm ˈkliːn/",
+    "persianEquivalents": [
+      "دست خود را رو کردن"
+    ],
+    "literal": "تمیز آمدن",
+    "meaning": "حقیقتی را که پنهان کرده بودی سرانجام اعتراف کردن.",
+    "example": "He finally came clean about breaking the window.",
+    "exampleTranslation": "بالاخره اعتراف کرد که شیشه را او شکسته.",
+    "register": "informal",
+    "tags": [
+      "honesty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "compare-apples-and-oranges",
+    "english": "compare apples and oranges",
+    "variants": [
+      "apples and oranges"
+    ],
+    "phonetic": "/kəmˈpɛr ˈæpəlz ən ˈɔːrɪndʒɪz/",
+    "persianEquivalents": [],
+    "literal": "سیب و پرتقال را مقایسه کردن",
+    "meaning": "مقایسه‌ی دو چیزی که آن‌قدر متفاوت‌اند که مقایسه‌شان منطقی نیست.",
+    "example": "Comparing a city flat with a country house is comparing apples and oranges.",
+    "exampleTranslation": "مقایسه‌ی آپارتمان شهری با خانه‌ی روستایی مقایسه‌ی دو چیز کاملاً متفاوت است.",
+    "register": "neutral",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "cost-an-arm-and-a-leg",
+    "english": "cost an arm and a leg",
+    "variants": [],
+    "phonetic": "/kɒst æn ɑːm ænd ə leɡ/",
+    "persianEquivalents": [
+      "قیمتش سر به فلک می‌زنه"
+    ],
+    "literal": "یک دست و یک پا هزینه داشتن",
+    "meaning": "خیلی گران بودن.",
+    "example": "This new iPhone costs an arm and a leg, I need to save for months.",
+    "exampleTranslation": "این آیفون جدید خیلی گران است؛ باید چند ماه پس‌انداز کنم.",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "crocodile-tears",
+    "english": "crocodile tears",
+    "variants": [],
+    "phonetic": "/ˈkrɑkədaɪl ˈtɪrz/",
+    "persianEquivalents": [
+      "اشک تمساح"
+    ],
+    "literal": "اشک‌های تمساح",
+    "meaning": "اندوه یا گریه‌ی ساختگی و ریاکارانه.",
+    "example": "Don't be fooled by his crocodile tears.",
+    "exampleTranslation": "گول اشک تمساحش را نخور.",
+    "register": "neutral",
+    "tags": [
+      "honesty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "cry-ones-eyes-out",
+    "english": "cry one's eyes out",
+    "variants": [],
+    "phonetic": "/kraɪ wʌnz ˈaɪz aʊt/",
+    "persianEquivalents": [
+      "زار زار گریه کردن",
+      "های‌های گریه کردن"
+    ],
+    "literal": "چشم‌های خود را بیرون گریه کردن",
+    "meaning": "مدت زیادی و با شدت گریه کردن.",
+    "example": "She cried her eyes out when her dog died.",
+    "exampleTranslation": "وقتی سگش مرد، زار زار گریه کرد.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "cry-over-spilt-milk",
+    "english": "cry over spilt milk",
+    "variants": [
+      "no use crying over spilt milk",
+      "cry over spilled milk"
+    ],
+    "phonetic": "/kraɪ ˈoʊvər spɪlt ˈmɪlk/",
+    "persianEquivalents": [
+      "آب ریخته را نمی‌شود جمع کرد",
+      "کار از کار گذشته",
+      "پشیمانی سودی ندارد"
+    ],
+    "literal": "برای شیر ریخته گریه کردن",
+    "meaning": "برای اتفاقی که گذشته و قابل جبران نیست، بیهوده غصه خوردن.",
+    "example": "The deal fell through, but there's no use crying over spilt milk.",
+    "exampleTranslation": "معامله به هم خورد، ولی آب ریخته را نمی‌شود جمع کرد.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "cry-wolf",
+    "english": "cry wolf",
+    "variants": [],
+    "phonetic": "/kraɪ wʊlf/",
+    "persianEquivalents": [
+      "چوپان دروغگو"
+    ],
+    "literal": "فریاد گرگ زدن",
+    "meaning": "بارها بی‌دلیل اعلام خطر کردن، طوری که وقتی خطر واقعی پیش بیاید کسی باور نکند.",
+    "example": "If you keep crying wolf, nobody will believe you when you really need help.",
+    "exampleTranslation": "اگر همین‌طور مثل چوپان دروغگو بی‌خود داد بزنی، وقتی واقعاً کمک لازم داشته باشی کسی باورت نمی‌کند.",
+    "register": "neutral",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "curiosity-killed-the-cat",
+    "english": "curiosity killed the cat",
+    "variants": [],
+    "phonetic": "/ˌkjʊriˈɑːsəti kɪld ðə kæt/",
+    "persianEquivalents": [
+      "فضول را بردند جهنم، گفت هیزمش تر است"
+    ],
+    "literal": "کنجکاوی گربه را کشت",
+    "meaning": "فضولی و کنجکاویِ بیش از حد می‌تواند آدم را به دردسر بیندازد.",
+    "example": "Stop reading her messages — curiosity killed the cat.",
+    "exampleTranslation": "پیام‌هایش را نخوان؛ فضولی عاقبت خوشی ندارد.",
+    "register": "informal",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "cut-corners",
+    "english": "cut corners",
+    "variants": [],
+    "phonetic": "/ˈkʌt ˈkɔːrnərz/",
+    "persianEquivalents": [
+      "سرهم‌بندی کردن",
+      "کاری را سمبل کردن"
+    ],
+    "literal": "گوشه‌ها را بریدن",
+    "meaning": "برای صرفه‌جویی در وقت یا پول، کاری را سرسری و بی‌دقت انجام دادن.",
+    "example": "Don't cut corners on testing — bugs are expensive later.",
+    "exampleTranslation": "در تست کردن سرهم‌بندی نکن؛ باگ‌ها بعداً گران تمام می‌شوند.",
+    "register": "neutral",
+    "tags": [
+      "work"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "cut-the-mustard",
+    "english": "cut the mustard",
+    "variants": [],
+    "phonetic": "/kʌt ðə ˈmʌstərd/",
+    "persianEquivalents": [],
+    "literal": "خردل را بریدن",
+    "meaning": "به اندازهٔ کافی خوب بودن و انتظارات را برآورده کردن.",
+    "example": "The boss fired him because he couldn't cut the mustard.",
+    "exampleTranslation": "رئیس اخراجش کرد چون از پس کار برنمی‌آمد.",
+    "register": "informal",
+    "tags": [
+      "work",
+      "success-failure"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "cut-to-the-chase",
+    "english": "cut to the chase",
+    "variants": [],
+    "phonetic": "/kʌt tə ðə ˈtʃeɪs/",
+    "persianEquivalents": [
+      "سر اصل مطلب رفتن",
+      "رک و پوست‌کنده گفتن"
+    ],
+    "literal": "مستقیم به صحنه‌ی تعقیب رفتن",
+    "meaning": "بدون مقدمه سراغ مهم‌ترین بخش موضوع رفتن.",
+    "example": "I'll cut to the chase: we need to reduce costs by 20%.",
+    "exampleTranslation": "می‌روم سر اصل مطلب: باید هزینه‌ها را بیست درصد کم کنیم.",
+    "register": "informal",
+    "tags": [
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "daylight-robbery",
+    "english": "daylight robbery",
+    "variants": [
+      "highway robbery"
+    ],
+    "phonetic": "/ˈdeɪlaɪt ˈrɑːbəri/",
+    "persianEquivalents": [
+      "مگر این‌جا سر گردنه است؟"
+    ],
+    "literal": "دزدی در روز روشن",
+    "meaning": "قیمتی که به‌طرز غیرمنصفانه‌ای گران است.",
+    "example": "Eight dollars for a coffee? That's daylight robbery!",
+    "exampleTranslation": "هشت دلار برای یک قهوه؟ مگر این‌جا سر گردنه است؟",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "do-something-up-brown",
+    "english": "do something up brown",
+    "variants": [],
+    "phonetic": "/duː ˈsʌmθɪŋ ʌp braʊn/",
+    "persianEquivalents": [],
+    "literal": "کاری را قهوه‌ای کردن",
+    "meaning": "کاری را کامل و عالی انجام دادن.",
+    "example": "Of course I can do it right. I'll really do it up brown.",
+    "exampleTranslation": "البته که درست انجامش می‌دهم؛ حسابی و کامل.",
+    "register": "informal",
+    "tags": [
+      "work"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "do-something-with-ones-eyes-closed",
+    "english": "do something with one's eyes closed",
+    "variants": [
+      "could do something with one's eyes shut"
+    ],
+    "phonetic": "/ˈduː ˈsʌmθɪŋ wɪð wʌnz ˈaɪz ˈkloʊzd/",
+    "persianEquivalents": [
+      "چشم‌بسته کاری را انجام دادن"
+    ],
+    "literal": "کاری را با چشمان بسته انجام دادن",
+    "meaning": "به خاطر تجربهٔ زیاد، کاری را خیلی راحت و بی‌فکر انجام دادن.",
+    "example": "She's built so many landing pages she could do it with her eyes closed.",
+    "exampleTranslation": "آن‌قدر صفحهٔ فرود ساخته که چشم‌بسته انجامش می‌دهد.",
+    "register": "informal",
+    "tags": [
+      "ease"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "dog-eat-dog",
+    "english": "dog-eat-dog",
+    "variants": [],
+    "phonetic": "/ˌdɔːɡ iːt ˈdɔːɡ/",
+    "persianEquivalents": [
+      "قانون جنگل"
+    ],
+    "literal": "سگ سگ را می‌خورد",
+    "meaning": "وضعیتی با رقابت بی‌رحمانه که در آن هر کس فقط به فکر منافع خودش است.",
+    "example": "It's a dog-eat-dog world in the fashion industry.",
+    "exampleTranslation": "در صنعت مد، قانون جنگل حاکم است.",
+    "register": "informal",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "dont-count-your-chickens-before-they-hatch",
+    "english": "don't count your chickens before they hatch",
+    "variants": [
+      "don't count your chickens"
+    ],
+    "phonetic": "/ˈdoʊnt ˈkaʊnt jʊər ˈtʃɪkɪnz bɪˈfɔːr ðeɪ ˈhætʃ/",
+    "persianEquivalents": [
+      "جوجه را آخر پاییز می‌شمارند"
+    ],
+    "literal": "جوجه‌هایت را پیش از سر از تخم درآوردن نشمار",
+    "meaning": "پیش از آن‌که نتیجه قطعی شود، رویش حساب نکن.",
+    "example": "The deal isn't signed yet, so don't count your chickens before they hatch.",
+    "exampleTranslation": "قرارداد هنوز امضا نشده؛ جوجه را آخر پاییز می‌شمارند.",
+    "register": "informal",
+    "tags": [
+      "success-failure"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "dont-look-a-gift-horse-in-the-mouth",
+    "english": "don't look a gift horse in the mouth",
+    "variants": [
+      "look a gift horse in the mouth"
+    ],
+    "phonetic": "/doʊnt lʊk ə ɡɪft hɔːrs ɪn ðə maʊθ/",
+    "persianEquivalents": [
+      "دندان اسب پیشکشی را نمی‌شمارند"
+    ],
+    "literal": "به دهانِ اسبِ هدیه نگاه نکن",
+    "meaning": "از هدیه یا فرصتی که مجانی به دست آمده ایراد نگیر.",
+    "example": "The laptop is old, but it was free — don't look a gift horse in the mouth.",
+    "exampleTranslation": "لپ‌تاپ قدیمی است، ولی مجانی است؛ دندان اسب پیشکشی را که نمی‌شمارند.",
+    "register": "informal",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "down-in-the-dumps",
+    "english": "down in the dumps",
+    "variants": [],
+    "phonetic": "/daʊn ɪn ðə ˈdʌmps/",
+    "persianEquivalents": [
+      "دل و دماغ نداشتن",
+      "لب و لوچه آویزان بودن"
+    ],
+    "literal": "پایین در زباله‌دانی‌ها",
+    "meaning": "غمگین و افسرده و بی‌حوصله بودن.",
+    "example": "You look a bit down in the dumps today. What's wrong?",
+    "exampleTranslation": "امروز انگار دل و دماغ نداری. چی شده؟",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "down-on-ones-luck",
+    "english": "down on one's luck",
+    "variants": [],
+    "phonetic": "/daʊn ɑn wʌnz ˈlʌk/",
+    "persianEquivalents": [
+      "بخت از کسی برگشتن",
+      "دست کسی تنگ بودن"
+    ],
+    "literal": "پایین در شانس خود",
+    "meaning": "مدتی گرفتار بدشانسی و مشکلات، به ویژه مالی، بودن.",
+    "example": "He's been down on his luck since the factory closed.",
+    "exampleTranslation": "از وقتی کارخانه تعطیل شده، بختش برگشته.",
+    "register": "neutral",
+    "tags": [
+      "luck"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "drag-ones-feet",
+    "english": "drag one's feet",
+    "variants": [
+      "drag one's heels"
+    ],
+    "phonetic": "/ˈdræɡ wʌnz ˈfiːt/",
+    "persianEquivalents": [
+      "دست‌دست کردن",
+      "امروز و فردا کردن"
+    ],
+    "literal": "پاهای خود را روی زمین کشیدن",
+    "meaning": "عمداً در انجام کاری تعلل و کندی کردن.",
+    "example": "The landlord is dragging his feet about fixing the heater.",
+    "exampleTranslation": "صاحب‌خانه برای تعمیر بخاری امروز و فردا می‌کند.",
+    "register": "informal",
+    "tags": [
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "drive-someone-up-the-wall",
+    "english": "drive someone up the wall",
+    "variants": [],
+    "phonetic": "/draɪv ˈsʌmwʌn ʌp ðə ˈwɔːl/",
+    "persianEquivalents": [
+      "کفر کسی را درآوردن",
+      "جان کسی را به لب رساندن"
+    ],
+    "literal": "کسی را به بالای دیوار راندن",
+    "meaning": "کسی را به شدت کلافه و عصبانی کردن.",
+    "example": "That constant beeping is driving me up the wall.",
+    "exampleTranslation": "این بوق‌بوق مداوم کفرم را درآورده.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "easier-said-than-done",
+    "english": "easier said than done",
+    "variants": [],
+    "phonetic": "/ˈiːziər ˈsɛd ðən ˈdʌn/",
+    "persianEquivalents": [
+      "گفتنش آسان است"
+    ],
+    "literal": "گفتنش آسان‌تر از انجام دادنش است",
+    "meaning": "حرف زدن دربارهٔ کاری ساده است، ولی انجامش سخت است.",
+    "example": "Just relax before the interview? That's easier said than done.",
+    "exampleTranslation": "قبل از مصاحبه آرام باش؟ گفتنش آسان است!",
+    "register": "neutral",
+    "tags": [
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "easy-as-pie",
+    "english": "easy as pie",
+    "variants": [
+      "as easy as pie"
+    ],
+    "phonetic": "/ˈiːzi əz ˈpaɪ/",
+    "persianEquivalents": [
+      "مثل آب خوردن"
+    ],
+    "literal": "آسان مثل پای",
+    "meaning": "خیلی آسان.",
+    "example": "Setting up the new router was easy as pie.",
+    "exampleTranslation": "راه‌اندازی مودم جدید مثل آب خوردن بود.",
+    "register": "informal",
+    "tags": [
+      "ease"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "eat-ones-words",
+    "english": "eat one's words",
+    "variants": [],
+    "phonetic": "/iːt wʌnz wɝːdz/",
+    "persianEquivalents": [
+      "حرف خود را پس گرفتن"
+    ],
+    "literal": "حرف‌های خود را خوردن",
+    "meaning": "مجبور شدن به پذیرفتنِ اشتباه بودنِ حرفی که با اطمینان زده‌ایم.",
+    "example": "He said I'd never finish the marathon, but he had to eat his words.",
+    "exampleTranslation": "گفته بود هیچ‌وقت ماراتن را تمام نمی‌کنم، ولی مجبور شد حرفش را پس بگیرد.",
+    "register": "neutral",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "egg-someone-on",
+    "english": "egg someone on",
+    "variants": [],
+    "phonetic": "/ɛɡ ˈsʌmwʌn ɑːn/",
+    "persianEquivalents": [
+      "کسی را جری کردن"
+    ],
+    "literal": "کسی را تخم‌مرغ زدن",
+    "meaning": "کسی را به انجام کاری (اغلب احمقانه یا خطرناک) تشویق و تحریک کردن.",
+    "example": "His friends egged him on to jump into the river.",
+    "exampleTranslation": "دوستانش جری‌اش کردند که توی رودخانه بپرد.",
+    "register": "informal",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "every-cloud-has-a-silver-lining",
+    "english": "every cloud has a silver lining",
+    "variants": [],
+    "phonetic": "/ˈɛvri ˈklaʊd hæz ə ˈsɪlvər ˈlaɪnɪŋ/",
+    "persianEquivalents": [
+      "در ناامیدی بسی امید است / پایان شب سیه سپید است"
+    ],
+    "literal": "هر ابری یک لبه‌ی نقره‌ای دارد",
+    "meaning": "در هر اتفاق بدی، جنبه‌ی مثبت یا امیدی هم وجود دارد.",
+    "example": "I missed my flight, but I met an old friend at the airport — every cloud has a silver lining.",
+    "exampleTranslation": "پروازم را از دست دادم ولی در فرودگاه یک دوست قدیمی را دیدم؛ در ناامیدی بسی امید است.",
+    "register": "neutral",
+    "tags": [
+      "luck"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "face-the-music",
+    "english": "face the music",
+    "variants": [],
+    "phonetic": "/ˈfeɪs ðə ˈmjuːzɪk/",
+    "persianEquivalents": [
+      "تاوان کاری را پس دادن",
+      "خودکرده را تدبیر نیست"
+    ],
+    "literal": "با موسیقی روبه‌رو شدن",
+    "meaning": "پذیرفتن پیامدهای ناخوشایند کاری که کرده‌ای.",
+    "example": "He cheated on the test, and now he has to face the music.",
+    "exampleTranslation": "او در امتحان تقلب کرد و حالا باید تاوانش را پس بدهد.",
+    "register": "informal",
+    "tags": [
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "fair-weather-friend",
+    "english": "fair-weather friend",
+    "variants": [],
+    "phonetic": "/ˈfɛrˌwɛðər ˈfrɛnd/",
+    "persianEquivalents": [
+      "رفیق نیمه‌راه"
+    ],
+    "literal": "دوستِ هوای خوب",
+    "meaning": "دوستی که فقط در روزهای خوش کنارت است و در سختی تنهایت می‌گذارد.",
+    "example": "When I lost my job, I found out who my fair-weather friends were.",
+    "exampleTranslation": "وقتی کارم را از دست دادم، فهمیدم کدام دوستانم رفیق نیمه‌راه بودند.",
+    "register": "neutral",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "fall-flat",
+    "english": "fall flat",
+    "variants": [],
+    "phonetic": "/ˈfɔːl ˈflæt/",
+    "persianEquivalents": [
+      "نگرفتن (شوخی، طرح یا فیلم)"
+    ],
+    "literal": "صاف زمین خوردن",
+    "meaning": "نتیجهٔ مورد انتظار را نداشتن، مثلاً شوخی‌ای که کسی را نخنداند.",
+    "example": "His joke fell flat and the room went quiet.",
+    "exampleTranslation": "شوخی‌اش نگرفت و همه ساکت شدند.",
+    "register": "neutral",
+    "tags": [
+      "success-failure"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "fall-head-over-heels",
+    "english": "fall head over heels",
+    "variants": [
+      "head over heels in love"
+    ],
+    "phonetic": "/fɔːl ˈhɛd oʊvər ˈhiːlz/",
+    "persianEquivalents": [
+      "یک دل نه صد دل عاشق شدن",
+      "دل باختن"
+    ],
+    "literal": "سر از روی پاشنه‌ها افتادن",
+    "meaning": "ناگهان و به شدت عاشق کسی شدن.",
+    "example": "He fell head over heels for her the moment they met.",
+    "exampleTranslation": "همان لحظه‌ی اول دیدار، یک دل نه صد دل عاشقش شد.",
+    "register": "informal",
+    "tags": [
+      "relationships",
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "feel-blue",
+    "english": "feel blue",
+    "variants": [
+      "be blue"
+    ],
+    "phonetic": "/fiːl ˈbluː/",
+    "persianEquivalents": [
+      "دل کسی گرفتن"
+    ],
+    "literal": "آبی احساس کردن",
+    "meaning": "غمگین و دل‌گرفته بودن.",
+    "example": "I always feel a bit blue on rainy Sundays.",
+    "exampleTranslation": "یکشنبه‌های بارانی همیشه کمی دلم می‌گیرد.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "fly-off-the-handle",
+    "english": "fly off the handle",
+    "variants": [],
+    "phonetic": "/flaɪ ɔːf ðə ˈhændəl/",
+    "persianEquivalents": [
+      "از کوره در رفتن",
+      "از جا در رفتن",
+      "قاطی کردن"
+    ],
+    "literal": "از دسته پرواز کردن",
+    "meaning": "ناگهان و بی‌دلیلِ کافی به شدت عصبانی شدن.",
+    "example": "He flies off the handle at the smallest mistake.",
+    "exampleTranslation": "با کوچک‌ترین اشتباهی از کوره در می‌رود.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "food-for-thought",
+    "english": "food for thought",
+    "variants": [],
+    "phonetic": "/fuːd fɔːr θɔːt/",
+    "persianEquivalents": [],
+    "literal": "غذا برای فکر",
+    "meaning": "چیزی که ارزش فکر کردن و تأمل دارد.",
+    "example": "Your comments have given me food for thought.",
+    "exampleTranslation": "حرف‌هایت مرا به فکر فرو برد.",
+    "register": "neutral",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "foot-the-bill",
+    "english": "foot the bill",
+    "variants": [],
+    "phonetic": "/ˈfʊt ðə ˈbɪl/",
+    "persianEquivalents": [
+      "دست به جیب شدن"
+    ],
+    "literal": "پای صورت‌حساب را پرداختن",
+    "meaning": "هزینهٔ چیزی را پرداختن، معمولاً وقتی هزینه زیاد است یا قرار نبوده شما بپردازید.",
+    "example": "The company will foot the bill for your training course.",
+    "exampleTranslation": "شرکت هزینهٔ دورهٔ آموزشی‌ات را می‌دهد.",
+    "register": "neutral",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "for-a-song",
+    "english": "for a song",
+    "variants": [],
+    "phonetic": "/fɔːr ə sɒŋ/",
+    "persianEquivalents": [
+      "به قیمت مفت",
+      "مفت و مجانی"
+    ],
+    "literal": "به‌ازای یک آواز",
+    "meaning": "خیلی ارزان.",
+    "example": "We bought the car for a song and will try to sell it for a higher price.",
+    "exampleTranslation": "ماشین را به قیمت مفت خریدیم و می‌خواهیم گران‌تر بفروشیم.",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "from-the-bottom-of-ones-heart",
+    "english": "from the bottom of one's heart",
+    "variants": [],
+    "phonetic": "/frəm ðə ˈbɑːtəm əv wʌnz hɑːrt/",
+    "persianEquivalents": [
+      "از ته دل"
+    ],
+    "literal": "از ته قلب کسی",
+    "meaning": "با تمام صداقت و احساس.",
+    "example": "I thank you from the bottom of my heart.",
+    "exampleTranslation": "از ته دل از شما سپاسگزارم.",
+    "register": "neutral",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "get-along-like-a-house-on-fire",
+    "english": "get along like a house on fire",
+    "variants": [
+      "get on like a house on fire"
+    ],
+    "phonetic": "/ɡɛt əˈlɔːŋ laɪk ə ˈhaʊs ɑn ˈfaɪər/",
+    "persianEquivalents": [
+      "جیک تو جیک بودن",
+      "جورِ جور بودن"
+    ],
+    "literal": "مثل خانه‌ای در آتش با هم کنار آمدن",
+    "meaning": "خیلی سریع و خیلی خوب با کسی دوست و صمیمی شدن.",
+    "example": "Our kids get along like a house on fire.",
+    "exampleTranslation": "بچه‌هایمان حسابی جیک تو جیک هستند.",
+    "register": "informal",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "get-cold-feet",
+    "english": "get cold feet",
+    "variants": [],
+    "phonetic": "/ɡɛt koʊld ˈfiːt/",
+    "persianEquivalents": [
+      "جا زدن",
+      "پا پس کشیدن"
+    ],
+    "literal": "پاهای سرد گرفتن",
+    "meaning": "درست پیش از انجام کاری مهم، از ترس یا تردید منصرف شدن.",
+    "example": "He got cold feet the night before the wedding.",
+    "exampleTranslation": "شب قبل از عروسی جا زد.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "get-down-to-business",
+    "english": "get down to business",
+    "variants": [],
+    "phonetic": "/ˈɡɛt daʊn tə ˈbɪznəs/",
+    "persianEquivalents": [
+      "سر اصل مطلب رفتن"
+    ],
+    "literal": "پایین آمدن به سمت کار",
+    "meaning": "بی‌حاشیه، کار اصلی یا موضوع جدی را شروع کردن.",
+    "example": "Okay, everyone's here, so let's get down to business.",
+    "exampleTranslation": "خب، همه آمده‌اند؛ پس برویم سر اصل مطلب.",
+    "register": "neutral",
+    "tags": [
+      "work"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "get-off-on-the-wrong-foot",
+    "english": "get off on the wrong foot",
+    "variants": [
+      "start off on the wrong foot"
+    ],
+    "phonetic": "/ɡɛt ɔːf ɑn ðə ˈrɔːŋ ˈfʊt/",
+    "persianEquivalents": [],
+    "literal": "با پای اشتباه شروع کردن",
+    "meaning": "رابطه یا کاری را با سوءتفاهم و شروعی بد آغاز کردن.",
+    "example": "My new boss and I got off on the wrong foot, but now we get along fine.",
+    "exampleTranslation": "من و رئیس جدیدم بد شروع کردیم، ولی حالا با هم خوب کنار می‌آییم.",
+    "register": "informal",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "get-on-someones-nerves",
+    "english": "get on someone's nerves",
+    "variants": [],
+    "phonetic": "/ɡɛt ɑn ˈsʌmwʌnz ˈnɜːrvz/",
+    "persianEquivalents": [
+      "روی اعصاب کسی راه رفتن",
+      "روی مخ کسی بودن"
+    ],
+    "literal": "روی اعصاب کسی رفتن",
+    "meaning": "کسی را آزار دادن و عصبی کردن.",
+    "example": "His loud chewing really gets on my nerves.",
+    "exampleTranslation": "صدای بلند جویدنش واقعاً روی اعصابم راه می‌رود.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "get-out-of-hand",
+    "english": "get out of hand",
+    "variants": [],
+    "phonetic": "/ˈɡɛt aʊt əv ˈhænd/",
+    "persianEquivalents": [
+      "از دست در رفتن"
+    ],
+    "literal": "از دست بیرون رفتن",
+    "meaning": "از کنترل خارج شدن.",
+    "example": "The party got out of hand and the neighbors called the police.",
+    "exampleTranslation": "مهمانی از کنترل خارج شد و همسایه‌ها به پلیس زنگ زدند.",
+    "register": "neutral",
+    "tags": [
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "get-something-off-ones-chest",
+    "english": "get something off one's chest",
+    "variants": [],
+    "phonetic": "/ɡɛt ˈsʌmθɪŋ ɔːf wʌnz ˈtʃɛst/",
+    "persianEquivalents": [
+      "دل خود را خالی کردن",
+      "درد دل کردن"
+    ],
+    "literal": "چیزی را از روی سینه‌ی خود برداشتن",
+    "meaning": "حرف یا احساسی را که مدتی آزارت می‌داده بالاخره به زبان آوردن.",
+    "example": "Can we talk? I need to get something off my chest.",
+    "exampleTranslation": "می‌شود حرف بزنیم؟ باید دلم را خالی کنم.",
+    "register": "informal",
+    "tags": [
+      "emotions",
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "get-the-ball-rolling",
+    "english": "get the ball rolling",
+    "variants": [
+      "start the ball rolling"
+    ],
+    "phonetic": "/ˈɡɛt ðə ˈbɔːl ˈroʊlɪŋ/",
+    "persianEquivalents": [
+      "استارت کار را زدن"
+    ],
+    "literal": "توپ را به غلتیدن انداختن",
+    "meaning": "کاری را شروع کردن تا بقیه هم دنبالش را بگیرند.",
+    "example": "Let me get the ball rolling by sharing a few ideas.",
+    "exampleTranslation": "بگذارید با گفتن چند ایده استارت کار را بزنم.",
+    "register": "informal",
+    "tags": [
+      "work"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "get-the-hang-of-something",
+    "english": "get the hang of something",
+    "variants": [],
+    "phonetic": "/ˈɡɛt ðə ˈhæŋ əv ˈsʌmθɪŋ/",
+    "persianEquivalents": [
+      "دست کسی آمدن",
+      "قلق کاری را یاد گرفتن"
+    ],
+    "literal": "آویزان چیزی را گرفتن",
+    "meaning": "بعد از کمی تمرین، روش انجام کاری را یاد گرفتن.",
+    "example": "TypeScript felt strange at first, but I'm getting the hang of it.",
+    "exampleTranslation": "تایپ‌اسکریپت اولش عجیب بود، ولی کم‌کم دارد دستم می‌آید.",
+    "register": "informal",
+    "tags": [
+      "ease"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "get-the-sack",
+    "english": "get the sack",
+    "variants": [
+      "give someone the sack",
+      "be sacked"
+    ],
+    "phonetic": "/ˈɡɛt ðə ˈsæk/",
+    "persianEquivalents": [
+      "عذر کسی را خواستن"
+    ],
+    "literal": "کیسه را گرفتن",
+    "meaning": "از کار اخراج شدن.",
+    "example": "He got the sack for being late every day.",
+    "exampleTranslation": "چون هر روز دیر می‌آمد، عذرش را خواستند.",
+    "register": "informal",
+    "tags": [
+      "work"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "get-the-wrong-end-of-the-stick",
+    "english": "get the wrong end of the stick",
+    "variants": [],
+    "phonetic": "/ɡɛt ðə ˈrɔːŋ ˈɛnd əv ðə ˈstɪk/",
+    "persianEquivalents": [],
+    "literal": "سرِ اشتباهِ چوب را گرفتن",
+    "meaning": "منظور کسی یا موقعیتی را کاملاً اشتباه فهمیدن.",
+    "example": "I think you've got the wrong end of the stick — I wasn't criticising you.",
+    "exampleTranslation": "فکر کنم اشتباه برداشت کرده‌ای؛ من از تو انتقاد نمی‌کردم.",
+    "register": "informal",
+    "tags": [
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "get-under-someones-skin",
+    "english": "get under someone's skin",
+    "variants": [],
+    "phonetic": "/ɡɛt ˈʌndər ˈsʌmwʌnz skɪn/",
+    "persianEquivalents": [
+      "روی اعصاب کسی راه رفتن"
+    ],
+    "literal": "زیر پوست کسی رفتن",
+    "meaning": "کسی را به شدت آزار دادن یا عصبی کردن.",
+    "example": "His constant complaining really gets under my skin.",
+    "exampleTranslation": "غرغرهای همیشگی‌اش واقعاً روی اعصابم راه می‌رود.",
+    "register": "informal",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "get-wind-of-something",
+    "english": "get wind of something",
+    "variants": [
+      "get wind of"
+    ],
+    "phonetic": "/ɡɛt wɪnd əv ˈsʌmθɪŋ/",
+    "persianEquivalents": [
+      "بو بردن"
+    ],
+    "literal": "باد چیزی را گرفتن",
+    "meaning": "از چیزی که پنهان بوده، کم‌کم باخبر شدن.",
+    "example": "If the press gets wind of this, we're in trouble.",
+    "exampleTranslation": "اگر خبرنگارها از این ماجرا بو ببرند، توی دردسر می‌افتیم.",
+    "register": "informal",
+    "tags": [
+      "weather"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "give-someone-a-piece-of-ones-mind",
+    "english": "give someone a piece of one's mind",
+    "variants": [],
+    "phonetic": "/ɡɪv ˈsʌmwʌn ə ˈpiːs əv wʌnz ˈmaɪnd/",
+    "persianEquivalents": [
+      "حساب کسی را کف دستش گذاشتن"
+    ],
+    "literal": "تکه‌ای از ذهن خود را به کسی دادن",
+    "meaning": "با عصبانیت و بی‌پرده به کسی گفتن که از کارش ناراضی هستی.",
+    "example": "If he's late again, I'm going to give him a piece of my mind.",
+    "exampleTranslation": "اگر باز دیر بیاید، حسابش را کف دستش می‌گذارم.",
+    "register": "informal",
+    "tags": [
+      "communication",
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "give-someone-the-benefit-of-the-doubt",
+    "english": "give someone the benefit of the doubt",
+    "variants": [],
+    "phonetic": "/ɡɪv ˈsʌmwʌn ðə ˈbɛnəfɪt əv ðə ˈdaʊt/",
+    "persianEquivalents": [
+      "حمل بر صحت کردن"
+    ],
+    "literal": "سودِ تردید را به کسی دادن",
+    "meaning": "وقتی مطمئن نیستی، حرف یا کار کسی را درست و صادقانه فرض کردن.",
+    "example": "He's never lied to me before, so I'll give him the benefit of the doubt.",
+    "exampleTranslation": "تا حالا به من دروغ نگفته، پس حرفش را حمل بر صحت می‌کنم.",
+    "register": "neutral",
+    "tags": [
+      "honesty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "give-someone-the-cold-shoulder",
+    "english": "give someone the cold shoulder",
+    "variants": [],
+    "phonetic": "/ɡɪv ˈsʌmwʌn ðə koʊld ˈʃoʊldər/",
+    "persianEquivalents": [
+      "کسی را تحویل نگرفتن",
+      "محل سگ نگذاشتن",
+      "رو ترش کردن"
+    ],
+    "literal": "به کسی شانه‌ی سرد دادن",
+    "meaning": "عمداً به کسی بی‌اعتنایی کردن و با او سرد رفتار کردن.",
+    "example": "Ever since our argument, she's been giving me the cold shoulder.",
+    "exampleTranslation": "از وقتی دعوایمان شده، اصلاً تحویلم نمی‌گیرد.",
+    "register": "informal",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "go-bananas",
+    "english": "go bananas",
+    "variants": [],
+    "phonetic": "/ɡoʊ bəˈnænəz/",
+    "persianEquivalents": [
+      "از کوره در رفتن"
+    ],
+    "literal": "موز شدن",
+    "meaning": "خیلی عصبانی یا هیجان‌زده شدن و کنترل خود را از دست دادن.",
+    "example": "My mom went bananas when she saw the mess.",
+    "exampleTranslation": "مادرم وقتی آن‌همه ریخت‌وپاش را دید، از کوره در رفت.",
+    "register": "informal",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "go-dutch",
+    "english": "go Dutch",
+    "variants": [],
+    "phonetic": "/ˈɡoʊ ˈdʌtʃ/",
+    "persianEquivalents": [
+      "دانگی حساب کردن"
+    ],
+    "literal": "هلندی رفتن",
+    "meaning": "هزینهٔ غذا یا تفریح را بین همه تقسیم کردن، طوری که هر کس سهم خودش را بدهد.",
+    "example": "We usually go Dutch when we eat out.",
+    "exampleTranslation": "معمولاً وقتی بیرون غذا می‌خوریم، دانگی حساب می‌کنیم.",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "go-fry-an-egg",
+    "english": "go fry an egg",
+    "variants": [],
+    "phonetic": "/ɡəʊ fraɪ æn eɡ/",
+    "persianEquivalents": [
+      "برو پی کارت"
+    ],
+    "literal": "برو یک تخم‌مرغ سرخ کن",
+    "meaning": "بی‌ادبانه به کسی گفتن که برود و مزاحم نشود.",
+    "example": "You are being so annoying — why don't you go fry an egg?",
+    "exampleTranslation": "خیلی رو اعصابی؛ برو پی کارت!",
+    "register": "informal",
+    "tags": [
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "go-nuts",
+    "english": "go nuts",
+    "variants": [],
+    "phonetic": "/ɡoʊ nʌts/",
+    "persianEquivalents": [
+      "به سر کسی زدن"
+    ],
+    "literal": "آجیل شدن",
+    "meaning": "دیوانه شدن، یا خیلی عصبانی یا هیجان‌زده شدن.",
+    "example": "The fans went nuts when their team scored.",
+    "exampleTranslation": "وقتی تیمشان گل زد، هوادارها انگار به سرشان زده بود.",
+    "register": "informal",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "go-the-extra-mile",
+    "english": "go the extra mile",
+    "variants": [],
+    "phonetic": "/ˈɡoʊ ði ˈɛkstrə ˈmaɪl/",
+    "persianEquivalents": [
+      "از جان مایه گذاشتن"
+    ],
+    "literal": "یک مایل اضافه رفتن",
+    "meaning": "بیشتر از آنچه از تو انتظار می‌رود تلاش کردن.",
+    "example": "Our teacher always goes the extra mile to help struggling students.",
+    "exampleTranslation": "معلم ما همیشه برای کمک به شاگردهای ضعیف‌تر از جان مایه می‌گذارد.",
+    "register": "neutral",
+    "tags": [
+      "work",
+      "success-failure"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "green-with-envy",
+    "english": "green with envy",
+    "variants": [],
+    "phonetic": "/ɡriːn wɪð ˈɛnvi/",
+    "persianEquivalents": [
+      "از حسودی ترکیدن"
+    ],
+    "literal": "از حسادت سبز",
+    "meaning": "خیلی حسودی کردن.",
+    "example": "What a beautiful car! I'm green with envy.",
+    "exampleTranslation": "چه ماشین قشنگی! دارم از حسودی می‌ترکم.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "hang-in-there",
+    "english": "hang in there",
+    "variants": [],
+    "phonetic": "/ˈhæŋ ɪn ðɛr/",
+    "persianEquivalents": [
+      "صبر تلخ است ولیکن بر شیرین دارد"
+    ],
+    "literal": "همان‌جا آویزان بمان",
+    "meaning": "در شرایط سخت ناامید نشو و ادامه بده.",
+    "example": "I know the job search is tough, but hang in there.",
+    "exampleTranslation": "می‌دانم کاریابی سخت است، ولی طاقت بیاور.",
+    "register": "informal",
+    "tags": [
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "have-a-big-mouth",
+    "english": "have a big mouth",
+    "variants": [],
+    "phonetic": "/hæv ə bɪɡ maʊθ/",
+    "persianEquivalents": [
+      "دهن‌لق بودن"
+    ],
+    "literal": "دهان بزرگی داشتن",
+    "meaning": "کسی که نمی‌تواند راز نگه دارد یا زیادی حرف می‌زند.",
+    "example": "Don't tell Sara — she has a big mouth.",
+    "exampleTranslation": "به سارا نگو؛ دهن‌لق است.",
+    "register": "informal",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "have-a-chip-on-ones-shoulder",
+    "english": "have a chip on one's shoulder",
+    "variants": [],
+    "phonetic": "/hæv ə ˈtʃɪp ɑn wʌnz ˈʃoʊldər/",
+    "persianEquivalents": [
+      "از دنیا طلبکار بودن"
+    ],
+    "literal": "یک تراشه روی شانه داشتن",
+    "meaning": "به خاطر رنجشی قدیمی، همیشه دلخور و حساس و آماده‌ی دعوا بودن.",
+    "example": "She's had a chip on her shoulder since she was passed over for promotion.",
+    "exampleTranslation": "از وقتی ترفیعش را به کس دیگری دادند، از همه طلبکار است.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "have-a-good-head-on-ones-shoulders",
+    "english": "have a good head on one's shoulders",
+    "variants": [],
+    "phonetic": "/hæv ə ɡʊd hɛd ɒn wʌnz ˈʃəʊldəz/",
+    "persianEquivalents": [
+      "عقلش سر جاشه"
+    ],
+    "literal": "سر خوبی روی شانه‌ها داشتن",
+    "meaning": "عاقل، منطقی و باشعور بودن.",
+    "example": "Mary doesn't do well in school, but she has a good head on her shoulders.",
+    "exampleTranslation": "مریم در مدرسه خوب نیست، اما عقلش سر جایش است.",
+    "register": "neutral",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "have-a-heart-of-gold",
+    "english": "have a heart of gold",
+    "variants": [],
+    "phonetic": "/hæv ə ˈhɑːrt əv ˈɡoʊld/",
+    "persianEquivalents": [
+      "دل دریایی داشتن"
+    ],
+    "literal": "قلبی از طلا داشتن",
+    "meaning": "بسیار مهربان، دل‌پاک و سخاوتمند بودن.",
+    "example": "My grandmother has a heart of gold — she helps everyone in the neighbourhood.",
+    "exampleTranslation": "مادربزرگم دل دریایی دارد؛ به همه‌ی اهل محل کمک می‌کند.",
+    "register": "neutral",
+    "tags": [
+      "emotions",
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "have-a-soft-spot-for",
+    "english": "have a soft spot for",
+    "variants": [],
+    "phonetic": "/hæv ə ˈsɔːft spɑt fɔːr/",
+    "persianEquivalents": [
+      "جای خاصی در دل کسی داشتن"
+    ],
+    "literal": "یک نقطه‌ی نرم برای کسی داشتن",
+    "meaning": "به کسی یا چیزی علاقه و محبت خاصی داشتن.",
+    "example": "I've always had a soft spot for old black-and-white films.",
+    "exampleTranslation": "فیلم‌های قدیمی سیاه‌وسفید همیشه جای خاصی در دلم داشته‌اند.",
+    "register": "informal",
+    "tags": [
+      "relationships",
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "have-bigger-fish-to-fry",
+    "english": "have bigger fish to fry",
+    "variants": [],
+    "phonetic": "/hæv ˈbɪɡər fɪʃ tə fraɪ/",
+    "persianEquivalents": [],
+    "literal": "ماهی‌های بزرگ‌تری برای سرخ کردن داشتن",
+    "meaning": "کارهای مهم‌تری برای انجام دادن داشتن.",
+    "example": "I can't worry about that now — I have bigger fish to fry.",
+    "exampleTranslation": "الان نمی‌توانم نگران آن باشم؛ کارهای مهم‌تری دارم.",
+    "register": "informal",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "have-butterflies-in-ones-stomach",
+    "english": "have butterflies in one's stomach",
+    "variants": [
+      "get butterflies",
+      "have butterflies"
+    ],
+    "phonetic": "/hæv ˈbʌtərflaɪz ɪn wʌnz ˈstʌmək/",
+    "persianEquivalents": [
+      "دل توی دل کسی نبودن",
+      "دل‌شوره داشتن"
+    ],
+    "literal": "پروانه‌هایی در معده داشتن",
+    "meaning": "پیش از کاری مهم، احساس هیجان و اضطراب داشتن.",
+    "example": "I always have butterflies in my stomach before a presentation.",
+    "exampleTranslation": "قبل از ارائه همیشه دل توی دلم نیست.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "have-ones-head-in-the-clouds",
+    "english": "have one's head in the clouds",
+    "variants": [],
+    "phonetic": "/hæv wʌnz hɛd ɪn ðə klaʊdz/",
+    "persianEquivalents": [
+      "در عالم هپروت بودن"
+    ],
+    "literal": "سرِ کسی در ابرها بودن",
+    "meaning": "خیال‌پرداز بودن و توجه نکردن به واقعیت‌ها.",
+    "example": "He has his head in the clouds and forgets to pay his bills.",
+    "exampleTranslation": "در عالم هپروت است و یادش می‌رود قبض‌هایش را بپردازد.",
+    "register": "informal",
+    "tags": [
+      "body",
+      "weather"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "have-ones-heart-in-ones-mouth",
+    "english": "have one's heart in one's mouth",
+    "variants": [],
+    "phonetic": "/hæv wʌnz ˈhɑːrt ɪn wʌnz ˈmaʊθ/",
+    "persianEquivalents": [
+      "دل کسی هُرّی ریختن",
+      "قلب کسی توی دهانش آمدن"
+    ],
+    "literal": "قلبِ خود را در دهان داشتن",
+    "meaning": "از ترس یا هیجان بسیار مضطرب بودن.",
+    "example": "I had my heart in my mouth as the plane landed in the storm.",
+    "exampleTranslation": "وقتی هواپیما وسط طوفان فرود می‌آمد، قلبم آمده بود توی دهانم.",
+    "register": "neutral",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "have-someones-back",
+    "english": "have someone's back",
+    "variants": [],
+    "phonetic": "/hæv ˈsʌmwʌnz ˈbæk/",
+    "persianEquivalents": [
+      "پشت کسی بودن",
+      "هوای کسی را داشتن"
+    ],
+    "literal": "پشتِ کسی را داشتن",
+    "meaning": "از کسی حمایت کردن و در مواقع سخت کنارش ماندن.",
+    "example": "Don't worry about the meeting — I've got your back.",
+    "exampleTranslation": "نگران جلسه نباش؛ من پشتت هستم.",
+    "register": "informal",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "have-your-cake-and-eat-it-too",
+    "english": "have your cake and eat it too",
+    "variants": [
+      "have one's cake and eat it"
+    ],
+    "phonetic": "/hæv jɔːr keɪk ən iːt ɪt tuː/",
+    "persianEquivalents": [
+      "هم خدا را می‌خواهد، هم خرما را"
+    ],
+    "literal": "کیکت را هم داشته باشی و هم بخوری",
+    "meaning": "خواستنِ هم‌زمانِ دو چیز که با هم جمع نمی‌شوند.",
+    "example": "You want a high salary and no responsibility? You can't have your cake and eat it too.",
+    "exampleTranslation": "حقوق بالا می‌خواهی بدون هیچ مسئولیتی؟ هم خدا را می‌خواهی، هم خرما را!",
+    "register": "informal",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "hear-it-through-the-grapevine",
+    "english": "hear it through the grapevine",
+    "variants": [
+      "hear something on the grapevine"
+    ],
+    "phonetic": "/hɪr ɪt θruː ðə ˈɡreɪpvaɪn/",
+    "persianEquivalents": [
+      "از این و آن شنیدن"
+    ],
+    "literal": "از طریق تاک انگور شنیدن",
+    "meaning": "خبری را به صورت غیررسمی و دهان‌به‌دهان شنیدن.",
+    "example": "I heard through the grapevine that she's leaving the company.",
+    "exampleTranslation": "از این و آن شنیده‌ام که دارد از شرکت می‌رود.",
+    "register": "informal",
+    "tags": [
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "hit-it-off",
+    "english": "hit it off",
+    "variants": [],
+    "phonetic": "/hɪt ɪt ˈɔːf/",
+    "persianEquivalents": [
+      "به دل کسی نشستن",
+      "با هم جور شدن"
+    ],
+    "literal": "آن را زدن",
+    "meaning": "از همان اولین دیدار با کسی خوب کنار آمدن و از هم خوشتان آمدن.",
+    "example": "We met at a friend's party and hit it off immediately.",
+    "exampleTranslation": "در مهمانی یکی از دوستان با هم آشنا شدیم و همان اول با هم جور شدیم.",
+    "register": "informal",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "hit-the-jackpot",
+    "english": "hit the jackpot",
+    "variants": [],
+    "phonetic": "/hɪt ðə ˈdʒækpɑt/",
+    "persianEquivalents": [
+      "بخت به کسی رو کردن",
+      "به نان و نوایی رسیدن"
+    ],
+    "literal": "به جایزه‌ی بزرگ خوردن",
+    "meaning": "ناگهان به موفقیت، سود یا شانس بزرگی رسیدن.",
+    "example": "We really hit the jackpot with this apartment — it's cheap and close to work.",
+    "exampleTranslation": "با این آپارتمان واقعاً بخت به ما رو کرد؛ هم ارزان است هم نزدیک محل کار.",
+    "register": "informal",
+    "tags": [
+      "luck"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "hit-the-nail-on-the-head",
+    "english": "hit the nail on the head",
+    "variants": [],
+    "phonetic": "/hɪt ðə neɪl ɑːn ðə hɛd/",
+    "persianEquivalents": [
+      "زدی به خال"
+    ],
+    "literal": "میخ را درست روی سرش زدن",
+    "meaning": "دقیقاً درست گفتن یا علت اصلی را پیدا کردن.",
+    "example": "You hit the nail on the head — the real problem is communication.",
+    "exampleTranslation": "زدی به خال؛ مشکل اصلی ارتباطات است.",
+    "register": "informal",
+    "tags": [
+      "everyday"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "hit-the-roof",
+    "english": "hit the roof",
+    "variants": [
+      "go through the roof"
+    ],
+    "phonetic": "/hɪt ðə ˈruːf/",
+    "persianEquivalents": [
+      "آتشی شدن",
+      "کفری شدن"
+    ],
+    "literal": "به سقف خوردن",
+    "meaning": "به شدت عصبانی شدن.",
+    "example": "My dad hit the roof when he saw the phone bill.",
+    "exampleTranslation": "پدرم وقتی قبض تلفن را دید، حسابی آتشی شد.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "hit-the-sack",
+    "english": "hit the sack",
+    "variants": [
+      "hit the hay"
+    ],
+    "phonetic": "/hɪt ðə sæk/",
+    "persianEquivalents": [],
+    "literal": "به کیسه زدن",
+    "meaning": "رفتن به رختخواب و خوابیدن.",
+    "example": "I'm exhausted after work, time to hit the sack and get some sleep.",
+    "exampleTranslation": "بعد از کار خیلی خسته‌ام؛ وقتشه بخوابم.",
+    "register": "informal",
+    "tags": [
+      "everyday"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "hold-your-horses",
+    "english": "hold your horses",
+    "variants": [],
+    "phonetic": "/hoʊld jɔːr ˈhɔːrsɪz/",
+    "persianEquivalents": [
+      "عجله کار شیطان است"
+    ],
+    "literal": "اسب‌هایت را نگه دار",
+    "meaning": "صبر کن و عجله نکن؛ پیش از تصمیم یا اقدام کمی آرام بگیر.",
+    "example": "Hold your horses! We haven't even read the contract yet.",
+    "exampleTranslation": "دست نگه دار! ما هنوز قرارداد را هم نخوانده‌ایم.",
+    "register": "informal",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "in-a-nutshell",
+    "english": "in a nutshell",
+    "variants": [],
+    "phonetic": "/ɪn ə ˈnʌtʃɛl/",
+    "persianEquivalents": [
+      "خلاصه‌ی کلام",
+      "القصه"
+    ],
+    "literal": "در یک پوسته‌ی گردو",
+    "meaning": "به طور خلاصه و در چند کلمه.",
+    "example": "In a nutshell, the project failed because of poor planning.",
+    "exampleTranslation": "خلاصه‌ی کلام، پروژه به خاطر برنامه‌ریزی ضعیف شکست خورد.",
+    "register": "neutral",
+    "tags": [
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "in-a-pickle",
+    "english": "in a pickle",
+    "variants": [],
+    "phonetic": "/ɪn ə ˈpɪkəl/",
+    "persianEquivalents": [
+      "در هچل افتادن",
+      "در مخمصه افتادن"
+    ],
+    "literal": "در ترشی",
+    "meaning": "در موقعیتی دشوار یا دردسرساز بودن.",
+    "example": "I lost my keys and my phone — I'm in a real pickle.",
+    "exampleTranslation": "هم کلیدهایم را گم کرده‌ام هم گوشی‌ام را؛ حسابی در هچل افتاده‌ام.",
+    "register": "informal",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "in-a-tight-spot",
+    "english": "in a tight spot",
+    "variants": [
+      "in a tight corner"
+    ],
+    "phonetic": "/ɪn ə ˈtaɪt ˈspɑːt/",
+    "persianEquivalents": [
+      "در تنگنا بودن",
+      "توی منگنه بودن"
+    ],
+    "literal": "در یک جای تنگ",
+    "meaning": "در موقعیت دشوار یا بحرانی بودن.",
+    "example": "Can you help me out? I'm in a bit of a tight spot.",
+    "exampleTranslation": "می‌توانی کمکم کنی؟ یک‌کم در تنگنا هستم.",
+    "register": "informal",
+    "tags": [
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "in-hot-water",
+    "english": "in hot water",
+    "variants": [
+      "get into hot water"
+    ],
+    "phonetic": "/ɪn ˈhɑːt ˈwɔːtər/",
+    "persianEquivalents": [
+      "در هچل افتادن"
+    ],
+    "literal": "در آب داغ",
+    "meaning": "به خاطر کاری که کرده‌ای، به دردسر افتادن یا سرزنش شدن.",
+    "example": "He's in hot water with his boss for missing the deadline.",
+    "exampleTranslation": "به خاطر عقب افتادن از مهلت، پیش رئیسش توی هچل افتاده.",
+    "register": "informal",
+    "tags": [
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "in-the-blink-of-an-eye",
+    "english": "in the blink of an eye",
+    "variants": [
+      "in the twinkling of an eye"
+    ],
+    "phonetic": "/ɪn ðə ˈblɪŋk əv ən ˈaɪ/",
+    "persianEquivalents": [
+      "در یک چشم به هم زدن"
+    ],
+    "literal": "در یک پلک زدن",
+    "meaning": "خیلی سریع، در یک لحظه.",
+    "example": "The tickets sold out in the blink of an eye.",
+    "exampleTranslation": "بلیت‌ها در یک چشم به هم زدن تمام شد.",
+    "register": "neutral",
+    "tags": [
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "in-the-nick-of-time",
+    "english": "in the nick of time",
+    "variants": [],
+    "phonetic": "/ɪn ðə ˈnɪk əv ˈtaɪm/",
+    "persianEquivalents": [
+      "سر بزنگاه"
+    ],
+    "literal": "در شکاف زمان",
+    "meaning": "درست در آخرین لحظه، پیش از آن‌که دیر شود.",
+    "example": "We got to the gate in the nick of time.",
+    "exampleTranslation": "درست سر بزنگاه به گیت رسیدیم.",
+    "register": "neutral",
+    "tags": [
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "in-the-red",
+    "english": "in the red",
+    "variants": [
+      "be in the red",
+      "go into the red"
+    ],
+    "phonetic": "/ɪn ðə ˈrɛd/",
+    "persianEquivalents": [],
+    "literal": "در قرمز",
+    "meaning": "بدهکار بودن یا ضرر دادن؛ یعنی هزینه‌ها از درآمد بیشتر است.",
+    "example": "The company has been in the red for three years in a row.",
+    "exampleTranslation": "این شرکت سه سال پشت سر هم زیان‌ده بوده است.",
+    "register": "neutral",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "its-not-rocket-science",
+    "english": "it's not rocket science",
+    "variants": [],
+    "phonetic": "/ɪts nɑːt ˈrɑːkɪt ˈsaɪəns/",
+    "persianEquivalents": [
+      "کار حضرت فیل نیست"
+    ],
+    "literal": "علم موشک نیست",
+    "meaning": "کار پیچیده و دشواری نیست.",
+    "example": "Just follow the instructions — it's not rocket science.",
+    "exampleTranslation": "فقط دستورالعمل را دنبال کن؛ کار حضرت فیل که نیست.",
+    "register": "informal",
+    "tags": [
+      "everyday"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "jump-out-of-ones-skin",
+    "english": "jump out of one's skin",
+    "variants": [],
+    "phonetic": "/dʒʌmp aʊt əv wʌnz ˈskɪn/",
+    "persianEquivalents": [
+      "زَهره‌ترک شدن",
+      "از ترس قالب تهی کردن"
+    ],
+    "literal": "از پوست خود بیرون پریدن",
+    "meaning": "ناگهان به شدت ترسیدن یا جا خوردن.",
+    "example": "I nearly jumped out of my skin when the door slammed.",
+    "exampleTranslation": "وقتی در محکم بسته شد، نزدیک بود زهره‌ترک شوم.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "jump-through-hoops",
+    "english": "jump through hoops",
+    "variants": [],
+    "phonetic": "/ˈdʒʌmp θruː ˈhuːps/",
+    "persianEquivalents": [
+      "از هفت‌خوان رستم گذشتن"
+    ],
+    "literal": "از میان حلقه‌ها پریدن",
+    "meaning": "برای رسیدن به چیزی، مجبور به گذراندن مراحل سخت و دست‌وپاگیر شدن.",
+    "example": "We had to jump through hoops to get the work permit.",
+    "exampleTranslation": "برای گرفتن مجوز کار باید از هفت‌خوان رستم می‌گذشتیم.",
+    "register": "informal",
+    "tags": [
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "keep-an-eye-on",
+    "english": "keep an eye on",
+    "variants": [
+      "keep an eye on someone"
+    ],
+    "phonetic": "/kiːp ən aɪ ɑːn/",
+    "persianEquivalents": [
+      "چهارچشمی مراقب بودن"
+    ],
+    "literal": "یک چشم را روی چیزی نگه داشتن",
+    "meaning": "مراقب کسی یا چیزی بودن و حواس خود را به او دادن.",
+    "example": "Can you keep an eye on my bag while I buy coffee?",
+    "exampleTranslation": "تا قهوه می‌خرم، حواست به کیفم هست؟",
+    "register": "neutral",
+    "tags": [
+      "body",
+      "everyday"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "keep-ones-chin-up",
+    "english": "keep one's chin up",
+    "variants": [
+      "chin up"
+    ],
+    "phonetic": "/kiːp wʌnz ˈtʃɪn ʌp/",
+    "persianEquivalents": [
+      "خود را نباختن"
+    ],
+    "literal": "چانه‌ی خود را بالا نگه داشتن",
+    "meaning": "در شرایط سخت روحیه‌ی خود را حفظ کردن و ناامید نشدن.",
+    "example": "Keep your chin up — you'll find another job soon.",
+    "exampleTranslation": "خودت را نباز؛ به زودی کار دیگری پیدا می‌کنی.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "keep-ones-fingers-crossed",
+    "english": "keep one's fingers crossed",
+    "variants": [
+      "fingers crossed",
+      "cross one's fingers"
+    ],
+    "phonetic": "/kiːp wʌnz ˈfɪŋɡərz ˈkrɔːst/",
+    "persianEquivalents": [],
+    "literal": "انگشتان خود را ضربدری نگه داشتن",
+    "meaning": "امیدوار بودن و آرزو کردن که اتفاقی خوب بیفتد.",
+    "example": "I've got my job interview tomorrow — keep your fingers crossed for me.",
+    "exampleTranslation": "فردا مصاحبه‌ی کاری دارم؛ برایم دعا کن.",
+    "register": "informal",
+    "tags": [
+      "luck"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "keep-someone-at-arms-length",
+    "english": "keep someone at arm's length",
+    "variants": [],
+    "phonetic": "/kiːp ˈsʌmwʌn æt ˈɑːrmz ˈlɛŋθ/",
+    "persianEquivalents": [
+      "با کسی گرم نگرفتن"
+    ],
+    "literal": "کسی را به اندازه‌ی طول یک دست دور نگه داشتن",
+    "meaning": "عمداً با کسی فاصله گرفتن و نگذاشتن زیاد صمیمی شود.",
+    "example": "She's friendly, but she keeps her coworkers at arm's length.",
+    "exampleTranslation": "خوش‌برخورد است، ولی با همکارانش زیاد گرم نمی‌گیرد.",
+    "register": "neutral",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "keep-someone-in-the-loop",
+    "english": "keep someone in the loop",
+    "variants": [],
+    "phonetic": "/kiːp ˈsʌmwʌn ɪn ðə ˈluːp/",
+    "persianEquivalents": [
+      "کسی را در جریان گذاشتن"
+    ],
+    "literal": "کسی را درون حلقه نگه داشتن",
+    "meaning": "کسی را از آخرین اخبار و تحولات یک موضوع باخبر نگه داشتن.",
+    "example": "Please keep me in the loop about the project.",
+    "exampleTranslation": "لطفاً من را در جریان پروژه بگذار.",
+    "register": "neutral",
+    "tags": [
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "kick-the-bucket",
+    "english": "kick the bucket",
+    "variants": [],
+    "phonetic": "/kɪk ðə ˈbʌkɪt/",
+    "persianEquivalents": [
+      "عمرش را داد به شما"
+    ],
+    "literal": "به سطل لگد زدن",
+    "meaning": "مردن (به شکل غیررسمی و گاهی شوخی‌آمیز).",
+    "example": "I want to travel the world before I kick the bucket.",
+    "exampleTranslation": "می‌خواهم قبل از اینکه بمیرم، دور دنیا را بگردم.",
+    "register": "informal",
+    "tags": [
+      "health"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "kill-time",
+    "english": "kill time",
+    "variants": [],
+    "phonetic": "/ˈkɪl ˈtaɪm/",
+    "persianEquivalents": [
+      "سر خود را گرم کردن"
+    ],
+    "literal": "وقت را کشتن",
+    "meaning": "در زمان انتظار، با کاری سرگرم شدن تا وقت بگذرد.",
+    "example": "I killed time at the airport by reading.",
+    "exampleTranslation": "در فرودگاه با کتاب خواندن سرم را گرم کردم.",
+    "register": "informal",
+    "tags": [
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "kill-two-birds-with-one-stone",
+    "english": "kill two birds with one stone",
+    "variants": [],
+    "phonetic": "/kɪl tuː bɝːdz wɪð wʌn stoʊn/",
+    "persianEquivalents": [
+      "با یک تیر دو نشان زدن"
+    ],
+    "literal": "دو پرنده را با یک سنگ کشتن",
+    "meaning": "با یک کار، دو هدف را هم‌زمان به دست آوردن.",
+    "example": "I'll pick up the kids on my way to the gym and kill two birds with one stone.",
+    "exampleTranslation": "سر راه باشگاه بچه‌ها را برمی‌دارم و با یک تیر دو نشان می‌زنم.",
+    "register": "neutral",
+    "tags": [
+      "animals",
+      "everyday"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "knock-on-wood",
+    "english": "knock on wood",
+    "variants": [
+      "touch wood"
+    ],
+    "phonetic": "/nɑk ɑn ˈwʊd/",
+    "persianEquivalents": [
+      "بزنم به تخته",
+      "چشم بد دور"
+    ],
+    "literal": "به چوب بزن",
+    "meaning": "برای اینکه خوش‌شانسی از بین نرود یا چشم نخورد گفته می‌شود.",
+    "example": "I haven't been sick all winter, knock on wood.",
+    "exampleTranslation": "تمام زمستان مریض نشده‌ام، بزنم به تخته.",
+    "register": "informal",
+    "tags": [
+      "luck"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "know-something-like-the-back-of-ones-hand",
+    "english": "know something like the back of one's hand",
+    "variants": [],
+    "phonetic": "/noʊ ˈsʌmθɪŋ laɪk ðə bæk əv wʌnz hænd/",
+    "persianEquivalents": [
+      "مثل کف دست شناختن"
+    ],
+    "literal": "چیزی را مثل پشت دستِ خود شناختن",
+    "meaning": "چیزی را خیلی خوب و با همه‌ی جزئیاتش شناختن.",
+    "example": "I grew up here; I know these streets like the back of my hand.",
+    "exampleTranslation": "اینجا بزرگ شده‌ام؛ این خیابان‌ها را مثل کف دستم می‌شناسم.",
+    "register": "informal",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "laughter-is-the-best-medicine",
+    "english": "laughter is the best medicine",
+    "variants": [],
+    "phonetic": "/ˈlæftər ɪz ðə bɛst ˈmɛdɪsən/",
+    "persianEquivalents": [
+      "خنده بر هر درد بی‌درمان دواست"
+    ],
+    "literal": "خنده بهترین دارو است",
+    "meaning": "شادی و خندیدن به بهتر شدن حال جسمی و روحی کمک می‌کند.",
+    "example": "Watch a comedy tonight — laughter is the best medicine.",
+    "exampleTranslation": "امشب یک فیلم کمدی ببین؛ خنده بر هر درد بی‌درمان دواست.",
+    "register": "neutral",
+    "tags": [
+      "health"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "lay-ones-cards-on-the-table",
+    "english": "lay one's cards on the table",
+    "variants": [
+      "put one's cards on the table"
+    ],
+    "phonetic": "/leɪ wʌnz ˈkɑːrdz ɑn ðə ˈteɪbəl/",
+    "persianEquivalents": [
+      "دست خود را رو کردن",
+      "رک و راست گفتن"
+    ],
+    "literal": "کارت‌های خود را روی میز گذاشتن",
+    "meaning": "نیت، نظر یا شرایط خود را صادقانه و آشکار گفتن.",
+    "example": "Let me lay my cards on the table: I can't pay more than this.",
+    "exampleTranslation": "بگذار دستم را رو کنم: بیشتر از این نمی‌توانم پول بدهم.",
+    "register": "neutral",
+    "tags": [
+      "honesty",
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "learn-something-by-heart",
+    "english": "learn something by heart",
+    "variants": [
+      "know something by heart"
+    ],
+    "phonetic": "/lɝːn ˈsʌmθɪŋ baɪ hɑːrt/",
+    "persianEquivalents": [
+      "از بر کردن"
+    ],
+    "literal": "چیزی را با قلب یاد گرفتن",
+    "meaning": "چیزی را کاملاً حفظ کردن.",
+    "example": "I learned the poem by heart for the exam.",
+    "exampleTranslation": "شعر را برای امتحان از بر کردم.",
+    "register": "neutral",
+    "tags": [
+      "body",
+      "everyday"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "learn-the-ropes",
+    "english": "learn the ropes",
+    "variants": [
+      "show someone the ropes",
+      "know the ropes"
+    ],
+    "phonetic": "/ˈlɜːrn ðə ˈroʊps/",
+    "persianEquivalents": [
+      "راه و چاه را یاد گرفتن"
+    ],
+    "literal": "طناب‌ها را یاد گرفتن",
+    "meaning": "اصول و روش انجام یک کار یا شغل جدید را یاد گرفتن.",
+    "example": "It took me a few weeks to learn the ropes at my new job.",
+    "exampleTranslation": "چند هفته طول کشید تا در کار جدیدم راه و چاه را یاد بگیرم.",
+    "register": "informal",
+    "tags": [
+      "work"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "let-off-steam",
+    "english": "let off steam",
+    "variants": [
+      "blow off steam"
+    ],
+    "phonetic": "/lɛt ɔːf ˈstiːm/",
+    "persianEquivalents": [
+      "دق‌دلی خالی کردن"
+    ],
+    "literal": "بخار را بیرون دادن",
+    "meaning": "با انجام کاری، انرژی یا خشم و فشار روحی را تخلیه کردن.",
+    "example": "I go for a run after work to let off steam.",
+    "exampleTranslation": "بعد از کار می‌روم می‌دوم تا خودم را خالی کنم.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "let-the-cat-out-of-the-bag",
+    "english": "let the cat out of the bag",
+    "variants": [],
+    "phonetic": "/lɛt ðə ˈkæt aʊt əv ðə ˈbæɡ/",
+    "persianEquivalents": [
+      "از دهان کسی پریدن",
+      "پته‌ی کسی را روی آب ریختن"
+    ],
+    "literal": "گربه را از کیسه بیرون انداختن",
+    "meaning": "رازی را ناخواسته یا بی‌موقع فاش کردن.",
+    "example": "I accidentally let the cat out of the bag about their engagement.",
+    "exampleTranslation": "خبر نامزدی‌شان ناخواسته از دهانم پرید.",
+    "register": "informal",
+    "tags": [
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "like-a-fish-out-of-water",
+    "english": "like a fish out of water",
+    "variants": [],
+    "phonetic": "/laɪk ə fɪʃ aʊt əv ˈwɔːtər/",
+    "persianEquivalents": [],
+    "literal": "مثل ماهیِ بیرون از آب",
+    "meaning": "کسی که در محیطی ناآشنا احساس غریبی و ناراحتی می‌کند.",
+    "example": "On my first day at the new school, I felt like a fish out of water.",
+    "exampleTranslation": "روز اول در مدرسه‌ی جدید، حسابی احساس غریبی می‌کردم.",
+    "register": "neutral",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "like-father-like-son",
+    "english": "like father, like son",
+    "variants": [],
+    "phonetic": "/laɪk ˈfɑːðər laɪk ˈsʌn/",
+    "persianEquivalents": [
+      "تره به تخمش می‌رود، حسنی به باباش"
+    ],
+    "literal": "مثل پدر، مثل پسر",
+    "meaning": "فرزند در رفتار یا ویژگی‌ها شبیه پدرش است.",
+    "example": "He's a great cook, just like his dad — like father, like son.",
+    "exampleTranslation": "مثل پدرش آشپز ماهری است؛ تره به تخمش می‌رود، حسنی به باباش.",
+    "register": "neutral",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "like-water-off-a-ducks-back",
+    "english": "like water off a duck's back",
+    "variants": [],
+    "phonetic": "/laɪk ˈwɔːtər ɔːf ə dʌks bæk/",
+    "persianEquivalents": [
+      "گوشش بدهکار نیست",
+      "انگار نه انگار"
+    ],
+    "literal": "مثل آب روی پشت اردک",
+    "meaning": "حرف یا انتقادی که هیچ تأثیری روی کسی ندارد.",
+    "example": "I've told him a hundred times, but it's like water off a duck's back.",
+    "exampleTranslation": "صد بار به او گفته‌ام، ولی انگار نه انگار.",
+    "register": "informal",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "live-from-hand-to-mouth",
+    "english": "live from hand to mouth",
+    "variants": [
+      "live hand to mouth"
+    ],
+    "phonetic": "/ˈlɪv frəm ˈhænd tə ˈmaʊθ/",
+    "persianEquivalents": [
+      "با بخور و نمیر زندگی کردن"
+    ],
+    "literal": "از دست به دهان زندگی کردن",
+    "meaning": "فقط به اندازهٔ نیاز همان روز پول داشتن و چیزی برای پس‌انداز نداشتن.",
+    "example": "For years after college, I was living from hand to mouth.",
+    "exampleTranslation": "تا چند سال بعد از دانشگاه، با بخور و نمیر زندگی می‌کردم.",
+    "register": "neutral",
+    "tags": [
+      "money",
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "lose-face",
+    "english": "lose face",
+    "variants": [],
+    "phonetic": "/luːz feɪs/",
+    "persianEquivalents": [
+      "آبروی کسی رفتن",
+      "سکه‌ی یک پول شدن"
+    ],
+    "literal": "صورت را از دست دادن",
+    "meaning": "اعتبار و احترام خود را در چشم دیگران از دست دادن.",
+    "example": "He didn't want to lose face in front of his colleagues.",
+    "exampleTranslation": "نمی‌خواست جلوی همکارانش آبرویش برود.",
+    "register": "neutral",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "lose-ones-head",
+    "english": "lose one's head",
+    "variants": [],
+    "phonetic": "/luːz wʌnz hɛd/",
+    "persianEquivalents": [
+      "دست‌وپای خود را گم کردن"
+    ],
+    "literal": "سر خود را گم کردن",
+    "meaning": "در شرایط سخت آرامش خود را از دست دادن و نسنجیده رفتار کردن.",
+    "example": "Stay calm and don't lose your head.",
+    "exampleTranslation": "آرام باش و دست‌وپایت را گم نکن.",
+    "register": "neutral",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "lose-ones-temper",
+    "english": "lose one's temper",
+    "variants": [],
+    "phonetic": "/luːz wʌnz ˈtɛmpər/",
+    "persianEquivalents": [
+      "از کوره در رفتن",
+      "جوش آوردن"
+    ],
+    "literal": "خلق خود را از دست دادن",
+    "meaning": "ناگهان عصبانی شدن و کنترل خود را از دست دادن.",
+    "example": "Try not to lose your temper with the kids.",
+    "exampleTranslation": "سعی کن با بچه‌ها از کوره در نروی.",
+    "register": "neutral",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "make-a-killing",
+    "english": "make a killing",
+    "variants": [],
+    "phonetic": "/ˈmeɪk ə ˈkɪlɪŋ/",
+    "persianEquivalents": [
+      "بار خود را بستن",
+      "پول پارو کردن"
+    ],
+    "literal": "یک کشتار کردن",
+    "meaning": "در مدت کوتاه سود خیلی زیادی به دست آوردن.",
+    "example": "She made a killing selling face masks in 2020.",
+    "exampleTranslation": "او در سال ۲۰۲۰ با فروش ماسک حسابی بار خودش را بست.",
+    "register": "informal",
+    "tags": [
+      "money",
+      "success-failure"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "make-a-mountain-out-of-a-molehill",
+    "english": "make a mountain out of a molehill",
+    "variants": [],
+    "phonetic": "/meɪk ə ˈmaʊntən aʊt əv ə ˈmoʊlhɪl/",
+    "persianEquivalents": [
+      "از کاه کوه ساختن",
+      "از یک کلاغ چهل کلاغ ساختن"
+    ],
+    "literal": "از تپه‌ی موش کور کوه ساختن",
+    "meaning": "مسئله‌ای کوچک را بزرگ و مهم جلوه دادن.",
+    "example": "It's just a small scratch on the car — don't make a mountain out of a molehill.",
+    "exampleTranslation": "فقط یک خط کوچک روی ماشین افتاده؛ از کاه کوه نساز.",
+    "register": "neutral",
+    "tags": [
+      "everyday"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "make-ends-meet",
+    "english": "make ends meet",
+    "variants": [],
+    "phonetic": "/ˈmeɪk ˈɛndz ˈmiːt/",
+    "persianEquivalents": [
+      "دخل و خرج را با هم جور کردن"
+    ],
+    "literal": "کاری کردن که دو سر به هم برسند",
+    "meaning": "با درآمد کم، به‌زحمت هزینه‌های ضروری زندگی را تأمین کردن.",
+    "example": "With rent going up, a lot of students work two jobs just to make ends meet.",
+    "exampleTranslation": "با بالا رفتن اجاره، خیلی از دانشجوها دو جا کار می‌کنند تا فقط دخل و خرجشان جور شود.",
+    "register": "neutral",
+    "tags": [
+      "money",
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "make-hay-while-the-sun-shines",
+    "english": "make hay while the sun shines",
+    "variants": [],
+    "phonetic": "/meɪk heɪ waɪl ðə sʌn ʃaɪnz/",
+    "persianEquivalents": [
+      "تا تنور گرم است باید نان را چسباند"
+    ],
+    "literal": "تا آفتاب هست، علف را خشک کن",
+    "meaning": "از فرصت تا وقتی هست به بهترین شکل استفاده کن.",
+    "example": "Business is good this season, so let's make hay while the sun shines.",
+    "exampleTranslation": "این فصل کار و بار خوب است؛ تا تنور گرم است باید نان را چسباند.",
+    "register": "neutral",
+    "tags": [
+      "weather"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "make-someones-blood-boil",
+    "english": "make someone's blood boil",
+    "variants": [],
+    "phonetic": "/meɪk ˈsʌmwʌnz ˈblʌd bɔɪl/",
+    "persianEquivalents": [
+      "خون کسی را به جوش آوردن"
+    ],
+    "literal": "خونِ کسی را به جوش آوردن",
+    "meaning": "کسی را به شدت عصبانی کردن.",
+    "example": "The way they treat their workers makes my blood boil.",
+    "exampleTranslation": "رفتارشان با کارگرها خونم را به جوش می‌آورد.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "make-up-for-lost-time",
+    "english": "make up for lost time",
+    "variants": [],
+    "phonetic": "/ˈmeɪk ˈʌp fər ˈlɔːst ˈtaɪm/",
+    "persianEquivalents": [
+      "جبران مافات کردن"
+    ],
+    "literal": "وقت ازدست‌رفته را جبران کردن",
+    "meaning": "بعد از تأخیر یا فرصت‌سوزی، سریع‌تر یا بیشتر کار کردن تا عقب‌ماندگی جبران شود.",
+    "example": "After the holidays, we worked weekends to make up for lost time.",
+    "exampleTranslation": "بعد از تعطیلات، آخر هفته‌ها هم کار کردیم تا عقب‌ماندگی را جبران کنیم.",
+    "register": "neutral",
+    "tags": [
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "milk-someone-for-something",
+    "english": "milk someone for something",
+    "variants": [
+      "milk someone"
+    ],
+    "phonetic": "/mɪlk ˈsʌmwʌn fɔːr ˈsʌmθɪŋ/",
+    "persianEquivalents": [
+      "کسی را دوشیدن"
+    ],
+    "literal": "کسی را برای چیزی دوشیدن",
+    "meaning": "تا جای ممکن از کسی پول یا سود گرفتن.",
+    "example": "The thief milked me for 20 dollars.",
+    "exampleTranslation": "آن دزد بیست دلار از من تیغ زد.",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "miss-the-boat",
+    "english": "miss the boat",
+    "variants": [],
+    "phonetic": "/ˈmɪs ðə ˈboʊt/",
+    "persianEquivalents": [
+      "کار از کار گذشتن"
+    ],
+    "literal": "از قایق جا ماندن",
+    "meaning": "فرصتی را از دست دادن، چون دیر اقدام کرده‌ای.",
+    "example": "Bitcoin was cheap back then, but I missed the boat.",
+    "exampleTranslation": "آن موقع بیت‌کوین ارزان بود، ولی دیر جنبیدم و فرصت از دستم رفت.",
+    "register": "informal",
+    "tags": [
+      "success-failure",
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "money-doesnt-grow-on-trees",
+    "english": "money doesn't grow on trees",
+    "variants": [],
+    "phonetic": "/ˈmʌni ˈdʌzənt ˈɡroʊ ɑn ˈtriːz/",
+    "persianEquivalents": [
+      "پول علف خرس نیست"
+    ],
+    "literal": "پول روی درخت‌ها نمی‌روید",
+    "meaning": "پول به‌راحتی به دست نمی‌آید، پس باید با دقت خرجش کرد.",
+    "example": "I'm not buying you another phone — money doesn't grow on trees, you know.",
+    "exampleTranslation": "برایت گوشی دیگری نمی‌خرم؛ پول که علف خرس نیست.",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "money-talks",
+    "english": "money talks",
+    "variants": [],
+    "phonetic": "/ˈmʌni ˈtɔːks/",
+    "persianEquivalents": [
+      "پول حرف اول را می‌زند",
+      "زر بر سر فولاد نهی نرم شود"
+    ],
+    "literal": "پول حرف می‌زند",
+    "meaning": "پول قدرت و نفوذ دارد و می‌تواند کارها را پیش ببرد.",
+    "example": "They said the tickets were sold out, but money talks.",
+    "exampleTranslation": "گفتند بلیت‌ها تمام شده، ولی خب پول حرف اول را می‌زند.",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "monkey-business",
+    "english": "monkey business",
+    "variants": [],
+    "phonetic": "/ˈmʌŋki ˈbɪznəs/",
+    "persianEquivalents": [
+      "دوز و کلک"
+    ],
+    "literal": "کارِ میمونی",
+    "meaning": "رفتار شیطنت‌آمیز یا کارِ پنهانی و نادرست.",
+    "example": "No monkey business while I'm away, kids!",
+    "exampleTranslation": "بچه‌ها، تا من نیستم شیطنت نکنید!",
+    "register": "informal",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "my-lips-are-sealed",
+    "english": "my lips are sealed",
+    "variants": [],
+    "phonetic": "/maɪ lɪps ɑːr siːld/",
+    "persianEquivalents": [
+      "دهانم قرص است"
+    ],
+    "literal": "لب‌هایم مهر و موم شده است",
+    "meaning": "قول می‌دهم رازی را به کسی نگویم.",
+    "example": "Don't worry, I won't tell anyone — my lips are sealed.",
+    "exampleTranslation": "نگران نباش، به هیچ‌کس نمی‌گویم؛ دهانم قرص است.",
+    "register": "informal",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "no-pain-no-gain",
+    "english": "no pain, no gain",
+    "variants": [],
+    "phonetic": "/ˈnoʊ ˈpeɪn ˈnoʊ ˈɡeɪn/",
+    "persianEquivalents": [
+      "نابرده رنج گنج میسر نمی‌شود"
+    ],
+    "literal": "بدون درد، بدون سود",
+    "meaning": "بدون سختی و تلاش، به نتیجهٔ خوب نمی‌رسی.",
+    "example": "These workouts are brutal, but no pain, no gain.",
+    "exampleTranslation": "این تمرین‌ها خیلی سخت‌اند، ولی نابرده رنج گنج میسر نمی‌شود.",
+    "register": "informal",
+    "tags": [
+      "work",
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "no-sweat",
+    "english": "no sweat",
+    "variants": [],
+    "phonetic": "/ˈnoʊ ˈswɛt/",
+    "persianEquivalents": [
+      "کاری ندارد"
+    ],
+    "literal": "بدون عرق",
+    "meaning": "مشکلی نیست؛ کار آسانی است.",
+    "example": "“Can you fix this by tomorrow?” “No sweat.”",
+    "exampleTranslation": "«می‌توانی تا فردا درستش کنی؟» «کاری ندارد.»",
+    "register": "informal",
+    "tags": [
+      "ease"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "not-ones-cup-of-tea",
+    "english": "not one's cup of tea",
+    "variants": [
+      "not my cup of tea"
+    ],
+    "phonetic": "/nɑːt wʌnz kʌp əv tiː/",
+    "persianEquivalents": [
+      "باب طبع کسی نبودن"
+    ],
+    "literal": "فنجان چای کسی نبودن",
+    "meaning": "چیزی که مورد علاقه یا سلیقه‌ی کسی نیست.",
+    "example": "Horror movies are not my cup of tea.",
+    "exampleTranslation": "فیلم‌های ترسناک باب طبع من نیست.",
+    "register": "neutral",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "on-a-shoestring",
+    "english": "on a shoestring",
+    "variants": [
+      "on a shoestring budget"
+    ],
+    "phonetic": "/ɑn ə ˈʃuːstrɪŋ/",
+    "persianEquivalents": [],
+    "literal": "با یک بند کفش",
+    "meaning": "با پول خیلی کم و بودجهٔ بسیار محدود.",
+    "example": "They started the business on a shoestring in their garage.",
+    "exampleTranslation": "آن‌ها کسب‌وکار را با بودجهٔ خیلی کم در پارکینگ خانه‌شان شروع کردند.",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "on-cloud-nine",
+    "english": "on cloud nine",
+    "variants": [],
+    "phonetic": "/ɑn klaʊd ˈnaɪn/",
+    "persianEquivalents": [
+      "در پوست خود نگنجیدن",
+      "از خوشحالی بال درآوردن"
+    ],
+    "literal": "روی ابر نهم",
+    "meaning": "در اوج شادی و سرخوشی بودن.",
+    "example": "Ever since they got engaged, he's been on cloud nine.",
+    "exampleTranslation": "از وقتی نامزد کرده‌اند، در پوست خودش نمی‌گنجد.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "on-edge",
+    "english": "on edge",
+    "variants": [],
+    "phonetic": "/ɑn ˈɛdʒ/",
+    "persianEquivalents": [
+      "مثل اسفند روی آتش بودن",
+      "دل‌شوره داشتن"
+    ],
+    "literal": "روی لبه",
+    "meaning": "عصبی، نگران و ناآرام بودن.",
+    "example": "Everyone was on edge waiting for the exam results.",
+    "exampleTranslation": "همه منتظر نتیجه‌ی امتحان بودند و مثل اسفند روی آتش بودند.",
+    "register": "neutral",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "on-the-dot",
+    "english": "on the dot",
+    "variants": [],
+    "phonetic": "/ɑn ðə ˈdɑːt/",
+    "persianEquivalents": [
+      "سر ساعت"
+    ],
+    "literal": "روی نقطه",
+    "meaning": "دقیقاً سر وقت تعیین‌شده.",
+    "example": "The meeting starts at nine on the dot.",
+    "exampleTranslation": "جلسه سر ساعت نه شروع می‌شود.",
+    "register": "informal",
+    "tags": [
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "on-the-house",
+    "english": "on the house",
+    "variants": [],
+    "phonetic": "/ɑn ðə ˈhaʊs/",
+    "persianEquivalents": [
+      "مهمان ما باشید"
+    ],
+    "literal": "روی خانه",
+    "meaning": "رایگان، به حساب مغازه یا رستوران.",
+    "example": "The waiter brought us dessert on the house.",
+    "exampleTranslation": "گارسون دسر را مهمان رستوران برایمان آورد.",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "on-the-rocks",
+    "english": "on the rocks",
+    "variants": [],
+    "phonetic": "/ɑn ðə ˈrɑks/",
+    "persianEquivalents": [
+      "شکرآب بودن"
+    ],
+    "literal": "روی صخره‌ها",
+    "meaning": "(رابطه یا ازدواج) دچار مشکل جدی و در خطر از هم پاشیدن بودن.",
+    "example": "I heard their marriage is on the rocks.",
+    "exampleTranslation": "شنیده‌ام رابطه‌شان شکرآب است.",
+    "register": "informal",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "on-the-same-page",
+    "english": "on the same page",
+    "variants": [],
+    "phonetic": "/ɑn ðə ˈseɪm ˈpeɪdʒ/",
+    "persianEquivalents": [],
+    "literal": "در یک صفحه",
+    "meaning": "با دیگران درباره‌ی موضوعی درک و برداشت مشترک داشتن.",
+    "example": "Let's have a quick call to make sure we're all on the same page.",
+    "exampleTranslation": "بیایید یک تماس کوتاه بگیریم تا مطمئن شویم همه برداشت یکسانی داریم.",
+    "register": "informal",
+    "tags": [
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "on-the-tip-of-ones-tongue",
+    "english": "on the tip of one's tongue",
+    "variants": [],
+    "phonetic": "/ɑːn ðə tɪp əv wʌnz tʌŋ/",
+    "persianEquivalents": [
+      "سر زبانم است"
+    ],
+    "literal": "روی نوک زبان کسی",
+    "meaning": "چیزی را تقریباً به یاد آوردن ولی نتوانستن آن را بگوییم.",
+    "example": "Her name is on the tip of my tongue.",
+    "exampleTranslation": "اسمش سر زبانم است، ولی یادم نمی‌آید.",
+    "register": "neutral",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "once-in-a-blue-moon",
+    "english": "once in a blue moon",
+    "variants": [],
+    "phonetic": "/ˈwʌns ɪn ə ˈbluː ˈmuːn/",
+    "persianEquivalents": [
+      "سالی به دوازده ماه"
+    ],
+    "literal": "یک بار در یک ماه آبی",
+    "meaning": "خیلی به‌ندرت.",
+    "example": "I only eat fast food once in a blue moon.",
+    "exampleTranslation": "من سالی به دوازده ماه فست‌فود می‌خورم.",
+    "register": "informal",
+    "tags": [
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "ones-hands-are-tied",
+    "english": "one's hands are tied",
+    "variants": [],
+    "phonetic": "/wʌnz ˈhændz ɑːr ˈtaɪd/",
+    "persianEquivalents": [
+      "دست کسی بسته بودن"
+    ],
+    "literal": "دست‌های کسی بسته است",
+    "meaning": "به دلیل قوانین یا محدودیت‌ها، کاری از دست کسی برنیامدن.",
+    "example": "I'd like to give you a refund, but my hands are tied.",
+    "exampleTranslation": "دوست دارم پولتان را برگردانم، ولی دستم بسته است.",
+    "register": "neutral",
+    "tags": [
+      "work",
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "open-a-can-of-worms",
+    "english": "open a can of worms",
+    "variants": [],
+    "phonetic": "/ˈoʊpən ə kæn əv wɝːmz/",
+    "persianEquivalents": [
+      "دست به لانه‌ی زنبور زدن"
+    ],
+    "literal": "قوطیِ کرم‌ها را باز کردن",
+    "meaning": "موضوعی را پیش کشیدن که مشکلات پیچیده و دردسرهای تازه‌ای به بار می‌آورد.",
+    "example": "Asking about his salary would open a can of worms.",
+    "exampleTranslation": "پرسیدن درباره‌ی حقوقش یعنی دست به لانه‌ی زنبور زدن.",
+    "register": "informal",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "out-of-the-blue",
+    "english": "out of the blue",
+    "variants": [
+      "a bolt from the blue"
+    ],
+    "phonetic": "/aʊt əv ðə bluː/",
+    "persianEquivalents": [
+      "مثل اجل معلق"
+    ],
+    "literal": "از دلِ آسمانِ آبی",
+    "meaning": "ناگهانی و بدون هیچ انتظار یا خبر قبلی.",
+    "example": "My old friend called me out of the blue last night.",
+    "exampleTranslation": "دیشب دوست قدیمی‌ام یک‌دفعه و بی‌خبر به من زنگ زد.",
+    "register": "neutral",
+    "tags": [
+      "weather",
+      "everyday"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "out-of-the-frying-pan-into-the-fire",
+    "english": "out of the frying pan into the fire",
+    "variants": [],
+    "phonetic": "/ˈaʊt əv ðə ˈfraɪɪŋ ˈpæn ˈɪntə ðə ˈfaɪər/",
+    "persianEquivalents": [
+      "از چاله درآمدن و به چاه افتادن"
+    ],
+    "literal": "از ماهیتابه به داخل آتش",
+    "meaning": "از یک وضعیت بد بیرون آمدن و به وضعیتی بدتر افتادن.",
+    "example": "I left my stressful job for one that's even worse — out of the frying pan into the fire.",
+    "exampleTranslation": "از کار پراسترسم بیرون آمدم و رفتم سر کاری بدتر؛ از چاله درآمدم و افتادم توی چاه.",
+    "register": "neutral",
+    "tags": [
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "over-the-moon",
+    "english": "over the moon",
+    "variants": [],
+    "phonetic": "/ˈoʊvər ðə ˈmuːn/",
+    "persianEquivalents": [
+      "از خوشحالی سر از پا نشناختن",
+      "از خوشحالی بال درآوردن",
+      "کبک کسی خروس خواندن"
+    ],
+    "literal": "بالای ماه",
+    "meaning": "بسیار خوشحال و شاد بودن.",
+    "example": "She was over the moon when she got the job offer.",
+    "exampleTranslation": "وقتی پیشنهاد کار را گرفت، از خوشحالی سر از پا نمی‌شناخت.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "pass-the-buck",
+    "english": "pass the buck",
+    "variants": [],
+    "phonetic": "/ˈpæs ðə ˈbʌk/",
+    "persianEquivalents": [
+      "تقصیر را گردن دیگری انداختن"
+    ],
+    "literal": "نشانه را دست دیگری دادن",
+    "meaning": "مسئولیت یا تقصیر را به گردن کس دیگری انداختن.",
+    "example": "Every time something goes wrong, the managers just pass the buck.",
+    "exampleTranslation": "هر بار مشکلی پیش می‌آید، مدیرها فقط تقصیر را گردن همدیگر می‌اندازند.",
+    "register": "informal",
+    "tags": [
+      "work"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "patch-things-up",
+    "english": "patch things up",
+    "variants": [
+      "patch it up"
+    ],
+    "phonetic": "/pætʃ ˈθɪŋz ʌp/",
+    "persianEquivalents": [
+      "دل کسی را به دست آوردن"
+    ],
+    "literal": "چیزها را وصله کردن",
+    "meaning": "پس از دعوا یا دلخوری، رابطه را ترمیم کردن و آشتی کردن.",
+    "example": "I called her to apologise and try to patch things up.",
+    "exampleTranslation": "به او زنگ زدم تا عذرخواهی کنم و دلش را به دست بیاورم.",
+    "register": "informal",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "pay-through-the-nose",
+    "english": "pay through the nose",
+    "variants": [
+      "pay through the nose for something"
+    ],
+    "phonetic": "/ˈpeɪ θruː ðə ˈnoʊz/",
+    "persianEquivalents": [
+      "پول زور دادن"
+    ],
+    "literal": "از راه بینی پرداختن",
+    "meaning": "برای چیزی خیلی بیشتر از قیمت منصفانه‌اش پول دادن.",
+    "example": "We paid through the nose for those concert tickets.",
+    "exampleTranslation": "برای آن بلیت‌های کنسرت حسابی پول زور دادیم.",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "piece-of-cake",
+    "english": "piece of cake",
+    "variants": [],
+    "phonetic": "/piːs əv keɪk/",
+    "persianEquivalents": [
+      "مثل آب خوردن",
+      "کاری نداره"
+    ],
+    "literal": "یک تکه کیک",
+    "meaning": "کاری که خیلی آسان است.",
+    "example": "The math test was a piece of cake - I finished in 15 minutes!",
+    "exampleTranslation": "امتحان ریاضی مثل آب خوردن بود؛ پانزده دقیقه‌ای تمامش کردم!",
+    "register": "informal",
+    "tags": [
+      "ease"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "pinch-pennies",
+    "english": "pinch pennies",
+    "variants": [
+      "penny-pinching"
+    ],
+    "phonetic": "/ˈpɪntʃ ˈpɛniz/",
+    "persianEquivalents": [
+      "از نان شب زدن"
+    ],
+    "literal": "سکه‌های یک‌سنتی را نیشگون گرفتن",
+    "meaning": "خیلی حساب‌شده خرج کردن و تا جای ممکن صرفه‌جویی کردن.",
+    "example": "We're pinching pennies until we pay off the car loan.",
+    "exampleTranslation": "تا وام ماشین را تسویه کنیم، داریم سخت صرفه‌جویی می‌کنیم.",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "pink-slip",
+    "english": "pink slip",
+    "variants": [
+      "get the pink slip"
+    ],
+    "phonetic": "/pɪŋk slɪp/",
+    "persianEquivalents": [],
+    "literal": "برگهٔ صورتی",
+    "meaning": "نامهٔ اخراج از کار.",
+    "example": "I received my pink slip last week and I am now looking for a new job.",
+    "exampleTranslation": "هفتهٔ پیش نامهٔ اخراجم را گرفتم و حالا دنبال کار تازه‌ام.",
+    "register": "informal",
+    "tags": [
+      "work"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "plain-sailing",
+    "english": "plain sailing",
+    "variants": [
+      "smooth sailing"
+    ],
+    "phonetic": "/ˈpleɪn ˈseɪlɪŋ/",
+    "persianEquivalents": [
+      "روی غلتک افتادن"
+    ],
+    "literal": "دریانوردی ساده",
+    "meaning": "پیشرفت آسان و بدون مشکل.",
+    "example": "Once we fixed the first bug, it was plain sailing.",
+    "exampleTranslation": "وقتی باگ اول را درست کردیم، کار روی غلتک افتاد.",
+    "register": "informal",
+    "tags": [
+      "ease"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "play-cat-and-mouse",
+    "english": "play cat and mouse",
+    "variants": [
+      "a game of cat and mouse"
+    ],
+    "phonetic": "/pleɪ kæt ən maʊs/",
+    "persianEquivalents": [
+      "موش و گربه بازی"
+    ],
+    "literal": "بازی گربه و موش کردن",
+    "meaning": "با کسی بازی کردن یا او را سر دواندن، گاهی برای فریب یا به دام انداختن او.",
+    "example": "The police played cat and mouse with the thief for weeks.",
+    "exampleTranslation": "پلیس هفته‌ها با دزد موش و گربه بازی می‌کرد.",
+    "register": "neutral",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "play-it-by-ear",
+    "english": "play it by ear",
+    "variants": [],
+    "phonetic": "/pleɪ ɪt baɪ ɪr/",
+    "persianEquivalents": [],
+    "literal": "با گوش نواختن",
+    "meaning": "از قبل برنامه نریختن و بسته به شرایط تصمیم گرفتن.",
+    "example": "I don't know when we'll arrive — let's play it by ear.",
+    "exampleTranslation": "نمی‌دانم کی می‌رسیم؛ بیا ببینیم چه پیش می‌آید و همان‌جا تصمیم بگیریم.",
+    "register": "informal",
+    "tags": [
+      "body",
+      "everyday"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "poke-ones-nose-into-something",
+    "english": "poke one's nose into something",
+    "variants": [
+      "stick one's nose into something"
+    ],
+    "phonetic": "/poʊk wʌnz noʊz ˈɪntuː ˈsʌmθɪŋ/",
+    "persianEquivalents": [
+      "سرک کشیدن",
+      "در کار کسی فضولی کردن"
+    ],
+    "literal": "دماغ خود را در چیزی فرو کردن",
+    "meaning": "در کار یا زندگی دیگران دخالت و فضولی کردن.",
+    "example": "Stop poking your nose into my private life!",
+    "exampleTranslation": "این‌قدر در زندگی خصوصی من سرک نکش!",
+    "register": "informal",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "polish-the-apple",
+    "english": "polish the apple",
+    "variants": [
+      "apple-polisher"
+    ],
+    "phonetic": "/ˈpɒlɪʃ ðə ˈæpəl/",
+    "persianEquivalents": [
+      "خودشیرینی کردن",
+      "پاچه‌خواری کردن"
+    ],
+    "literal": "سیب را برق انداختن",
+    "meaning": "برای جلب نظر کسی بالادست، چاپلوسی کردن.",
+    "example": "Nobody likes her because she is always trying to polish the apple with her teacher.",
+    "exampleTranslation": "هیچ‌کس دوستش ندارد چون همیشه پیش معلم خودشیرینی می‌کند.",
+    "register": "informal",
+    "tags": [
+      "work",
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "pop-the-question",
+    "english": "pop the question",
+    "variants": [],
+    "phonetic": "/pɑp ðə ˈkwɛstʃən/",
+    "persianEquivalents": [],
+    "literal": "سؤال را ناگهان پرسیدن",
+    "meaning": "از کسی خواستگاری کردن.",
+    "example": "He popped the question on the beach at sunset.",
+    "exampleTranslation": "موقع غروب، کنار ساحل از او خواستگاری کرد.",
+    "register": "informal",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "practice-makes-perfect",
+    "english": "practice makes perfect",
+    "variants": [],
+    "phonetic": "/ˈpræktɪs ˈmeɪks ˈpɜːrfɪkt/",
+    "persianEquivalents": [
+      "کار نیکو کردن از پر کردن است"
+    ],
+    "literal": "تمرین، کامل می‌سازد",
+    "meaning": "با تمرین زیاد، در هر کاری مهارت پیدا می‌کنی.",
+    "example": "Your English is improving fast — practice makes perfect!",
+    "exampleTranslation": "انگلیسی‌ات دارد سریع بهتر می‌شود؛ کار نیکو کردن از پر کردن است!",
+    "register": "neutral",
+    "tags": [
+      "work",
+      "success-failure"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "prevention-is-better-than-cure",
+    "english": "prevention is better than cure",
+    "variants": [],
+    "phonetic": "/prɪˈvɛnʃən ɪz ˈbɛtər ðæn kjʊr/",
+    "persianEquivalents": [
+      "پیشگیری بهتر از درمان است",
+      "علاج واقعه را پیش از وقوع باید کرد"
+    ],
+    "literal": "پیشگیری بهتر از درمان است",
+    "meaning": "جلوگیری از بروز مشکل یا بیماری آسان‌تر از درمان آن است.",
+    "example": "Get your car checked before the trip — prevention is better than cure.",
+    "exampleTranslation": "قبل از سفر ماشینت را چک کن؛ علاج واقعه را پیش از وقوع باید کرد.",
+    "register": "neutral",
+    "tags": [
+      "health"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "pull-oneself-together",
+    "english": "pull oneself together",
+    "variants": [],
+    "phonetic": "/pʊl wʌnˈsɛlf təˈɡɛðər/",
+    "persianEquivalents": [
+      "خود را جمع و جور کردن",
+      "به خود آمدن"
+    ],
+    "literal": "خود را جمع کردن",
+    "meaning": "پس از ناراحتی یا شوک، بر احساسات خود مسلط شدن و آرام گرفتن.",
+    "example": "Pull yourself together — the interview starts in five minutes.",
+    "exampleTranslation": "خودت را جمع و جور کن؛ مصاحبه پنج دقیقه دیگر شروع می‌شود.",
+    "register": "neutral",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "pull-someones-leg",
+    "english": "pull someone's leg",
+    "variants": [],
+    "phonetic": "/pʊl ˈsʌmwʌnz ˈlɛɡ/",
+    "persianEquivalents": [
+      "سر به سر کسی گذاشتن",
+      "کسی را سر کار گذاشتن"
+    ],
+    "literal": "پای کسی را کشیدن",
+    "meaning": "به شوخی چیزی غیرواقعی به کسی گفتن تا او را دست بیندازی.",
+    "example": "Relax, I'm just pulling your leg — the exam isn't tomorrow.",
+    "exampleTranslation": "آرام باش، دارم سر به سرت می‌گذارم؛ امتحان فردا نیست.",
+    "register": "informal",
+    "tags": [
+      "honesty",
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "pull-something-off",
+    "english": "pull something off",
+    "variants": [
+      "pull it off"
+    ],
+    "phonetic": "/ˈpʊl ˈsʌmθɪŋ ˈɔːf/",
+    "persianEquivalents": [
+      "از پس کاری برآمدن"
+    ],
+    "literal": "چیزی را کندن",
+    "meaning": "با موفقیت انجام دادن کاری سخت یا غیرمنتظره.",
+    "example": "Nobody thought we could launch in a month, but we pulled it off.",
+    "exampleTranslation": "هیچ‌کس فکر نمی‌کرد بتوانیم یک‌ماهه منتشرش کنیم، ولی از پسش برآمدیم.",
+    "register": "informal",
+    "tags": [
+      "success-failure"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "pull-strings",
+    "english": "pull strings",
+    "variants": [],
+    "phonetic": "/ˈpʊl ˈstrɪŋz/",
+    "persianEquivalents": [
+      "پارتی‌بازی کردن",
+      "پارتی داشتن"
+    ],
+    "literal": "نخ‌ها را کشیدن",
+    "meaning": "از نفوذ یا آشنایان بانفوذ برای انجام کاری استفاده کردن.",
+    "example": "His uncle pulled some strings to get him an interview.",
+    "exampleTranslation": "عمویش پارتی‌بازی کرد تا برایش مصاحبه جور شود.",
+    "register": "informal",
+    "tags": [
+      "work"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "pull-the-wool-over-someones-eyes",
+    "english": "pull the wool over someone's eyes",
+    "variants": [],
+    "phonetic": "/pʊl ðə ˈwʊl oʊvər ˈsʌmwʌnz ˈaɪz/",
+    "persianEquivalents": [
+      "کلاه سر کسی گذاشتن",
+      "سر کسی را شیره مالیدن",
+      "خاک به چشم کسی پاشیدن"
+    ],
+    "literal": "پشم را روی چشم‌های کسی کشیدن",
+    "meaning": "کسی را فریب دادن و واقعیت را از او پنهان کردن.",
+    "example": "Don't try to pull the wool over my eyes — I know what you did.",
+    "exampleTranslation": "سعی نکن سرم را شیره بمالی؛ می‌دانم چه کار کرده‌ای.",
+    "register": "informal",
+    "tags": [
+      "honesty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "push-ones-luck",
+    "english": "push one's luck",
+    "variants": [],
+    "phonetic": "/pʊʃ wʌnz ˈlʌk/",
+    "persianEquivalents": [
+      "همیشه کوزه از آب سالم درنمی‌آید"
+    ],
+    "literal": "شانس خود را هل دادن",
+    "meaning": "بعد از موفقیت، با ریسک بیشتر یا زیاده‌خواهی آن را به خطر انداختن.",
+    "example": "You got away with it once — don't push your luck.",
+    "exampleTranslation": "یک بار قسر در رفتی؛ همیشه کوزه از آب سالم درنمی‌آید.",
+    "register": "informal",
+    "tags": [
+      "luck"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "put-all-your-eggs-in-one-basket",
+    "english": "put all your eggs in one basket",
+    "variants": [
+      "put all one's eggs in one basket"
+    ],
+    "phonetic": "/pʊt ɔːl jɔːr ɛɡz ɪn wʌn ˈbæskɪt/",
+    "persianEquivalents": [],
+    "literal": "همه‌ی تخم‌مرغ‌هایت را در یک سبد گذاشتن",
+    "meaning": "همه‌ی امید یا سرمایه‌ی خود را روی یک چیز گذاشتن.",
+    "example": "Apply to several companies; don't put all your eggs in one basket.",
+    "exampleTranslation": "برای چند شرکت درخواست بفرست؛ همه‌ی امیدت را به یک جا نبند.",
+    "register": "neutral",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "put-in-a-good-word-for-someone",
+    "english": "put in a good word for someone",
+    "variants": [
+      "put in a good word"
+    ],
+    "phonetic": "/pʊt ɪn ə ɡʊd ˈwɜːrd fɔːr ˈsʌmwʌn/",
+    "persianEquivalents": [
+      "سفارش کسی را کردن"
+    ],
+    "literal": "یک کلمه‌ی خوب برای کسی گذاشتن",
+    "meaning": "پیش کسی از دیگری تعریف و حمایت کردن تا به او کمک شود.",
+    "example": "Could you put in a good word for me with your manager?",
+    "exampleTranslation": "می‌شود پیش مدیرت سفارشم را بکنی؟",
+    "register": "informal",
+    "tags": [
+      "communication",
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "put-ones-foot-in-ones-mouth",
+    "english": "put one's foot in one's mouth",
+    "variants": [
+      "put one's foot in it"
+    ],
+    "phonetic": "/pʊt wʌnz fʊt ɪn wʌnz maʊθ/",
+    "persianEquivalents": [
+      "گاف دادن",
+      "سوتی دادن"
+    ],
+    "literal": "پای خود را در دهان گذاشتن",
+    "meaning": "حرفی نسنجیده زدن که باعث خجالت یا ناراحتی شود.",
+    "example": "I really put my foot in my mouth when I asked if she was pregnant.",
+    "exampleTranslation": "وقتی پرسیدم باردار است یا نه، حسابی گاف دادم.",
+    "register": "informal",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "put-your-money-where-your-mouth-is",
+    "english": "put your money where your mouth is",
+    "variants": [],
+    "phonetic": "/ˈpʊt jʊər ˈmʌni wɛr jʊər ˈmaʊθ ɪz/",
+    "persianEquivalents": [
+      "دو صد گفته چون نیم کردار نیست"
+    ],
+    "literal": "پولت را جایی بگذار که دهانت است",
+    "meaning": "به جای حرف زدن، با عمل یا پول نشان بدهی که به حرفت باور داری.",
+    "example": "If you really think the project will work, put your money where your mouth is and invest.",
+    "exampleTranslation": "اگر واقعاً فکر می‌کنی پروژه جواب می‌دهد، به جای حرف زدن، خودت سرمایه‌گذاری کن.",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "rain-cats-and-dogs",
+    "english": "rain cats and dogs",
+    "variants": [
+      "it's raining cats and dogs"
+    ],
+    "phonetic": "/reɪn kæts ən dɔːɡz/",
+    "persianEquivalents": [],
+    "literal": "گربه و سگ باریدن",
+    "meaning": "باران خیلی شدید باریدن.",
+    "example": "Take an umbrella — it's raining cats and dogs out there.",
+    "exampleTranslation": "چتر بردار؛ بیرون باران خیلی شدیدی می‌بارد.",
+    "register": "informal",
+    "tags": [
+      "weather",
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "read-between-the-lines",
+    "english": "read between the lines",
+    "variants": [],
+    "phonetic": "/riːd bɪˈtwiːn ðə ˈlaɪnz/",
+    "persianEquivalents": [
+      "از فحوای کلام فهمیدن"
+    ],
+    "literal": "بین خطوط را خواندن",
+    "meaning": "منظور پنهان و ناگفته‌ی یک حرف یا نوشته را فهمیدن.",
+    "example": "If you read between the lines, the email is basically a rejection.",
+    "exampleTranslation": "اگر از فحوای کلام بفهمی، این ایمیل در واقع یک جواب رد است.",
+    "register": "neutral",
+    "tags": [
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "rolling-in-it",
+    "english": "rolling in it",
+    "variants": [
+      "rolling in money",
+      "rolling in dough"
+    ],
+    "phonetic": "/ˈroʊlɪŋ ɪn ɪt/",
+    "persianEquivalents": [
+      "پول از پارو بالا رفتن"
+    ],
+    "literal": "در آن غلت زدن",
+    "meaning": "خیلی ثروتمند بودن و پول زیادی داشتن.",
+    "example": "Since his app took off, he's been rolling in it.",
+    "exampleTranslation": "از وقتی اپلیکیشنش گرفت، پولش از پارو بالا می‌رود.",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "rome-wasnt-built-in-a-day",
+    "english": "Rome wasn't built in a day",
+    "variants": [],
+    "phonetic": "/ˈroʊm ˈwʌzənt ˈbɪlt ɪn ə ˈdeɪ/",
+    "persianEquivalents": [
+      "ره صدساله را یک‌شبه نمی‌توان رفت"
+    ],
+    "literal": "رم در یک روز ساخته نشد",
+    "meaning": "کارهای بزرگ و ارزشمند زمان و حوصله می‌خواهند.",
+    "example": "Learning a language takes years — Rome wasn't built in a day.",
+    "exampleTranslation": "یادگیری یک زبان سال‌ها طول می‌کشد؛ ره صدساله را نمی‌شود یک‌شبه رفت.",
+    "register": "neutral",
+    "tags": [
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "rub-someone-the-wrong-way",
+    "english": "rub someone the wrong way",
+    "variants": [
+      "rub someone up the wrong way"
+    ],
+    "phonetic": "/rʌb ˈsʌmwʌn ðə ˈrɔːŋ ˈweɪ/",
+    "persianEquivalents": [
+      "به دل کسی ننشستن"
+    ],
+    "literal": "کسی را در جهت اشتباه مالیدن",
+    "meaning": "ناخواسته کسی را آزرده یا عصبی کردن؛ به دل کسی ننشستن.",
+    "example": "There's something about him that rubs me the wrong way.",
+    "exampleTranslation": "یک چیزی در او هست که به دلم نمی‌نشیند.",
+    "register": "informal",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "rule-of-thumb",
+    "english": "rule of thumb",
+    "variants": [],
+    "phonetic": "/ruːl əv θʌm/",
+    "persianEquivalents": [],
+    "literal": "قاعده‌ی شست",
+    "meaning": "قاعده‌ای کلی و تجربی که معمولاً درست است ولی دقیق نیست.",
+    "example": "As a rule of thumb, save ten percent of your income.",
+    "exampleTranslation": "به عنوان یک قاعده‌ی کلی، ده درصد درآمدت را پس‌انداز کن.",
+    "register": "neutral",
+    "tags": [
+      "body",
+      "everyday"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "sail-under-false-colors",
+    "english": "sail under false colors",
+    "variants": [],
+    "phonetic": "/seɪl ˈʌndər fɔːls ˈkʌlərz/",
+    "persianEquivalents": [
+      "گرگ در لباس میش"
+    ],
+    "literal": "زیر پرچم دروغین دریانوردی کردن",
+    "meaning": "خود را چیزی غیر از آنچه هستی نشان دادن.",
+    "example": "Jane has been sailing under false colors. She's really a spy.",
+    "exampleTranslation": "جین خودش را کس دیگری جا زده؛ او در واقع جاسوس است.",
+    "register": "formal",
+    "tags": [
+      "honesty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "save-face",
+    "english": "save face",
+    "variants": [],
+    "phonetic": "/seɪv feɪs/",
+    "persianEquivalents": [
+      "آبروداری کردن"
+    ],
+    "literal": "صورت را نجات دادن",
+    "meaning": "جلوی بی‌آبرو شدن یا تحقیر شدن خود را در برابر دیگران گرفتن.",
+    "example": "He resigned to save face before he was fired.",
+    "exampleTranslation": "برای اینکه آبرویش حفظ شود، قبل از اخراج استعفا داد.",
+    "register": "neutral",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "save-for-a-rainy-day",
+    "english": "save for a rainy day",
+    "variants": [
+      "save something for a rainy day"
+    ],
+    "phonetic": "/ˈseɪv fər ə ˈreɪni ˈdeɪ/",
+    "persianEquivalents": [
+      "پول سفید برای روز سیاه",
+      "برای روز مبادا کنار گذاشتن"
+    ],
+    "literal": "برای یک روز بارانی پس‌انداز کردن",
+    "meaning": "برای روزهای سخت یا نیازهای پیش‌بینی‌نشده پول کنار گذاشتن.",
+    "example": "Try to save a little every month for a rainy day.",
+    "exampleTranslation": "سعی کن هر ماه کمی پول برای روز مبادا کنار بگذاری.",
+    "register": "neutral",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "see-eye-to-eye",
+    "english": "see eye to eye",
+    "variants": [],
+    "phonetic": "/siː ˈaɪ tə ˈaɪ/",
+    "persianEquivalents": [
+      "آب کسی با کسی به یک جوی رفتن"
+    ],
+    "literal": "چشم در چشم دیدن",
+    "meaning": "با کسی هم‌نظر و هم‌عقیده بودن (بیشتر در جمله‌ی منفی).",
+    "example": "My brother and I don't always see eye to eye on politics.",
+    "exampleTranslation": "من و برادرم در سیاست همیشه آبمان به یک جوی نمی‌رود.",
+    "register": "neutral",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "see-red",
+    "english": "see red",
+    "variants": [],
+    "phonetic": "/siː ˈrɛd/",
+    "persianEquivalents": [
+      "خون جلوی چشم کسی را گرفتن"
+    ],
+    "literal": "قرمز دیدن",
+    "meaning": "ناگهان به شدت خشمگین شدن.",
+    "example": "When he insulted my mother, I saw red.",
+    "exampleTranslation": "وقتی به مادرم توهین کرد، خون جلوی چشمم را گرفت.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "sell-like-hotcakes",
+    "english": "sell like hotcakes",
+    "variants": [
+      "sell like hot cakes"
+    ],
+    "phonetic": "/sɛl laɪk ˈhɑtkeɪks/",
+    "persianEquivalents": [
+      "مثل نقل و نبات فروش رفتن"
+    ],
+    "literal": "مثل پنکیک داغ فروش رفتن",
+    "meaning": "خیلی سریع و زیاد فروش رفتن.",
+    "example": "The new CD has only been released for about a week, but already it is selling like hotcakes.",
+    "exampleTranslation": "سی‌دی تازه فقط یک هفته است بیرون آمده، اما مثل نقل و نبات فروش می‌رود.",
+    "register": "informal",
+    "tags": [
+      "money",
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "separate-the-sheep-from-the-goats",
+    "english": "separate the sheep from the goats",
+    "variants": [
+      "separate the wheat from the chaff"
+    ],
+    "phonetic": "/ˈsepəreɪt ðə ʃiːp frʌm ðə ɡəʊts/",
+    "persianEquivalents": [
+      "سره را از ناسره جدا کردن"
+    ],
+    "literal": "گوسفندها را از بزها جدا کردن",
+    "meaning": "آدم‌ها یا چیزهای خوب را از بد تشخیص دادن.",
+    "example": "Working in a place like this really separates the sheep from the goats.",
+    "exampleTranslation": "کار کردن در چنین جایی سره را از ناسره جدا می‌کند.",
+    "register": "neutral",
+    "tags": [
+      "animals",
+      "success-failure"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "sick-and-tired",
+    "english": "sick and tired",
+    "variants": [
+      "be sick and tired of something"
+    ],
+    "phonetic": "/sɪk ən taɪrd/",
+    "persianEquivalents": [
+      "جانم به لب رسیده",
+      "به ستوه آمدن"
+    ],
+    "literal": "بیمار و خسته",
+    "meaning": "از چیزی به شدت خسته و کلافه بودن.",
+    "example": "I'm sick and tired of your excuses.",
+    "exampleTranslation": "دیگر از بهانه‌هایت به ستوه آمده‌ام.",
+    "register": "informal",
+    "tags": [
+      "health"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "sit-on-the-fence",
+    "english": "sit on the fence",
+    "variants": [],
+    "phonetic": "/sɪt ɑːn ðə fɛns/",
+    "persianEquivalents": [
+      "یکی به نعل زدن و یکی به میخ"
+    ],
+    "literal": "روی نرده نشستن",
+    "meaning": "در یک اختلاف یا تصمیم، طرف هیچ‌کدام را نگرفتن.",
+    "example": "You can't sit on the fence forever; you have to choose.",
+    "exampleTranslation": "نمی‌توانی تا ابد یکی به نعل بزنی و یکی به میخ؛ باید انتخاب کنی.",
+    "register": "neutral",
+    "tags": [
+      "everyday"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "slow-and-steady-wins-the-race",
+    "english": "slow and steady wins the race",
+    "variants": [],
+    "phonetic": "/ˈsloʊ ənd ˈstɛdi ˈwɪnz ðə ˈreɪs/",
+    "persianEquivalents": [
+      "رهرو آن است که آهسته و پیوسته رود"
+    ],
+    "literal": "آهسته و پیوسته مسابقه را می‌برد",
+    "meaning": "پیشرفت آرام ولی مداوم، در نهایت به موفقیت می‌رسد.",
+    "example": "Study a little every day — slow and steady wins the race.",
+    "exampleTranslation": "هر روز کمی درس بخوان؛ رهرو آن است که آهسته و پیوسته رود.",
+    "register": "neutral",
+    "tags": [
+      "time",
+      "success-failure"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "smell-a-rat",
+    "english": "smell a rat",
+    "variants": [],
+    "phonetic": "/smɛl ə ˈræt/",
+    "persianEquivalents": [
+      "کاسه‌ای زیر نیم‌کاسه بودن",
+      "بو بردن"
+    ],
+    "literal": "بوی موش صحرایی را حس کردن",
+    "meaning": "حدس زدن که چیزی مشکوک است یا فریبی در کار است.",
+    "example": "When he offered the car so cheaply, I smelled a rat.",
+    "exampleTranslation": "وقتی ماشین را آن‌قدر ارزان پیشنهاد داد، فهمیدم کاسه‌ای زیر نیم‌کاسه است.",
+    "register": "informal",
+    "tags": [
+      "honesty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "snowed-under",
+    "english": "snowed under",
+    "variants": [
+      "be snowed under with something"
+    ],
+    "phonetic": "/ˈsnoʊd ˈʌndər/",
+    "persianEquivalents": [
+      "سر کسی شلوغ بودن",
+      "وقت سر خاراندن نداشتن"
+    ],
+    "literal": "زیر برف ماندن",
+    "meaning": "آن‌قدر کار داشتن که از عهدهٔ همه‌اش برنیایی.",
+    "example": "I'd love to help, but I'm snowed under with reports this week.",
+    "exampleTranslation": "خیلی دوست دارم کمک کنم، ولی این هفته از بس گزارش دارم وقت سر خاراندن ندارم.",
+    "register": "informal",
+    "tags": [
+      "work"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "sour-grapes",
+    "english": "sour grapes",
+    "variants": [],
+    "phonetic": "/saʊər ɡreɪps/",
+    "persianEquivalents": [
+      "گربه دستش به گوشت نمی‌رسد، می‌گوید بو می‌دهد"
+    ],
+    "literal": "انگورهای ترش",
+    "meaning": "بد گفتن از چیزی فقط به این دلیل که نتوانسته‌ایم آن را به دست آوریم.",
+    "example": "He says the job was boring, but that's just sour grapes.",
+    "exampleTranslation": "می‌گوید آن کار خسته‌کننده بود، ولی گربه دستش به گوشت نمی‌رسد، می‌گوید بو می‌دهد.",
+    "register": "informal",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "speak-of-the-devil",
+    "english": "speak of the devil",
+    "variants": [
+      "talk of the devil"
+    ],
+    "phonetic": "/spiːk əv ðə ˈdɛvəl/",
+    "persianEquivalents": [
+      "حلال‌زاده است"
+    ],
+    "literal": "از شیطان صحبت کن",
+    "meaning": "وقتی درباره‌ی کسی حرف می‌زنی و همان لحظه سر و کله‌اش پیدا می‌شود.",
+    "example": "Speak of the devil — here comes Ali now.",
+    "exampleTranslation": "حلال‌زاده است؛ علی هم که آمد.",
+    "register": "informal",
+    "tags": [
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "spill-the-beans",
+    "english": "spill the beans",
+    "variants": [],
+    "phonetic": "/spɪl ðə ˈbiːnz/",
+    "persianEquivalents": [
+      "دهن‌لقی کردن"
+    ],
+    "literal": "لوبیاها را ریختن",
+    "meaning": "رازی را لو دادن.",
+    "example": "Who spilled the beans about the surprise party?",
+    "exampleTranslation": "کی درباره‌ی مهمانی غافلگیری دهن‌لقی کرد؟",
+    "register": "informal",
+    "tags": [
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "splash-out",
+    "english": "splash out",
+    "variants": [
+      "splash out on something"
+    ],
+    "phonetic": "/ˈsplæʃ ˈaʊt/",
+    "persianEquivalents": [
+      "سنگ تمام گذاشتن"
+    ],
+    "literal": "بیرون پاشیدن",
+    "meaning": "برای چیزی خاص و لذت‌بخش، بی‌دریغ پول زیادی خرج کردن.",
+    "example": "We splashed out on a fancy dinner for our anniversary.",
+    "exampleTranslation": "برای سالگرد ازدواجمان سنگ تمام گذاشتیم و یک شام مجلل خوردیم.",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "stab-someone-in-the-back",
+    "english": "stab someone in the back",
+    "variants": [],
+    "phonetic": "/stæb ˈsʌmwʌn ɪn ðə ˈbæk/",
+    "persianEquivalents": [
+      "از پشت خنجر زدن",
+      "نارو زدن"
+    ],
+    "literal": "از پشت به کسی چاقو زدن",
+    "meaning": "به کسی که به تو اعتماد دارد خیانت کردن.",
+    "example": "I trusted him, and he stabbed me in the back.",
+    "exampleTranslation": "به او اعتماد کردم و از پشت به من خنجر زد.",
+    "register": "informal",
+    "tags": [
+      "relationships",
+      "honesty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "straight-from-the-horses-mouth",
+    "english": "straight from the horse's mouth",
+    "variants": [],
+    "phonetic": "/streɪt frəm ðə ˈhɔːrsɪz ˈmaʊθ/",
+    "persianEquivalents": [],
+    "literal": "مستقیم از دهان اسب",
+    "meaning": "خبری که مستقیماً از خودِ منبع اصلی یا شخص مطلع شنیده شده.",
+    "example": "It's true — I heard it straight from the horse's mouth.",
+    "exampleTranslation": "راست است؛ از زبان خودش شنیدم.",
+    "register": "informal",
+    "tags": [
+      "honesty",
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "strapped-for-cash",
+    "english": "strapped for cash",
+    "variants": [
+      "strapped"
+    ],
+    "phonetic": "/ˈstræpt fər ˈkæʃ/",
+    "persianEquivalents": [
+      "دست‌تنگ بودن",
+      "جیب کسی خالی بودن"
+    ],
+    "literal": "برای پول نقد بسته‌شده",
+    "meaning": "در حال حاضر پول کافی نداشتن.",
+    "example": "Can you lend me twenty bucks? I'm a bit strapped for cash this week.",
+    "exampleTranslation": "می‌توانی بیست دلار قرض بدهی؟ این هفته یک‌کم دستم تنگ است.",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "strike-while-the-iron-is-hot",
+    "english": "strike while the iron is hot",
+    "variants": [],
+    "phonetic": "/ˈstraɪk waɪl ði ˈaɪərn ɪz ˈhɑːt/",
+    "persianEquivalents": [
+      "تا تنور داغ است نان را بچسبان"
+    ],
+    "literal": "تا آهن داغ است ضربه بزن",
+    "meaning": "از فرصت مناسب، تا از دست نرفته، استفاده کردن.",
+    "example": "Your video is going viral — strike while the iron is hot and launch the course.",
+    "exampleTranslation": "ویدیوت دارد وایرال می‌شود؛ تا تنور داغ است نان را بچسبان و دوره را منتشر کن.",
+    "register": "neutral",
+    "tags": [
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "sugarcoat",
+    "english": "sugarcoat",
+    "variants": [
+      "sugar-coat"
+    ],
+    "phonetic": "/ˈʃʊɡərkoʊt/",
+    "persianEquivalents": [
+      "ماست‌مالی کردن",
+      "بزک کردن"
+    ],
+    "literal": "روکش شکر زدن",
+    "meaning": "واقعیتی ناخوشایند را نرم‌تر و خوشایندتر از آنچه هست جلوه دادن.",
+    "example": "Don't sugarcoat it — just tell me how bad the damage is.",
+    "exampleTranslation": "ماست‌مالی‌اش نکن؛ فقط بگو خسارت چقدر جدی است.",
+    "register": "informal",
+    "tags": [
+      "communication",
+      "honesty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "take-a-rain-check",
+    "english": "take a rain check",
+    "variants": [],
+    "phonetic": "/teɪk ə ˈreɪn tʃɛk/",
+    "persianEquivalents": [],
+    "literal": "یک برگه‌ی باران گرفتن",
+    "meaning": "دعوت یا پیشنهادی را فعلاً رد کردن با این قصد که بعداً آن را بپذیریم.",
+    "example": "I can't come to dinner tonight — can I take a rain check?",
+    "exampleTranslation": "امشب نمی‌توانم برای شام بیایم؛ می‌شود بماند برای یک وقت دیگر؟",
+    "register": "informal",
+    "tags": [
+      "weather",
+      "everyday"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "take-something-with-a-grain-of-salt",
+    "english": "take something with a grain of salt",
+    "variants": [
+      "take something with a pinch of salt"
+    ],
+    "phonetic": "/teɪk ˈsʌmθɪŋ wɪð ə ˈɡreɪn əv ˈsɔːlt/",
+    "persianEquivalents": [
+      "چشم‌بسته قبول نکردن"
+    ],
+    "literal": "چیزی را با یک دانه نمک پذیرفتن",
+    "meaning": "حرفی را با شک و احتیاط پذیرفتن و کاملاً باور نکردن.",
+    "example": "Take online reviews with a grain of salt.",
+    "exampleTranslation": "نقدهای اینترنتی را چشم‌بسته قبول نکن.",
+    "register": "neutral",
+    "tags": [
+      "honesty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "take-the-bull-by-the-horns",
+    "english": "take the bull by the horns",
+    "variants": [],
+    "phonetic": "/teɪk ðə bʊl baɪ ðə hɔːrnz/",
+    "persianEquivalents": [
+      "دل به دریا زدن"
+    ],
+    "literal": "شاخ‌های گاو نر را گرفتن",
+    "meaning": "با شجاعت و قاطعیت با مشکلی روبه‌رو شدن به جای فرار از آن.",
+    "example": "She took the bull by the horns and asked her boss for a raise.",
+    "exampleTranslation": "دل به دریا زد و از رئیسش درخواست افزایش حقوق کرد.",
+    "register": "neutral",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "talk-behind-someones-back",
+    "english": "talk behind someone's back",
+    "variants": [],
+    "phonetic": "/tɔːk bɪˈhaɪnd ˈsʌmwʌnz ˈbæk/",
+    "persianEquivalents": [
+      "پشت سر کسی حرف زدن",
+      "غیبت کردن"
+    ],
+    "literal": "پشت کمرِ کسی حرف زدن",
+    "meaning": "در غیاب کسی درباره‌ی او بدگویی کردن.",
+    "example": "I hate it when people talk behind my back.",
+    "exampleTranslation": "بدم می‌آید وقتی مردم پشت سرم حرف می‌زنند.",
+    "register": "neutral",
+    "tags": [
+      "communication",
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "tell-a-white-lie",
+    "english": "tell a white lie",
+    "variants": [
+      "a white lie"
+    ],
+    "phonetic": "/tɛl ə ˈwaɪt ˈlaɪ/",
+    "persianEquivalents": [
+      "دروغ مصلحت‌آمیز"
+    ],
+    "literal": "یک دروغ سفید گفتن",
+    "meaning": "دروغی کوچک و بی‌ضرر گفتن، معمولاً برای اینکه دل کسی نشکند.",
+    "example": "I told a white lie and said I loved the sweater.",
+    "exampleTranslation": "یک دروغ مصلحت‌آمیز گفتم و گفتم ژاکت را خیلی دوست دارم.",
+    "register": "neutral",
+    "tags": [
+      "honesty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "thats-the-way-the-cookie-crumbles",
+    "english": "that's the way the cookie crumbles",
+    "variants": [],
+    "phonetic": "/ðæts ðə weɪ ðə ˈkʊki ˈkrʌmbəlz/",
+    "persianEquivalents": [
+      "قسمت این بوده"
+    ],
+    "literal": "بیسکویت همین‌طور خرد می‌شود",
+    "meaning": "اتفاقی ناخوشایند که باید پذیرفت، چون کاری از دست ما برنمی‌آید.",
+    "example": "We lost the contract, but that's the way the cookie crumbles.",
+    "exampleTranslation": "قرارداد را از دست دادیم، ولی خب، قسمت این بوده.",
+    "register": "informal",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "the-apple-of-ones-eye",
+    "english": "the apple of one's eye",
+    "variants": [],
+    "phonetic": "/ði ˈæpəl əv wʌnz ˈaɪ/",
+    "persianEquivalents": [
+      "نور چشم",
+      "عزیز دردانه",
+      "تخم چشم"
+    ],
+    "literal": "سیبِ چشمِ کسی",
+    "meaning": "کسی که برای آدم از همه عزیزتر است.",
+    "example": "His youngest daughter is the apple of his eye.",
+    "exampleTranslation": "دختر کوچکش نور چشمش است.",
+    "register": "neutral",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "the-ball-is-in-your-court",
+    "english": "the ball is in your court",
+    "variants": [
+      "the ball is in someone's court"
+    ],
+    "phonetic": "/ðə ˈbɔːl ɪz ɪn jʊər ˈkɔːrt/",
+    "persianEquivalents": [
+      "توپ در زمین کسی بودن"
+    ],
+    "literal": "توپ در زمین توست",
+    "meaning": "حالا نوبت توست که تصمیم بگیری یا اقدام کنی.",
+    "example": "I've sent them my offer, so the ball is in their court now.",
+    "exampleTranslation": "پیشنهادم را برایشان فرستادم؛ حالا توپ در زمین آن‌هاست.",
+    "register": "informal",
+    "tags": [
+      "work"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "the-best-of-both-worlds",
+    "english": "the best of both worlds",
+    "variants": [],
+    "phonetic": "/ðə bɛst əv boʊθ wɝːldz/",
+    "persianEquivalents": [
+      "هم فال است و هم تماشا"
+    ],
+    "literal": "بهترینِ هر دو دنیا",
+    "meaning": "بهره بردنِ هم‌زمان از مزایای دو چیز متفاوت.",
+    "example": "Working from home two days a week gives me the best of both worlds.",
+    "exampleTranslation": "دو روز در هفته کار از خانه برایم هم فال است و هم تماشا.",
+    "register": "neutral",
+    "tags": [
+      "everyday"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "the-best-thing-since-sliced-bread",
+    "english": "the best thing since sliced bread",
+    "variants": [],
+    "phonetic": "/ðə bɛst θɪŋ sɪns slaɪst brɛd/",
+    "persianEquivalents": [],
+    "literal": "بهترین چیز از زمانِ نانِ برش‌خورده",
+    "meaning": "چیزی بسیار عالی و نوآورانه (اغلب با کمی اغراق یا طعنه).",
+    "example": "He thinks his new phone is the best thing since sliced bread.",
+    "exampleTranslation": "خیال می‌کند گوشی جدیدش بهترین اختراع تاریخ است.",
+    "register": "informal",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "the-calm-before-the-storm",
+    "english": "the calm before the storm",
+    "variants": [],
+    "phonetic": "/ðə kɑːm bɪˈfɔːr ðə stɔːrm/",
+    "persianEquivalents": [
+      "آرامش قبل از طوفان"
+    ],
+    "literal": "آرامشِ پیش از طوفان",
+    "meaning": "دوره‌ای آرام و کوتاه که پیش از یک اتفاق پرتنش یا شلوغ می‌آید.",
+    "example": "The office is quiet today, but it's just the calm before the storm.",
+    "exampleTranslation": "امروز دفتر ساکت است، ولی این فقط آرامش قبل از طوفان است.",
+    "register": "neutral",
+    "tags": [
+      "weather"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "the-cream-of-the-crop",
+    "english": "the cream of the crop",
+    "variants": [],
+    "phonetic": "/ðə kriːm əv ðə krɑːp/",
+    "persianEquivalents": [
+      "گل سرسبد"
+    ],
+    "literal": "خامه‌ی محصول",
+    "meaning": "بهترینِ بهترین‌ها در یک گروه.",
+    "example": "These students are the cream of the crop.",
+    "exampleTranslation": "این دانش‌آموزان گل سرسبد مدرسه‌اند.",
+    "register": "neutral",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "the-early-bird-catches-the-worm",
+    "english": "the early bird catches the worm",
+    "variants": [
+      "the early bird gets the worm"
+    ],
+    "phonetic": "/ði ˈɜːrli ˈbɜːrd ˈkætʃɪz ðə ˈwɜːrm/",
+    "persianEquivalents": [
+      "سحرخیز باش تا کامروا باشی"
+    ],
+    "literal": "پرندهٔ سحرخیز کرم را می‌گیرد",
+    "meaning": "کسی که زودتر اقدام می‌کند، شانس موفقیت بیشتری دارد.",
+    "example": "Apply early — the early bird catches the worm.",
+    "exampleTranslation": "زود درخواست بده؛ سحرخیز باش تا کامروا باشی.",
+    "register": "neutral",
+    "tags": [
+      "time",
+      "success-failure"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "the-elephant-in-the-room",
+    "english": "the elephant in the room",
+    "variants": [],
+    "phonetic": "/ði ˈɛləfənt ɪn ðə ruːm/",
+    "persianEquivalents": [],
+    "literal": "فیلِ داخل اتاق",
+    "meaning": "مشکل بزرگ و آشکاری که همه از آن خبر دارند ولی کسی درباره‌اش حرف نمی‌زند.",
+    "example": "Nobody mentioned the layoffs, but they were the elephant in the room.",
+    "exampleTranslation": "کسی از تعدیل نیرو حرفی نزد، اما همه می‌دانستند مسئله‌ی اصلی همان است.",
+    "register": "neutral",
+    "tags": [
+      "animals",
+      "everyday"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "the-fat-is-in-the-fire",
+    "english": "the fat is in the fire",
+    "variants": [],
+    "phonetic": "/ðə fæt ɪz ɪn ðə ˈfaɪər/",
+    "persianEquivalents": [
+      "کار از کار گذشته"
+    ],
+    "literal": "چربی در آتش است",
+    "meaning": "کاری انجام شده که دردسر و پیامد بد به دنبال دارد.",
+    "example": "Now that Mary is leaving, the fat is in the fire. How can we get along without her?",
+    "exampleTranslation": "حالا که مریم دارد می‌رود، کار از کار گذشته. بدون او چه کنیم؟",
+    "register": "informal",
+    "tags": [
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "the-icing-on-the-cake",
+    "english": "the icing on the cake",
+    "variants": [
+      "the cherry on top"
+    ],
+    "phonetic": "/ði ˈaɪsɪŋ ɑːn ðə keɪk/",
+    "persianEquivalents": [
+      "نور علی نور"
+    ],
+    "literal": "خامه‌ی روی کیک",
+    "meaning": "چیز خوبی که موقعیتِ از قبل خوب را بهتر می‌کند.",
+    "example": "I got the job, and the free gym membership was the icing on the cake.",
+    "exampleTranslation": "کار را گرفتم و عضویت رایگان باشگاه هم نور علی نور بود.",
+    "register": "informal",
+    "tags": [
+      "food"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "the-last-straw",
+    "english": "the last straw",
+    "variants": [
+      "the straw that broke the camel's back"
+    ],
+    "phonetic": "/ðə ˈlæst ˈstrɔː/",
+    "persianEquivalents": [
+      "کارد به استخوان رسیدن",
+      "کاسهٔ صبر لبریز شدن"
+    ],
+    "literal": "آخرین پر کاه",
+    "meaning": "آخرین مشکل کوچکی که بعد از مشکلات زیاد، تحمل را تمام می‌کند.",
+    "example": "When they cut our holiday bonus, that was the last straw — I quit.",
+    "exampleTranslation": "وقتی پاداش عید را هم قطع کردند، کارد به استخوانم رسید و استعفا دادم.",
+    "register": "informal",
+    "tags": [
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "the-lions-share",
+    "english": "the lion's share",
+    "variants": [],
+    "phonetic": "/ðə ˈlaɪənz ʃɛr/",
+    "persianEquivalents": [
+      "سهم شیر"
+    ],
+    "literal": "سهم شیر",
+    "meaning": "بزرگ‌ترین بخش از چیزی.",
+    "example": "The lion's share of the budget goes to marketing.",
+    "exampleTranslation": "سهم شیر بودجه به بازاریابی می‌رسد.",
+    "register": "neutral",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "the-luck-of-the-draw",
+    "english": "the luck of the draw",
+    "variants": [],
+    "phonetic": "/ðə ˈlʌk əv ðə ˈdrɔː/",
+    "persianEquivalents": [],
+    "literal": "شانسِ قرعه",
+    "meaning": "نتیجه‌ای که فقط به شانس بستگی دارد و در اختیار کسی نیست.",
+    "example": "Who you get as a teacher is just the luck of the draw.",
+    "exampleTranslation": "اینکه کدام معلم نصیبت شود فقط به شانس بستگی دارد.",
+    "register": "neutral",
+    "tags": [
+      "luck"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "the-pot-calling-the-kettle-black",
+    "english": "the pot calling the kettle black",
+    "variants": [],
+    "phonetic": "/ðə pɒt ˈkɔːlɪŋ ðə ˈketl blæk/",
+    "persianEquivalents": [
+      "دیگ به دیگ می‌گه روت سیاه"
+    ],
+    "literal": "دیگ، کتری را سیاه صدا می‌زند",
+    "meaning": "وقتی کسی دیگری را به عیبی متهم می‌کند که خودش هم دارد.",
+    "example": "You're calling me lazy? That's the pot calling the kettle black - you haven't worked all week!",
+    "exampleTranslation": "تو به من می‌گی تنبل؟ دیگ به دیگ می‌گه روت سیاه؛ خودت کل هفته کار نکردی!",
+    "register": "informal",
+    "tags": [
+      "communication",
+      "honesty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "the-tip-of-the-iceberg",
+    "english": "the tip of the iceberg",
+    "variants": [],
+    "phonetic": "/ðə tɪp əv ði ˈaɪsbɝːɡ/",
+    "persianEquivalents": [
+      "مشت نمونه‌ی خروار است"
+    ],
+    "literal": "نوکِ کوه یخ",
+    "meaning": "بخش کوچک و آشکارِ مشکلی بسیار بزرگ‌تر.",
+    "example": "These complaints are just the tip of the iceberg.",
+    "exampleTranslation": "این شکایت‌ها فقط مشت نمونه‌ی خروار است.",
+    "register": "neutral",
+    "tags": [
+      "weather"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "theres-no-time-like-the-present",
+    "english": "there's no time like the present",
+    "variants": [],
+    "phonetic": "/ðɛrz ˈnoʊ ˈtaɪm laɪk ðə ˈprɛzənt/",
+    "persianEquivalents": [
+      "کار امروز را به فردا میفکن"
+    ],
+    "literal": "هیچ زمانی مثل حال نیست",
+    "meaning": "بهترین زمان برای انجام کاری همین حالاست.",
+    "example": "Want to start your portfolio? There's no time like the present.",
+    "exampleTranslation": "می‌خواهی نمونه‌کارت را شروع کنی؟ کار امروز را به فردا میفکن.",
+    "register": "neutral",
+    "tags": [
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "third-times-the-charm",
+    "english": "third time's the charm",
+    "variants": [
+      "third time lucky"
+    ],
+    "phonetic": "/ˈθɜːrd taɪmz ðə ˈtʃɑːrm/",
+    "persianEquivalents": [
+      "تا سه نشه بازی نشه"
+    ],
+    "literal": "بار سوم افسون است",
+    "meaning": "اگر دو بار شکست خوردی، بار سوم احتمالاً موفق می‌شوی.",
+    "example": "I failed my driving test twice, but third time's the charm.",
+    "exampleTranslation": "دو بار در امتحان رانندگی رد شدم، ولی تا سه نشه بازی نشه.",
+    "register": "informal",
+    "tags": [
+      "luck"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "throw-in-the-towel",
+    "english": "throw in the towel",
+    "variants": [
+      "throw in the sponge"
+    ],
+    "phonetic": "/ˈθroʊ ɪn ðə ˈtaʊəl/",
+    "persianEquivalents": [
+      "جا زدن",
+      "کم آوردن"
+    ],
+    "literal": "حوله را انداختن",
+    "meaning": "قبول شکست کردن و دست کشیدن از تلاش.",
+    "example": "After five failed attempts, he finally threw in the towel.",
+    "exampleTranslation": "بعد از پنج تلاش ناموفق، بالاخره جا زد.",
+    "register": "informal",
+    "tags": [
+      "success-failure"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "throw-money-down-the-drain",
+    "english": "throw money down the drain",
+    "variants": [
+      "pour money down the drain"
+    ],
+    "phonetic": "/ˈθroʊ ˈmʌni daʊn ðə ˈdreɪn/",
+    "persianEquivalents": [
+      "پول را دور ریختن",
+      "پول را به باد دادن"
+    ],
+    "literal": "پول را در فاضلاب انداختن",
+    "meaning": "پول را بیهوده و برای چیزی بی‌فایده خرج کردن.",
+    "example": "Buying cheap shoes that fall apart in a month is just throwing money down the drain.",
+    "exampleTranslation": "خریدن کفش ارزانی که یک‌ماهه از هم می‌پاشد، یعنی پول را دور ریختن.",
+    "register": "informal",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "tie-the-knot",
+    "english": "tie the knot",
+    "variants": [],
+    "phonetic": "/taɪ ðə ˈnɑt/",
+    "persianEquivalents": [
+      "سر و سامان گرفتن",
+      "پای سفره‌ی عقد نشستن"
+    ],
+    "literal": "گره را بستن",
+    "meaning": "ازدواج کردن.",
+    "example": "After dating for five years, they're finally tying the knot.",
+    "exampleTranslation": "بعد از پنج سال دوستی، بالاخره دارند پای سفره‌ی عقد می‌نشینند.",
+    "register": "informal",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "tighten-ones-belt",
+    "english": "tighten one's belt",
+    "variants": [
+      "tighten our belts"
+    ],
+    "phonetic": "/ˈtaɪtən wʌnz ˈbɛlt/",
+    "persianEquivalents": [
+      "کمربند را سفت کردن"
+    ],
+    "literal": "کمربند خود را سفت کردن",
+    "meaning": "به خاطر کمبود پول، خرج‌ها را کم کردن و صرفه‌جویی کردن.",
+    "example": "After I lost my job, we had to tighten our belts for a few months.",
+    "exampleTranslation": "بعد از این‌که کارم را از دست دادم، چند ماه مجبور شدیم کمربندها را سفت کنیم.",
+    "register": "neutral",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "time-flies",
+    "english": "time flies",
+    "variants": [
+      "time flies when you're having fun"
+    ],
+    "phonetic": "/ˈtaɪm ˈflaɪz/",
+    "persianEquivalents": [
+      "زمان مثل برق و باد می‌گذرد"
+    ],
+    "literal": "زمان پرواز می‌کند",
+    "meaning": "زمان خیلی سریع می‌گذرد.",
+    "example": "Wow, it's already December — time flies!",
+    "exampleTranslation": "وای، دیگر دسامبر شده؛ زمان مثل برق و باد می‌گذرد!",
+    "register": "informal",
+    "tags": [
+      "time"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "time-is-money",
+    "english": "time is money",
+    "variants": [],
+    "phonetic": "/ˈtaɪm ɪz ˈmʌni/",
+    "persianEquivalents": [
+      "وقت طلاست"
+    ],
+    "literal": "وقت پول است",
+    "meaning": "وقت ارزشمند است و نباید هدرش داد.",
+    "example": "Let's skip the small talk — time is money.",
+    "exampleTranslation": "بیا حاشیه نرویم؛ وقت طلاست.",
+    "register": "neutral",
+    "tags": [
+      "time",
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "too-good-to-be-true",
+    "english": "too good to be true",
+    "variants": [],
+    "phonetic": "/tuː ˈɡʊd tə bi ˈtruː/",
+    "persianEquivalents": [],
+    "literal": "خوب‌تر از آنکه واقعی باشد",
+    "meaning": "آن‌قدر عالی که احتمالاً واقعی نیست یا فریبی پشتش است.",
+    "example": "A free iPhone just for clicking a link? It sounds too good to be true.",
+    "exampleTranslation": "آیفون مجانی فقط با کلیک روی یک لینک؟ آن‌قدر خوب است که باورکردنی نیست.",
+    "register": "neutral",
+    "tags": [
+      "honesty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "too-many-cooks-spoil-the-broth",
+    "english": "too many cooks spoil the broth",
+    "variants": [
+      "too many cooks"
+    ],
+    "phonetic": "/ˈtuː ˈmɛni ˈkʊks ˈspɔɪl ðə ˈbrɔːθ/",
+    "persianEquivalents": [
+      "آشپز که دو تا شد، آش یا شور می‌شود یا بی‌نمک"
+    ],
+    "literal": "آشپزهای زیاد آبگوشت را خراب می‌کنند",
+    "meaning": "وقتی آدم‌های زیادی در یک کار دخالت کنند، نتیجه خراب می‌شود.",
+    "example": "Let's keep the design team small — too many cooks spoil the broth.",
+    "exampleTranslation": "بیایید تیم طراحی را کوچک نگه داریم؛ آشپز که دو تا شد، آش یا شور می‌شود یا بی‌نمک.",
+    "register": "neutral",
+    "tags": [
+      "work"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "tough-luck",
+    "english": "tough luck",
+    "variants": [
+      "hard luck"
+    ],
+    "phonetic": "/tʌf ˈlʌk/",
+    "persianEquivalents": [
+      "قسمت نبود"
+    ],
+    "literal": "شانس سخت",
+    "meaning": "برای ابراز همدردی (یا گاهی بی‌اعتنایی) درباره‌ی بدشانسی کسی گفته می‌شود.",
+    "example": "You missed the last bus? Tough luck.",
+    "exampleTranslation": "آخرین اتوبوس را از دست دادی؟ قسمت نبود.",
+    "register": "informal",
+    "tags": [
+      "luck"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "turn-a-blind-eye",
+    "english": "turn a blind eye",
+    "variants": [],
+    "phonetic": "/tɝːn ə blaɪnd aɪ/",
+    "persianEquivalents": [
+      "چشم‌پوشی کردن",
+      "دیده را نادیده گرفتن"
+    ],
+    "literal": "چشمی نابینا را برگرداندن",
+    "meaning": "عمداً خطا یا مشکلی را نادیده گرفتن.",
+    "example": "The manager turned a blind eye to people leaving early.",
+    "exampleTranslation": "مدیر از زود رفتنِ کارمندها چشم‌پوشی می‌کرد.",
+    "register": "neutral",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "twist-someones-arm",
+    "english": "twist someone's arm",
+    "variants": [],
+    "phonetic": "/twɪst ˈsʌmwʌnz ɑːrm/",
+    "persianEquivalents": [],
+    "literal": "بازوی کسی را پیچاندن",
+    "meaning": "کسی را با اصرار یا فشار به انجام کاری راضی کردن.",
+    "example": "I didn't want to come, but my sister twisted my arm.",
+    "exampleTranslation": "نمی‌خواستم بیایم، ولی خواهرم آن‌قدر اصرار کرد که راضی شدم.",
+    "register": "informal",
+    "tags": [
+      "body"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "two-peas-in-a-pod",
+    "english": "two peas in a pod",
+    "variants": [
+      "like two peas in a pod"
+    ],
+    "phonetic": "/tuː ˈpiːz ɪn ə ˈpɑd/",
+    "persianEquivalents": [
+      "مثل سیبی که از وسط نصف کرده باشند"
+    ],
+    "literal": "دو نخود در یک غلاف",
+    "meaning": "دو نفر که از نظر ظاهر یا رفتار بسیار به هم شبیه‌اند.",
+    "example": "The twins are like two peas in a pod.",
+    "exampleTranslation": "دوقلوها مثل سیبی‌اند که از وسط نصف کرده باشند.",
+    "register": "informal",
+    "tags": [
+      "relationships"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "under-the-weather",
+    "english": "under the weather",
+    "variants": [
+      "feel under the weather"
+    ],
+    "phonetic": "/ˈʌndər ðə ˈwɛðər/",
+    "persianEquivalents": [],
+    "literal": "زیر آب‌وهوا",
+    "meaning": "کمی بیمار یا بی‌حال بودن.",
+    "example": "I'm feeling a bit under the weather, so I'll work from home today.",
+    "exampleTranslation": "کمی ناخوش‌احوالم، برای همین امروز از خانه کار می‌کنم.",
+    "register": "informal",
+    "tags": [
+      "health",
+      "weather"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "until-the-cows-come-home",
+    "english": "until the cows come home",
+    "variants": [],
+    "phonetic": "/ənˈtɪl ðə kaʊz kʌm hoʊm/",
+    "persianEquivalents": [
+      "تا قیام قیامت"
+    ],
+    "literal": "تا وقتی گاوها به خانه برگردند",
+    "meaning": "برای مدتی بسیار طولانی، تقریباً تا همیشه.",
+    "example": "You can argue until the cows come home, but I won't change my mind.",
+    "exampleTranslation": "می‌توانی تا قیام قیامت بحث کنی، ولی نظرم عوض نمی‌شود.",
+    "register": "informal",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "up-to-ones-ears",
+    "english": "up to one's ears",
+    "variants": [
+      "up to one's eyes",
+      "up to one's neck"
+    ],
+    "phonetic": "/ˈʌp tə wʌnz ˈɪrz/",
+    "persianEquivalents": [
+      "غرق کار بودن",
+      "تا خرخره زیر قرض بودن"
+    ],
+    "literal": "تا گوش‌ها",
+    "meaning": "خیلی گرفتار چیزی مثل کار یا بدهی بودن.",
+    "example": "I'm up to my ears in work until the release.",
+    "exampleTranslation": "تا روز انتشار غرق کارم.",
+    "register": "informal",
+    "tags": [
+      "work",
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "walk-on-eggshells",
+    "english": "walk on eggshells",
+    "variants": [],
+    "phonetic": "/wɔːk ɑːn ˈɛɡʃɛlz/",
+    "persianEquivalents": [],
+    "literal": "روی پوست تخم‌مرغ راه رفتن",
+    "meaning": "خیلی محتاطانه رفتار کردن تا کسی ناراحت یا عصبانی نشود.",
+    "example": "Everyone walks on eggshells around the new boss.",
+    "exampleTranslation": "همه دور و بر رئیس جدید خیلی با احتیاط رفتار می‌کنند.",
+    "register": "informal",
+    "tags": [
+      "food",
+      "everyday"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "wear-many-hats",
+    "english": "wear many hats",
+    "variants": [
+      "wear several hats"
+    ],
+    "phonetic": "/ˈwɛr ˈmɛni ˈhæts/",
+    "persianEquivalents": [
+      "آچار فرانسه بودن"
+    ],
+    "literal": "کلاه‌های زیادی بر سر گذاشتن",
+    "meaning": "هم‌زمان چند نقش یا مسئولیت مختلف داشتن.",
+    "example": "At a small startup, you have to wear many hats.",
+    "exampleTranslation": "در یک استارتاپ کوچک باید آچار فرانسه باشی.",
+    "register": "informal",
+    "tags": [
+      "work"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "wear-ones-heart-on-ones-sleeve",
+    "english": "wear one's heart on one's sleeve",
+    "variants": [],
+    "phonetic": "/wɛr wʌnz ˈhɑːrt ɑn wʌnz ˈsliːv/",
+    "persianEquivalents": [],
+    "literal": "قلب خود را روی آستین پوشیدن",
+    "meaning": "احساسات خود را آشکارا و بی‌پرده نشان دادن.",
+    "example": "He wears his heart on his sleeve, so you always know how he feels.",
+    "exampleTranslation": "او احساساتش را پنهان نمی‌کند، برای همین همیشه می‌دانی چه حالی دارد.",
+    "register": "informal",
+    "tags": [
+      "emotions"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "weather-the-storm",
+    "english": "weather the storm",
+    "variants": [],
+    "phonetic": "/ˈwɛðər ðə ˈstɔːrm/",
+    "persianEquivalents": [
+      "از سر گذراندن"
+    ],
+    "literal": "طوفان را تاب آوردن",
+    "meaning": "یک دورهٔ سخت را با موفقیت پشت سر گذاشتن.",
+    "example": "Many small shops couldn't weather the storm of the pandemic.",
+    "exampleTranslation": "خیلی از مغازه‌های کوچک نتوانستند بحران همه‌گیری را از سر بگذرانند.",
+    "register": "neutral",
+    "tags": [
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "when-it-rains-it-pours",
+    "english": "when it rains, it pours",
+    "variants": [
+      "it never rains but it pours"
+    ],
+    "phonetic": "/wɛn ɪt reɪnz ɪt pɔːrz/",
+    "persianEquivalents": [
+      "قوز بالای قوز"
+    ],
+    "literal": "وقتی باران می‌بارد، سیل‌آسا می‌بارد",
+    "meaning": "مشکلات معمولاً پشت سر هم و با هم می‌آیند.",
+    "example": "First my car broke down, then I lost my wallet — when it rains, it pours.",
+    "exampleTranslation": "اول ماشینم خراب شد، بعد کیف پولم را گم کردم؛ قوز بالای قوز.",
+    "register": "neutral",
+    "tags": [
+      "weather"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "when-pigs-fly",
+    "english": "when pigs fly",
+    "variants": [
+      "pigs might fly"
+    ],
+    "phonetic": "/wɛn pɪɡz flaɪ/",
+    "persianEquivalents": [
+      "شتر در خواب بیند پنبه‌دانه",
+      "مگر خواب ببینی"
+    ],
+    "literal": "وقتی خوک‌ها پرواز کنند",
+    "meaning": "هرگز؛ برای چیزی گفته می‌شود که تقریباً غیرممکن است.",
+    "example": "He'll clean his room when pigs fly.",
+    "exampleTranslation": "او اتاقش را مرتب کند؟ مگر خواب ببینی!",
+    "register": "informal",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "where-theres-a-will-theres-a-way",
+    "english": "where there's a will, there's a way",
+    "variants": [],
+    "phonetic": "/wɛr ðɛrz ə ˈwɪl ðɛrz ə ˈweɪ/",
+    "persianEquivalents": [
+      "خواستن توانستن است"
+    ],
+    "literal": "جایی که اراده هست، راه هم هست",
+    "meaning": "اگر واقعاً چیزی را بخواهی، راهی برای رسیدن به آن پیدا می‌کنی.",
+    "example": "She learned to code while working full-time — where there's a will, there's a way.",
+    "exampleTranslation": "او در حالی که تمام‌وقت کار می‌کرد برنامه‌نویسی یاد گرفت؛ خواستن توانستن است.",
+    "register": "neutral",
+    "tags": [
+      "success-failure"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "white-elephant",
+    "english": "white elephant",
+    "variants": [],
+    "phonetic": "/waɪt ˈɛlɪfənt/",
+    "persianEquivalents": [],
+    "literal": "فیل سفید",
+    "meaning": "چیزی پرهزینه که نگه داشتنش دردسر دارد و فایده‌ای ندارد.",
+    "example": "The new car that he bought is a white elephant, and he doesn't need it at all.",
+    "exampleTranslation": "ماشین تازه‌ای که خرید فقط خرج روی دستش گذاشته و اصلاً به آن نیاز ندارد.",
+    "register": "neutral",
+    "tags": [
+      "money"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "word-of-mouth",
+    "english": "word of mouth",
+    "variants": [],
+    "phonetic": "/ˈwɜːrd əv ˈmaʊθ/",
+    "persianEquivalents": [
+      "دهان به دهان",
+      "سینه به سینه"
+    ],
+    "literal": "کلامِ دهان",
+    "meaning": "پخش شدن خبر یا شهرت از طریق صحبت مردم با یکدیگر، نه تبلیغات.",
+    "example": "The restaurant became popular purely through word of mouth.",
+    "exampleTranslation": "رستوران فقط با تعریف دهان به دهان مردم معروف شد.",
+    "register": "neutral",
+    "tags": [
+      "communication"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "work-ones-fingers-to-the-bone",
+    "english": "work one's fingers to the bone",
+    "variants": [],
+    "phonetic": "/ˈwɜːrk wʌnz ˈfɪŋɡərz tə ðə ˈboʊn/",
+    "persianEquivalents": [
+      "جان کندن",
+      "مثل خر کار کردن"
+    ],
+    "literal": "آن‌قدر کار کردن که انگشت‌ها به استخوان برسد",
+    "meaning": "بسیار سخت و طولانی کار کردن.",
+    "example": "My parents worked their fingers to the bone to send me to university.",
+    "exampleTranslation": "پدر و مادرم جان کندند تا من بتوانم دانشگاه بروم.",
+    "register": "informal",
+    "tags": [
+      "work",
+      "difficulty"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "you-cant-teach-an-old-dog-new-tricks",
+    "english": "you can't teach an old dog new tricks",
+    "variants": [],
+    "phonetic": "/juː kænt tiːtʃ ən oʊld dɔːɡ nuː trɪks/",
+    "persianEquivalents": [],
+    "literal": "نمی‌توانی به سگ پیر حقه‌های تازه یاد بدهی",
+    "meaning": "عوض کردن عادت‌ها یا یاد دادن چیزهای تازه به افراد مسن یا جاافتاده سخت است.",
+    "example": "My dad refuses to use online banking — you can't teach an old dog new tricks.",
+    "exampleTranslation": "پدرم حاضر نیست از بانکداری اینترنتی استفاده کند؛ آدم که پیر شد، سخت عوض می‌شود.",
+    "register": "informal",
+    "tags": [
+      "animals"
+    ],
+    "reviewed": false
+  }
+]

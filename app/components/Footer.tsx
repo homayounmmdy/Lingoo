@@ -1,16 +1,17 @@
 import AppConfig from "../config/app";
 
-const Footer = () => {
-  return (
-    <footer className="text-center mt-12 py-8 border-t border-[#ffe073]/30">
-      <p className="text-sm text-gray-500">
-        🤝 Open Source — با مشارکت شما بهتر می‌شویم
-      </p>
-      <p className="text-xs text-gray-400 mt-2">
-        {AppConfig.name} - یادگیری زبان انگلیسی به روش مدرن
-      </p>
-    </footer>
-  );
-};
+const Footer = () => (
+  <footer className="mt-16 border-t border-black/5 py-8 text-center text-sm text-gray-500">
+    <p>
+      {AppConfig.name} · {AppConfig.tagline}
+    </p>
+    <p className="mt-2 text-xs text-gray-400">
+      متن‌باز است؛{" "}
+      <a href={AppConfig.repo} className="underline decoration-dotted hover:text-[#f74697]" target="_blank" rel="noopener noreferrer">
+        اصطلاح تازه یا اصلاح پیشنهاد کن
+      </a>
+    </p>
+  </footer>
+);
 
 export default Footer;
