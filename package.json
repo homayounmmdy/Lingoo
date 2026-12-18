@@ -1,6 +1,6 @@
 {
   "name": "ling00",
-  "version": "0.4.0",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -8,7 +8,9 @@
     "start": "next start",
     "lint": "eslint",
     "validate": "node scripts/validate-idioms.mjs",
-    "prebuild": "node scripts/validate-idioms.mjs"
+    "prebuild": "node scripts/validate-idioms.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
     "next": "^16.3.3",
@@ -24,7 +26,8 @@
     "eslint": "^9",
     "eslint-config-next": "^16.3.3",
     "tailwindcss": "^4.3.3",
-    "typescript": "^5"
+    "typescript": "^5",
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "postcss": "8.5.10"
